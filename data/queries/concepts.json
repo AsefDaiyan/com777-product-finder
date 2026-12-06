@@ -1,0 +1,524 @@
+{
+  "synonym": [
+    {
+      "query": "yoghurt",
+      "words": [
+        "yogurt",
+        "yoghurt"
+      ]
+    },
+    {
+      "query": "cookies",
+      "words": [
+        "biscuit",
+        "shortbread",
+        "cookie"
+      ]
+    },
+    {
+      "query": "soda",
+      "words": [
+        "cola",
+        "soda",
+        "lemonade",
+        "fizzy"
+      ]
+    },
+    {
+      "query": "hummus",
+      "words": [
+        "houmous",
+        "hummus"
+      ]
+    },
+    {
+      "query": "breakfast cereal",
+      "words": [
+        "muesli",
+        "granola",
+        "oats",
+        "corn flakes",
+        "porridge",
+        "porage"
+      ]
+    },
+    {
+      "query": "fizzy drink",
+      "words": [
+        "cola",
+        "lemonade",
+        "sparkling",
+        "tonic",
+        "soda"
+      ]
+    },
+    {
+      "query": "cured meat",
+      "words": [
+        "salami",
+        "chorizo",
+        "prosciutto",
+        "ham ",
+        "pepperoni",
+        "kielbasa"
+      ]
+    },
+    {
+      "query": "sparkling water",
+      "words": [
+        "sparkling water",
+        "sparkling mineral",
+        "fizzy water"
+      ]
+    },
+    {
+      "query": "fish sticks",
+      "words": [
+        "fish finger"
+      ]
+    },
+    {
+      "query": "tomato ketchup",
+      "words": [
+        "ketchup"
+      ]
+    },
+    {
+      "query": "chopped tomatoes",
+      "words": [
+        "chopped tomato"
+      ]
+    },
+    {
+      "query": "pasta sauce",
+      "words": [
+        "pasta sauce",
+        "passata",
+        "pesto",
+        "bolognese"
+      ]
+    },
+    {
+      "query": "sausage",
+      "words": [
+        "sausage",
+        "chipolata",
+        "kielbasa"
+      ]
+    },
+    {
+      "query": "potato chips",
+      "words": [
+        "crisps",
+        "potato snack"
+      ]
+    },
+    {
+      "query": "fruit juice",
+      "words": [
+        "juice"
+      ]
+    },
+    {
+      "query": "orange squash",
+      "words": [
+        "squash"
+      ]
+    },
+    {
+      "query": "porridge oats",
+      "words": [
+        "porridge",
+        "porage",
+        "oats"
+      ]
+    },
+    {
+      "query": "tuna",
+      "words": [
+        "tuna"
+      ]
+    },
+    {
+      "query": "smoked fish",
+      "words": [
+        "smoked salmon",
+        "smoked haddock",
+        "smoked mackerel",
+        "smoked"
+      ]
+    },
+    {
+      "query": "basmati",
+      "words": [
+        "basmati"
+      ]
+    },
+    {
+      "query": "noodles",
+      "words": [
+        "noodle"
+      ]
+    },
+    {
+      "query": "baked beans",
+      "words": [
+        "baked beans"
+      ]
+    },
+    {
+      "query": "dark chocolate",
+      "words": [
+        "dark chocolate"
+      ]
+    },
+    {
+      "query": "cottage cheese",
+      "words": [
+        "cottage cheese"
+      ]
+    },
+    {
+      "query": "greek yogurt",
+      "words": [
+        "greek"
+      ]
+    },
+    {
+      "query": "sourdough bread",
+      "words": [
+        "sourdough"
+      ]
+    },
+    {
+      "query": "tikka masala",
+      "words": [
+        "tikka masala"
+      ]
+    },
+    {
+      "query": "mayo",
+      "words": [
+        "mayonnaise"
+      ]
+    },
+    {
+      "query": "waffles",
+      "words": [
+        "waffle"
+      ]
+    },
+    {
+      "query": "scones",
+      "words": [
+        "scone"
+      ]
+    },
+    {
+      "query": "vanilla ice cream",
+      "words": [
+        "vanilla ice cream",
+        "ice cream vanilla"
+      ]
+    },
+    {
+      "query": "strawberries",
+      "words": [
+        "strawberr"
+      ]
+    },
+    {
+      "query": "blueberries",
+      "words": [
+        "blueberr"
+      ]
+    },
+    {
+      "query": "avocado",
+      "words": [
+        "avocado"
+      ]
+    },
+    {
+      "query": "cauliflower",
+      "words": [
+        "cauliflower"
+      ]
+    },
+    {
+      "query": "mushrooms",
+      "words": [
+        "mushroom"
+      ]
+    },
+    {
+      "query": "peas",
+      "words": [
+        "peas",
+        "petits pois"
+      ]
+    },
+    {
+      "query": "granola",
+      "words": [
+        "granola"
+      ]
+    },
+    {
+      "query": "houmous",
+      "words": [
+        "houmous",
+        "hummus"
+      ]
+    },
+    {
+      "query": "crisps",
+      "words": [
+        "crisps",
+        "potato snack"
+      ]
+    }
+  ],
+  "translation": [
+    {
+      "fr": "lait",
+      "es": "leche",
+      "words": [
+        "milk"
+      ]
+    },
+    {
+      "fr": "pain",
+      "es": "pan",
+      "words": [
+        "bread",
+        "loaf",
+        "sourdough",
+        "ciabatta",
+        "baguette",
+        "bagel"
+      ]
+    },
+    {
+      "fr": "œufs",
+      "es": "huevos",
+      "words": [
+        "egg"
+      ]
+    },
+    {
+      "fr": "riz",
+      "es": "arroz",
+      "words": [
+        "rice"
+      ]
+    },
+    {
+      "fr": "beurre",
+      "es": "mantequilla",
+      "words": [
+        "butter"
+      ]
+    },
+    {
+      "fr": "fromage",
+      "es": "queso",
+      "words": [
+        "cheese",
+        "cheddar",
+        "mozzarella",
+        "brie",
+        "parmesan",
+        "feta",
+        "halloumi"
+      ]
+    },
+    {
+      "fr": "poulet",
+      "es": "pollo",
+      "words": [
+        "chicken"
+      ]
+    },
+    {
+      "fr": "café",
+      "es": "café",
+      "words": [
+        "coffee",
+        "americano",
+        "latte"
+      ]
+    },
+    {
+      "fr": "pomme",
+      "es": "manzana",
+      "words": [
+        "apple"
+      ]
+    },
+    {
+      "fr": "poisson",
+      "es": "pescado",
+      "words": [
+        "fish",
+        "salmon",
+        "haddock",
+        "cod",
+        "tuna",
+        "mackerel",
+        "basa"
+      ]
+    },
+    {
+      "fr": "jus d'orange",
+      "es": "zumo de naranja",
+      "words": [
+        "orange juice"
+      ]
+    },
+    {
+      "fr": "eau",
+      "es": "agua",
+      "words": [
+        "water"
+      ]
+    },
+    {
+      "fr": "tomate",
+      "es": "tomate",
+      "words": [
+        "tomato"
+      ]
+    },
+    {
+      "fr": "pommes de terre",
+      "es": "patatas",
+      "words": [
+        "potato"
+      ]
+    },
+    {
+      "fr": "saucisses",
+      "es": "salchichas",
+      "words": [
+        "sausage",
+        "chipolata"
+      ]
+    },
+    {
+      "fr": "soupe",
+      "es": "sopa",
+      "words": [
+        "soup"
+      ]
+    },
+    {
+      "fr": "chocolat",
+      "es": "chocolate",
+      "words": [
+        "chocolate",
+        "cocoa"
+      ]
+    },
+    {
+      "fr": "biscuits",
+      "es": "galletas",
+      "words": [
+        "biscuit",
+        "shortbread",
+        "oatcake"
+      ]
+    },
+    {
+      "fr": "yaourt",
+      "es": "yogur",
+      "words": [
+        "yogurt",
+        "yoghurt",
+        "kefir"
+      ]
+    },
+    {
+      "fr": "pâtes",
+      "es": "pasta",
+      "words": [
+        "pasta",
+        "fusilli",
+        "tortelloni",
+        "penne",
+        "spaghetti"
+      ]
+    },
+    {
+      "fr": "sucre",
+      "es": "azúcar",
+      "words": [
+        "sugar"
+      ]
+    },
+    {
+      "fr": "miel",
+      "es": "miel",
+      "words": [
+        "honey"
+      ]
+    },
+    {
+      "fr": "citron",
+      "es": "limón",
+      "words": [
+        "lemon"
+      ]
+    },
+    {
+      "fr": "fraises",
+      "es": "fresas",
+      "words": [
+        "strawberr"
+      ]
+    },
+    {
+      "fr": "champignons",
+      "es": "champiñones",
+      "words": [
+        "mushroom"
+      ]
+    },
+    {
+      "fr": "oignon",
+      "es": "cebolla",
+      "words": [
+        "onion"
+      ]
+    },
+    {
+      "fr": "viande de boeuf",
+      "es": "carne de res",
+      "words": [
+        "beef"
+      ]
+    },
+    {
+      "fr": "porc",
+      "es": "cerdo",
+      "words": [
+        "pork"
+      ]
+    },
+    {
+      "fr": "glace",
+      "es": "helado",
+      "words": [
+        "ice cream"
+      ]
+    },
+    {
+      "fr": "haricots",
+      "es": "frijoles",
+      "words": [
+        "beans",
+        "bean"
+      ]
+    }
+  ]
+}

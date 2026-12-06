@@ -1,0 +1,101 @@
+== paraphrase-multilingual-MiniLM-L12-v2
+English  found in top 5: 10/10   MRR 0.95
+Bengali  found in top 5: 1/10   MRR 0.11
+         missed: milk, bread, eggs, rice, butter, cheese, chicken, chocolate, pizza
+Hindi    found in top 5: 10/10   MRR 0.95
+== intfloat/multilingual-e5-small
+English  found in top 5: 10/10   MRR 1.00
+Bengali  found in top 5: 6/10   MRR 0.43
+         missed: bread, butter, cheese, pizza
+Hindi    found in top 5: 8/10   MRR 0.73
+         missed: butter, cheese
+== paraphrase-multilingual-MiniLM-L12-v2 (English, French, Spanish)
+English  found in top 5: 10/10   MRR 0.90
+French   found in top 5: 8/10   MRR 0.71
+         missed: bread, chicken
+Spanish  found in top 5: 7/10   MRR 0.61
+         missed: milk, bread, chicken
+== intfloat/multilingual-e5-small (English, French, Spanish)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 7/10   MRR 0.59
+         missed: bread, cheese, apple
+Spanish  found in top 5: 8/10   MRR 0.76
+         missed: bread, apple
+== intfloat/multilingual-e5-base (English, French, Spanish)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 7/10   MRR 0.65
+         missed: bread, butter, cheese
+Spanish  found in top 5: 8/10   MRR 0.69
+         missed: bread, butter
+== BAAI/bge-m3 (English, French, Spanish)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 6/10   MRR 0.60
+         missed: bread, cheese, chicken, apple
+Spanish  found in top 5: 7/10   MRR 0.62
+         missed: bread, chicken, apple
+== paraphrase-multilingual-MiniLM-L12-v2 (English, French, Spanish)
+English  found in top 5: 10/10   MRR 0.90
+French   found in top 5: 8/10   MRR 0.71
+         missed: bread, chicken
+Spanish  found in top 5: 7/10   MRR 0.61
+         missed: milk, bread, chicken
+         Spanish 'leche' (milk) gave: Pastry; RICH YOLK; Prosciutto Crudo; lindt; SPAGHETTI
+         French 'pain' (bread) gave: 6 Pains Au Chocolat; 4 Pains Au Chocolat; sensations; Pastry; Soft White
+         Spanish 'pan' (bread) gave: lindt; RICH YOLK; Pastry; SPAGHETTI; Petits pois
+         French 'poulet' (chicken) gave: Petits Pois; Pastry; STRAWBERRIES; Passata di Pomodoro; Petits pois
+         Spanish 'pollo' (chicken) gave: lindt; Pastry; STRAWBERRIES; Kielbasa slaska; Avocado
+== intfloat/multilingual-e5-small (English, French, Spanish)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 7/10   MRR 0.59
+         missed: bread, cheese, apple
+Spanish  found in top 5: 8/10   MRR 0.76
+         missed: bread, apple
+         French 'pain' (bread) gave: sensations; 4 Pains Au Chocolat; 6 Pains Au Chocolat; DURUM WHEAT PIADINA; EGG PROTEIN POT
+         Spanish 'pan' (bread) gave: WHOLEWHEAT PENNE; HEINZ TOMATO, GRANA PADANO & MASCARPONE PASTA SAUCE; Deep pan cheese pizza; Baked Beans; Baked Beans
+         French 'fromage' (cheese) gave: Porage Oats Traditional Smooth Cut; Formaggi Pizza; Corn Flakes; Corn Flakes; FREE RANGE EGG POT
+         French 'pomme' (apple) gave: Pom Wonderful 100% Pomegranate Juice; Passata di Pomodoro; Pomodorini Cherry Tomatoes; Cream Cheese; Potato Snacks
+         Spanish 'manzana' (apple) gave: Kefir, Mango and Passion Fruit; KEFIR MANGO & PASSION FRUIT; Bananas; Orange and mango squash; Mango Papaya Passion Fruit
+== intfloat/multilingual-e5-base (English, French, Spanish)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 7/10   MRR 0.65
+         missed: bread, butter, cheese
+Spanish  found in top 5: 8/10   MRR 0.69
+         missed: bread, butter
+         French 'pain' (bread) gave: sensations; 4 Pains Au Chocolat; 6 Pains Au Chocolat; MY GOODNESS; Paneer Tikka Masala
+         Spanish 'pan' (bread) gave: Paneer Tikka Masala; Pastry; Spinach & Mozzarella Filled Pan-Fry Gnocchi; Baked Beans; Baked Beans
+         French 'beurre' (butter) gave: Le Petit Beurre; BOURBON CREAMS; White Sourdough; White Sourdough; Boisson petillante Belvoir Fleur de Surea
+         Spanish 'mantequilla' (butter) gave: Madagascan Vanilla; Tortilla Chips; Tortilla Chips; Nutty Granola; Nutty Granola
+         French 'fromage' (cheese) gave: Sourdough; mayonnaise; Formaggi Pizza; Pastry; LONG GRAIN
+== paraphrase-multilingual-MiniLM-L12-v2 (English, French, Spanish; name + brand + section)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 9/10   MRR 0.83
+         missed: bread
+Spanish  found in top 5: 8/10   MRR 0.80
+         missed: milk, bread
+         Spanish 'leche' (milk) gave: Filo Pastry Sheets; Sourdough Wholemeal Ciabatta; Le Petit Beurre; Pure Decaf; Tasty Wholemeal
+         French 'pain' (bread) gave: 4 Pains Au Chocolat; 6 Pains Au Chocolat; sensations; Appletiser; Turmeric shot
+         Spanish 'pan' (bread) gave: MY GOODNESS; JASON'S SOURDOUGH; Filo Pastry Sheets; Dalston's Fizzy Rhubarb; Bolt from the Blue
+== intfloat/multilingual-e5-small (English, French, Spanish; name + brand + section)
+English  found in top 5: 10/10   MRR 1.00
+French   found in top 5: 7/10   MRR 0.59
+         missed: bread, butter, apple
+Spanish  found in top 5: 7/10   MRR 0.50
+         missed: milk, bread, butter
+         Spanish 'leche' (milk) gave: Pea Leek Watercress Soup; Indian tonic water; Leek & Potato Soup; Lime Sparkling Water; Refreshingly Light Indian Tonic Water
+         French 'pain' (bread) gave: 4 Pains Au Chocolat; 6 Pains Au Chocolat; DURUM WHEAT PIADINA; Crispy Skin On Fries; Veggie Fingers
+         Spanish 'pan' (bread) gave: WHOLEWHEAT PENNE; Deep pan cheese pizza; Ready Rolled Puff Pastry; Penne Beef Bolognese; HEINZ TOMATO, GRANA PADANO & MASCARPONE PASTA SAUCE
+         French 'beurre' (butter) gave: Le Petit Beurre; Sliced White Sourdough Bread with Protein; Wholemeal Bread; 8 Meringue nests; Scones
+         Spanish 'mantequilla' (butter) gave: Serrano chilli & yucatan honey; Manchego & Green Olive; Chorizo riojano; Chipotle & lime; Tortilla Chips
+         French 'pomme' (apple) gave: Pom Wonderful 100% Pomegranate Juice; Potato Snacks; Pomodorini Cherry Tomatoes; Passata di Pomodoro; Karma Cola
+== intfloat/multilingual-e5-base (English, French, Spanish; name + brand + section)
+English  found in top 5: 10/10   MRR 0.95
+French   found in top 5: 8/10   MRR 0.69
+         missed: bread, apple
+Spanish  found in top 5: 6/10   MRR 0.53
+         missed: bread, eggs, butter, cheese
+         French 'pain' (bread) gave: 4 Pains Au Chocolat; 6 Pains Au Chocolat; intense rich beef; sensations; Protein Power Soup Garden Pea & Spinach
+         Spanish 'pan' (bread) gave: Spinach & Mozzarella Filled Pan-Fry Gnocchi; Ready Rolled Puff Pastry; Wholegrain; Wholewheat Medium Noodles; Deep pan cheese pizza
+         Spanish 'huevos' (eggs) gave: Greek Recipe; whole; Greek Style Honey; Digestive Biscuits with Wheatgerm; Yoghurt
+         Spanish 'mantequilla' (butter) gave: Tortilla Chips; sea salt & BALSAMIC vinegar of modena; Mexican Style Stir Fry Veg Mix; Tortilla Chips; Chipotle & lime
+         Spanish 'queso' (cheese) gave: Smooth Well-Rounded Medium Roast; Smooth Well-Rounded Medium Roast; Wholegrain Rice & Quinoa; Pesto Alla Genovese; Classic BASIL PESTO
+         French 'pomme' (apple) gave: Pomodorini Cherry Tomatoes; TOMATO PUREE DOUBLE CONCENTRATE; Peeled Plum Tomatoes in a rich tomato juice; Passata di Pomodoro; Pom Wonderful 100% Pomegranate Juice
