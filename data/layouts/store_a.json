@@ -1,0 +1,27 @@
+{
+  "name": "Store A",
+  "grid": [
+    "####################",
+    "#@................$#",
+    "#..................#",
+    "#.AAAAAA..BBBBBB...#",
+    "#.CCCCCC..DDDDDD...#",
+    "#..................#",
+    "#.EEEEEE..FFFFFF...#",
+    "#.GGGGGG..HHHHHH...#",
+    "#..................#",
+    "#.IIIIIIIIIIIIIIII.#",
+    "####################"
+  ],
+  "bays": {
+    "A": {"category": "Fruit and Vegetables"},
+    "B": {"category": "Bakery"},
+    "C": {"category": "Dairy and Eggs"},
+    "D": {"category": "Meat and Fish"},
+    "E": {"category": "Tins and Packets"},
+    "F": {"category": "Pasta, Rice and Cooking Sauces"},
+    "G": {"category": "Snacks and Biscuits"},
+    "H": {"category": "Drinks"},
+    "I": {"category": "Frozen Food"}
+  }
+}

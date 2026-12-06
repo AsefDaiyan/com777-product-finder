@@ -1,0 +1,8432 @@
+[
+ {
+  "code": "20060831",
+  "name": "Premium Fruit & Nut Muesli",
+  "brand": "Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4335619071643",
+  "name": "Pitted Prunes",
+  "brand": "Alesto",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000234049795",
+  "name": "Dazzling Dates",
+  "brand": "Whitworths",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5060406461831",
+  "name": "Mockingbird Raw Greens Smoothie",
+  "brand": "Mockingbird Raw Press",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03257012",
+  "name": "Blueberries",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01768558",
+  "name": "5 Fairtrade Bananas",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5056269000300",
+  "name": "Deglet Nour Dates",
+  "brand": "Date Me",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "10066140",
+  "name": "Red seedless grapes",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01835151",
+  "name": "BLUEBERRIES",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5060504310116",
+  "name": "Breakfast avocado",
+  "brand": "holy moly",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5051399536071",
+  "name": "Tropical Fruits Granola",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01875546",
+  "name": "Medjool dates",
+  "brand": "Sainsbury's taste the difference",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "10096376",
+  "name": "Ripe and Ready Avocados",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600161143",
+  "name": "Bananas",
+  "brand": "Nature's Pick",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01600322",
+  "name": "Avocado",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4335619180659",
+  "name": "Dates",
+  "brand": "Aleatory, Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01174281",
+  "name": "Easy peelers mandarin",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4061459993844",
+  "name": "Freeze Dried Strawberry Slices",
+  "brand": "The Foodie Market",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4056489710592",
+  "name": "Soft Pitted Dates",
+  "brand": "Alesto",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03257340",
+  "name": "STRAWBERRIES",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600173108",
+  "name": "Sweet Pineapple Slices In Juice",
+  "brand": "Four Seasons",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5059697724855",
+  "name": "Deglet Nour Dates",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5059697269325",
+  "name": "DESICCATED COCONUT",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600121987",
+  "name": "Wonky Blueberries",
+  "brand": "Everyday essentials (Aldi)",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20567330",
+  "name": "Blueberryies",
+  "brand": "Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00358415",
+  "name": "Blueberries",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03341148",
+  "name": "Organic bananas",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00047708",
+  "name": "Roasted and salted cashew",
+  "brand": "Sainsbury's, N/A",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600028361",
+  "name": "Seedless Red Grapes",
+  "brand": "Nature's Pick",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01041859",
+  "name": "Red Seedless Grapes",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000234054485",
+  "name": "Whitworth whole cranberries",
+  "brand": "Whitworths",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00452953",
+  "name": "Stawberries",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600499000",
+  "name": "Spicy smashed avocado",
+  "brand": "Aldi, Specially Selected",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20581886",
+  "name": "Large Avocado",
+  "brand": "",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4335619124349",
+  "name": "Spicy Mashed Avocado",
+  "brand": "Lidl Deluxe",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03457597",
+  "name": "MEDJOOL DATES",
+  "brand": "Tesco Finest",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00821964",
+  "name": "Freeze dried queen pineapple",
+  "brand": "Trader Joe's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01111323",
+  "name": "White seedless grapes",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03266052",
+  "name": "Blueberries",
+  "brand": "Rosedene Farms",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03223734",
+  "name": "Soft Pitted Dates",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "10002230",
+  "name": "Sweet Easy Peelers",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "10066096",
+  "name": "Tesco Green Seedless Grapes (Crisp & Juicy)",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000119002501",
+  "name": "Strawberry Jam Classic Recipe",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03257005",
+  "name": "Blueberries",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000169381021",
+  "name": "Medjool dates",
+  "brand": "Waitrose",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03042045",
+  "name": "Avocado",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00325462",
+  "name": "DATES",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010251737841",
+  "name": "Morrisons blueberries",
+  "brand": "Morrisons",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00193764",
+  "name": "Crunchy Green Apple",
+  "brand": "Marks & Spencers",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "00461795",
+  "name": "British Strawberries",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010292961182",
+  "name": "Kimchi",
+  "brand": "Vadasz",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20004132",
+  "name": "Chopped Tomatoes",
+  "brand": "Freshona, Baresa, Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5031021164032",
+  "name": "Italian Chopped Tomatoes",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5056053305727",
+  "name": "Tomato & Basil",
+  "brand": "NEW COVENT GARDEN SOUP CO",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "01268423",
+  "name": "CHOPPED TOMATOES in tomato juice",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5036829756304",
+  "name": "sweet potato pakora with red pepper, cumin and chilli",
+  "brand": "Gosh!",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4056489240846",
+  "name": "Brown basmati",
+  "brand": "Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000232901422",
+  "name": "Original Mushy Peas",
+  "brand": "Batchelors",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010061001613",
+  "name": "CHOPPED TOMATOES",
+  "brand": "Napolina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20164072",
+  "name": "Chopped Tomatoes In Tomato Juice",
+  "brand": "simply...",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010061241699",
+  "name": "Chopped Tomatoes",
+  "brand": "Napolina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5057545745946",
+  "name": "Chopped Tomatoes",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4335619071025",
+  "name": "Mexican Style Grains",
+  "brand": "Taste of",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600475851",
+  "name": "Chunky chopped tomatoes",
+  "brand": "Aldi",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600229911",
+  "name": "Sundried Tomatoes Italian Antipasti",
+  "brand": "Aldi",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000232819109",
+  "name": "PASSATA SIEVED TOMATOES",
+  "brand": "Napolina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5051399183664",
+  "name": "BUTTER BEANS IN WATER",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "8005110060007",
+  "name": "Tomaten geschält",
+  "brand": "Mutti",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5013635312108",
+  "name": "Chopped Tomatoes",
+  "brand": "KTC",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010204612287",
+  "name": "Italian Finely Chopped Tomatoes",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03403112",
+  "name": "BABY PLUM TOMATOES",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5063334012694",
+  "name": "Brown Basmati Rice",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600172958",
+  "name": "Mushy Peas",
+  "brand": "Aldi, Four Seasons",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600551739",
+  "name": "Basil and Oregano Passata Rustica",
+  "brand": "Specially Selected",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5052320708338",
+  "name": "Sundried tomato antipasti",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5056215600820",
+  "name": "5 Bean Medley",
+  "brand": "Merchant Gourmet",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600551722",
+  "name": "TOMATO PUREE DOUBLE CONCENTRATE",
+  "brand": "Cucina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000232844255",
+  "name": "Butter Beans in Water",
+  "brand": "Napolina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010061001019",
+  "name": "Peeled Plum Tomatoes in a rich tomato juice",
+  "brand": "Napolina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4056489713012",
+  "name": "Chopped tomatoes",
+  "brand": "Baresa",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "10015599",
+  "name": "British Cucumber",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "03278116",
+  "name": "Sweet & Fiery Beetroot",
+  "brand": "Tesco, Tesco Finest",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20164027",
+  "name": "PEELED TOMATOES in tomato juice",
+  "brand": "Baresa",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4061463958617",
+  "name": "Pomodorini Cherry Tomatoes",
+  "brand": "Specially Selected",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "20675165",
+  "name": "Mushy peas",
+  "brand": "Freshona, Lidl",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "8000320990113",
+  "name": "Cirio passata tomatoes",
+  "brand": "Cirio",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010034013957",
+  "name": "Savoury Chicken Flavour",
+  "brand": "Ben's Original",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "8000320995606",
+  "name": "Cirio polpa chopped tomatoes",
+  "brand": "Cirio",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5032722302754",
+  "name": "Butter Beans",
+  "brand": "Biona Organic",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5063334012700",
+  "name": "Brown Rice",
+  "brand": "Sainsbury's",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010251535478",
+  "name": "Chopped Tomatoes in Tomato Juice",
+  "brand": "Morrisons",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5059697693564",
+  "name": "Growers Harvest Microwave Wholegrain Rice",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600478425",
+  "name": "Chopped Tomatoes in a Rich Tomato Juice",
+  "brand": "Cucina",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000436426356",
+  "name": "Italian chopped tomatoes",
+  "brand": "Tesco",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5060940940175",
+  "name": "Queen Butter Beans",
+  "brand": "Bold Beans",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5010793382066",
+  "name": "Butter Beans in water",
+  "brand": "Summer Pride",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5054781025702",
+  "name": "Chopped Tomatoes in Tomato Juice",
+  "brand": "Asda",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5391528181100",
+  "name": "Sweet Potato Hash Brown",
+  "brand": "Strong Roots",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "4088600316543",
+  "name": "Butter beans",
+  "brand": "Aldi",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5000232901392",
+  "name": "Mushy Chip Shop",
+  "brand": "Batchelors",
+  "category": "Fruit and Vegetables"
+ },
+ {
+  "code": "5025125000006",
+  "name": "White Ciabattin",
+  "brand": "Jason's Sourdough",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000037",
+  "name": "Sourdough grain and seeds",
+  "brand": "Jasons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000112",
+  "name": "Proper Sourdough",
+  "brand": "Jason's",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600246291",
+  "name": "Seeded Sourdough Bread",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000129",
+  "name": "JASON'S SOURDOUGH",
+  "brand": "JASON'S SOURDOUGH",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000150",
+  "name": "Everyday White Rolls",
+  "brand": "Jason's",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010003064744",
+  "name": "Seed Sensations Seven Seeds",
+  "brand": "Hovis",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044000701",
+  "name": "Original Crumpets",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5057967395088",
+  "name": "Rye and Mixed Seed Sourdough Bread",
+  "brand": "finest",
+  "category": "Bakery"
+ },
+ {
+  "code": "5020364010113",
+  "name": "New York Bakery Co The Original Plain Bagels",
+  "brand": "New York Bakery Co",
+  "category": "Bakery"
+ },
+ {
+  "code": "01318180",
+  "name": "MULTISEED WHOLEMEAL FARMHOUSE LOAF",
+  "brand": "Sainsbury's, Sainsbury's taste the difference",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010265002911",
+  "name": "Dark Rye Crispbread",
+  "brand": "RYVITA",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000105",
+  "name": "Sourdough",
+  "brand": "Jason's",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600065991",
+  "name": "White Sourdough",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "5057967395071",
+  "name": "White Sourdough Bread",
+  "brand": "Tesco Finest",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044000404",
+  "name": "Wholemeal No Added Sugar",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000129341041",
+  "name": "Hand finished seeded sourdough bread",
+  "brand": "Coop",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600327587",
+  "name": "Dark Rye Sourdough",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044005126",
+  "name": "Original Crumpets",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000174",
+  "name": "TIGER ROLLS WITH SOURDOUGH",
+  "brand": "JASON'S EVERY DAY",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000198",
+  "name": "Sourdough Wholemeal Ciabatta",
+  "brand": "Jason's",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010003000339",
+  "name": "Tasty Wholemeal",
+  "brand": "Hovis",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060198641251",
+  "name": "Organic Wholeblend Piadina",
+  "brand": "Crosta Mollica",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044000121",
+  "name": "Original Toastie Soft & Sliced White Loaf",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044000251",
+  "name": "Wholemeal Bread",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044002552",
+  "name": "Original Seeded Batch",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010265002836",
+  "name": "Original Crispbread",
+  "brand": "RYVITA",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044007588",
+  "name": "Protein Thin Bagels",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5050974505259",
+  "name": "Multigrain Crispbread",
+  "brand": "RYVITA",
+  "category": "Bakery"
+ },
+ {
+  "code": "20006105",
+  "name": "Roggenvollkornbrot",
+  "brand": "Grafschafter",
+  "category": "Bakery"
+ },
+ {
+  "code": "5036034406193",
+  "name": "Wraps WHEAT & WHITE",
+  "brand": "Mission",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060198642760",
+  "name": "DURUM WHEAT PIADINA",
+  "brand": "CROSTA MOLLICA",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000129341034",
+  "name": "White Sourdough",
+  "brand": "Co-op",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060198645617",
+  "name": "Durum Wheat Midi Piadina",
+  "brand": "Crosta Mollica",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010092736614",
+  "name": "THE CHAMPION WHOLEMEAL",
+  "brand": "ALLINSON'S",
+  "category": "Bakery"
+ },
+ {
+  "code": "5099077004306",
+  "name": "Sourdough  bagels",
+  "brand": "Fitzgeralds Sourdough Bagels",
+  "category": "Bakery"
+ },
+ {
+  "code": "5025125000075",
+  "name": "Sliced White Sourdough Bread with Protein",
+  "brand": "Jasons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5027952012573",
+  "name": "Seeded Rye Bread",
+  "brand": "Baker Street",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010092093441",
+  "name": "Kingsmill 50/50",
+  "brand": "Kingsmill",
+  "category": "Bakery"
+ },
+ {
+  "code": "4033634061020",
+  "name": "Organic Crisp Bread",
+  "brand": "DR KARG'S",
+  "category": "Bakery"
+ },
+ {
+  "code": "20511296",
+  "name": "Wholemeal Seeded Farmhouse",
+  "brand": "Lidl",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600276267",
+  "name": "soft wholemeal pittas",
+  "brand": "VILLAGE BAKERY",
+  "category": "Bakery"
+ },
+ {
+  "code": "5050974000822",
+  "name": "Ryvita Thins Multi-Seed",
+  "brand": "Ryvita",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600184197",
+  "name": "Malted Bloomer Bread",
+  "brand": "Aldi",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010003000131",
+  "name": "Soft White",
+  "brand": "Hovis",
+  "category": "Bakery"
+ },
+ {
+  "code": "5012121004336",
+  "name": "4 Greek Style Flatbreads",
+  "brand": "Deli Kitchen",
+  "category": "Bakery"
+ },
+ {
+  "code": "5050974503712",
+  "name": "Pumpkin Seed & Oat Crispbread",
+  "brand": "RYVITA",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060198640261",
+  "name": "Classic Torinesi Breadsticks",
+  "brand": "Crosta Mollica",
+  "category": "Bakery"
+ },
+ {
+  "code": "5050974505297",
+  "name": "Sesame Crispbread",
+  "brand": "Ryvita",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600161686",
+  "name": "The Honey Soaked Seeded Bloomer",
+  "brand": "Village Bakery",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060136256134",
+  "name": "Spinach, Greek Feta & Pine Nut Pie",
+  "brand": "Higg, Higgidy",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000116107827",
+  "name": "18 Potato Waffles",
+  "brand": "Birds Eye",
+  "category": "Bakery"
+ },
+ {
+  "code": "5059697712609",
+  "name": "Ready Rolled Puff Pastry",
+  "brand": "Tesco",
+  "category": "Bakery"
+ },
+ {
+  "code": "5051140095703",
+  "name": "8 Meringue Nests",
+  "brand": "Tesco Finest",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000168014104",
+  "name": "Toasting Waffles",
+  "brand": "McVitie's",
+  "category": "Bakery"
+ },
+ {
+  "code": "00041089",
+  "name": "Marks & Spencer Frozen Croissanrs",
+  "brand": "Marks & Spencers",
+  "category": "Bakery"
+ },
+ {
+  "code": "5063210003037",
+  "name": "Cheddar Cheese Twist",
+  "brand": "Waitrose & Partners",
+  "category": "Bakery"
+ },
+ {
+  "code": "20952976",
+  "name": "Meringue nests",
+  "brand": "Lidl",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060136256349",
+  "name": "Cypriot Halloumi & Hot Honey Rolls with sweet red peppers",
+  "brand": "Higgidy",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060136251719",
+  "name": "Cheddar & Onion Chutney Rolls",
+  "brand": "Higgidy",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600137032",
+  "name": "12 Potato Waffles",
+  "brand": "Four Seasons",
+  "category": "Bakery"
+ },
+ {
+  "code": "00112321",
+  "name": "All butter puff pastry",
+  "brand": "Marks & Spencers",
+  "category": "Bakery"
+ },
+ {
+  "code": "01751222",
+  "name": "Meringue nests",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600102276",
+  "name": "Hot Cross Buns Lightly Spiced",
+  "brand": "Village Bakery",
+  "category": "Bakery"
+ },
+ {
+  "code": "5052003583214",
+  "name": "All Butter Scones",
+  "brand": "Tesco",
+  "category": "Bakery"
+ },
+ {
+  "code": "00355186",
+  "name": "6 Pains Au Chocolat",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "5059320000011",
+  "name": "pop tarts",
+  "brand": "Kellogg's, Pop-Tarts",
+  "category": "Bakery"
+ },
+ {
+  "code": "0700461775294",
+  "name": "Toasting waffle",
+  "brand": "",
+  "category": "Bakery"
+ },
+ {
+  "code": "5060632490049",
+  "name": "Waffle",
+  "brand": "Griddle",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600078892",
+  "name": "8 Meringue nests",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000221002901",
+  "name": "6 Bakewell Slices",
+  "brand": "Mr Kipling",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000169646595",
+  "name": "4 All Butter Sultana Scones",
+  "brand": "Waitrose",
+  "category": "Bakery"
+ },
+ {
+  "code": "00299138",
+  "name": "4 Devon Scones",
+  "brand": "Marks & Spencers",
+  "category": "Bakery"
+ },
+ {
+  "code": "5057753938789",
+  "name": "St Clements Hot Cross Buns",
+  "brand": "Tesco",
+  "category": "Bakery"
+ },
+ {
+  "code": "00285582",
+  "name": "Potato Waffles",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "0700461775447",
+  "name": "5 Sugar Waffles",
+  "brand": "Amur",
+  "category": "Bakery"
+ },
+ {
+  "code": "00491600",
+  "name": "Pastry",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "01299106",
+  "name": "Egg Custard Tarts",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "00443265",
+  "name": "2 tiramisu dessertd",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000169075456",
+  "name": "4 Pains Au Chocolat",
+  "brand": "Waitrose",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600140612",
+  "name": "Scones",
+  "brand": "",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010822991320",
+  "name": "Caramel Macaroons",
+  "brand": "Mrs Crimble’s",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600140629",
+  "name": "Sultana scones",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "00349765",
+  "name": "4 Apple & Cinnamon Croissants",
+  "brand": "Sainsbury's Taste the Difference",
+  "category": "Bakery"
+ },
+ {
+  "code": "5051008098204",
+  "name": "Egg custard tarts",
+  "brand": "Tesco",
+  "category": "Bakery"
+ },
+ {
+  "code": "00469609",
+  "name": "winter berry crumble",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "5059697696046",
+  "name": "All Butter Puff Pastry",
+  "brand": "Tesco Finest",
+  "category": "Bakery"
+ },
+ {
+  "code": "8713621860794",
+  "name": "Stroopwafels",
+  "brand": "Daelmans",
+  "category": "Bakery"
+ },
+ {
+  "code": "01806397",
+  "name": "White muffins",
+  "brand": "Sainsbury's",
+  "category": "Bakery"
+ },
+ {
+  "code": "01077094",
+  "name": "Taste the Difference 4 All Butter Sultana Scones",
+  "brand": "Sainsbury's, Taste the difference",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600570921",
+  "name": "Ready Rolled Puff Pastry",
+  "brand": "The Pantry",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000221601906",
+  "name": "Mr Kipling Lemon Slices 6pk",
+  "brand": "Mr Kipling",
+  "category": "Bakery"
+ },
+ {
+  "code": "01253146",
+  "name": "7 All Butter Waffles",
+  "brand": "Taste the Difference (Sainsburys)",
+  "category": "Bakery"
+ },
+ {
+  "code": "4056489650690",
+  "name": "All Buter Scones",
+  "brand": "Lidl",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600218236",
+  "name": "Beef dripping yorkshire puddings",
+  "brand": "Specially Selected",
+  "category": "Bakery"
+ },
+ {
+  "code": "8410637113905",
+  "name": "Tortas salées à l'huile d'olive, romarin et thym",
+  "brand": "Inés Rosales",
+  "category": "Bakery"
+ },
+ {
+  "code": "4088600245683",
+  "name": "Plain Sugar Waffles",
+  "brand": "Village Bakery",
+  "category": "Bakery"
+ },
+ {
+  "code": "5010044010618",
+  "name": "Belgian Waffles",
+  "brand": "Warburtons",
+  "category": "Bakery"
+ },
+ {
+  "code": "5061056620234",
+  "name": "Filo Pastry Sheets",
+  "brand": "Jus-Rol",
+  "category": "Bakery"
+ },
+ {
+  "code": "5000436589457",
+  "name": "SEMI SKIMMED MILK",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000436589341",
+  "name": "Tesco Whole Milk - 3.7%Fat",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00357937",
+  "name": "SEMI SKIMMED 1.8% FAT MILK",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181028133",
+  "name": "LactoFree Semi Skimmed Milk Drink 1 Litre",
+  "brand": "Arla",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5025840000978",
+  "name": "Graham's Gold Smooth",
+  "brand": "Graham's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000436338826",
+  "name": "Semi Skimmed Milk",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181024043",
+  "name": "Semi-Skimmed Milk",
+  "brand": "Arla Cravendale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600003863",
+  "name": "Semi-Skimmed Milk",
+  "brand": "Cowbelle",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000205048277",
+  "name": "Lemon & Pepper Fish Fillets",
+  "brand": "Young's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181024050",
+  "name": "Cravendale Filtered Whole Milk",
+  "brand": "Cravendale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5059697770616",
+  "name": "Jersey Whole Milk",
+  "brand": "Tesco Finest",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181036312",
+  "name": "Arla B.O.B",
+  "brand": "Arla",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589201601",
+  "name": "Yeo Organic Whole milk",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00181402",
+  "name": "Whole 3.7% Fat Milk",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5050179762099",
+  "name": "Organic Semi Skimmed Free Range Milk",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000128104524",
+  "name": "Semi-Skimmed Milk",
+  "brand": "Coop",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589201618",
+  "name": "Semi-skimmed milk",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20066062",
+  "name": "LONG LIFE SEMI-SKIMMED BRITISH MILK",
+  "brand": "Dairy Manor",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489128427",
+  "name": "LACTOSE FREE SEMI-SKIMMED MILK DRINK",
+  "brand": "Dairy Manor",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181030938",
+  "name": "Lacto Free Whole Milk",
+  "brand": "Arla",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181035179",
+  "name": "Big Milk Whole Milk",
+  "brand": "Arla",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000316001413",
+  "name": "Chocolate Protein Shake",
+  "brand": "PRO MLK",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5010251268192",
+  "name": "Morrisons SEMI SKIMMED BRITISH milk",
+  "brand": "Morrisons",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01208450",
+  "name": "Semi skimmed british milk",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600003719",
+  "name": "Milk",
+  "brand": "Aldi",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181024029",
+  "name": "Semi Skimmed Milk",
+  "brand": "Arla Cravendale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000128104494",
+  "name": "Fresh semi-skimmed milk",
+  "brand": "Co-op",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000436589419",
+  "name": "Tesco Skimmed-milk",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600003948",
+  "name": "British Whole Milk",
+  "brand": "Cowbelle",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5015326100087",
+  "name": "whole goat milk",
+  "brand": "StHelen’s Farm",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01137637",
+  "name": "SEMI SKIMMED FRESH BRITISH MILK",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20017750",
+  "name": "British Semi-skimmed Milk",
+  "brand": "Dairy Farmers, Dairy Manor",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5050179762112",
+  "name": "Organic Whole Free Range Milk",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489405337",
+  "name": "Condensed milk",
+  "brand": "Belbake, Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000436338840",
+  "name": "Whole Milk",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20337087",
+  "name": "BRITISH MILK SEMI SKIMMED",
+  "brand": "Asda",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000246728596",
+  "name": "whole",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5017600022184",
+  "name": "Semi Skimmed Milk",
+  "brand": "Müller",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00348294",
+  "name": "Semi skimmed milk",
+  "brand": "Marks & Spencers",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00181358",
+  "name": "Milk full fat",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20017743",
+  "name": "Whole British Milk",
+  "brand": "Dairy Maison",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20332167",
+  "name": "WELSH MILK WHOLE",
+  "brand": "",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181042139",
+  "name": "Lactor free milk",
+  "brand": "Arla",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00457811",
+  "name": "Milk from Jersey Cows",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600375137",
+  "name": "Lactose free semi skimmed",
+  "brand": "Cowbelle",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5015326000066",
+  "name": "SuperNutrio",
+  "brand": "SuperNutrio",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000169015322",
+  "name": "Essential Waitrose Semi-skimmed Milk 1.7% Fat 4 Pints",
+  "brand": "Essential waitrose & partners",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5031021057952",
+  "name": "Tesco Semi-skimmed Milk 568Ml / 1Pint",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20718121",
+  "name": "Filtered Semi-Skimmed British Milk",
+  "brand": "Dairy Manor, Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5035230100072",
+  "name": "Semi-Skimmed Milk",
+  "brand": "Freshways",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201693916",
+  "name": "Philadelphia Full fat soft cheese",
+  "brand": "PHILADELPHIA",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201695521",
+  "name": "PHILADELPHIA ORIGINAL",
+  "brand": "PHILADELPHIA",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057967395132",
+  "name": "FULL FAT SOFT CHEESE",
+  "brand": "Tesco, Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000295142893",
+  "name": "Our Mature Cheddar",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3073780918763",
+  "name": "Mini Original",
+  "brand": "Babybel",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000187130946",
+  "name": "Cheestrings",
+  "brand": "Strings & Things",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20994945",
+  "name": "Natural Cottage Cheese",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01504972",
+  "name": "Full Fat Soft Cheese",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600046648",
+  "name": "Soft Cheese Original",
+  "brand": "Aldi",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057545878798",
+  "name": "Soft Cheese Smooth & Tasty",
+  "brand": "Creamfields",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201693954",
+  "name": "Light Philadelphia",
+  "brand": "Philadelphia",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3073780828628",
+  "name": "Babybel Mini Original",
+  "brand": "Babehel",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000295141599",
+  "name": "OUR EXTRA MATURE CHEDDAR",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000295145054",
+  "name": "Our Mature Cheddar",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5010578008020",
+  "name": "YORKSHIRE COTTAGE CHEESE NATURAL",
+  "brand": "Longley Farm",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000181039580",
+  "name": "Icelandic Style Yogurt",
+  "brand": "Arla Skyr",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5025840005195",
+  "name": "Cottage Cheese",
+  "brand": "Graham's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000187130908",
+  "name": "Cheestrings",
+  "brand": "Strings & Things",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01810325",
+  "name": "Natural Cottage Cheese",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057008762893",
+  "name": "Cottage Cheese",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3073781081909",
+  "name": "Light Mini",
+  "brand": "Babybel",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01178395",
+  "name": "Greek PDO feta cheese",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000295148154",
+  "name": "Extra Mature Cheddar",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00370950",
+  "name": "Soft Cheese",
+  "brand": "Stamford Street Co.",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489861744",
+  "name": "full fat soft cheese",
+  "brand": "Milbona (Lidl)",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "8721800400808",
+  "name": "Original",
+  "brand": "Leerdammer",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201693930",
+  "name": "Lightest",
+  "brand": "Philadelphia",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201694104",
+  "name": "Light Philadelphia",
+  "brand": "Philadelphia",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20775995",
+  "name": "Halloumi Mild & Salty",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3073780225960",
+  "name": "Mini Original",
+  "brand": "Babybel",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3023290018354",
+  "name": "KVARG RASPBERRY FLAVOURED",
+  "brand": "Nestlé LINDAHLs",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00208000",
+  "name": "fat free NATURAL COTTAGE CHEESE",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3341502000110",
+  "name": "Blue",
+  "brand": "Saint Agur",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20103354",
+  "name": "SOFT CHEESE",
+  "brand": "Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4016241030580",
+  "name": "Skyr fat free strawberry yogurt",
+  "brand": "Skyr",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5202390013836",
+  "name": "Supreme Creamy",
+  "brand": "Violife, ARIVIA FOOD LIMITED LIABILITY COMPANY",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489896364",
+  "name": "Low Fat Cottage Cheese",
+  "brand": "Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20103286",
+  "name": "Full Fat Soft Cheese",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057753127275",
+  "name": "LOW FAT COTTAGE CHEESE",
+  "brand": "Creamfields",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7622201694777",
+  "name": "GARLIC & HERBS",
+  "brand": "PHILADELPHIA",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489159988",
+  "name": "Mature Cheddar",
+  "brand": "Valley Spire",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489159995",
+  "name": "British Extra Mature Cheddar, Strength 5",
+  "brand": "Valley Spire",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000462979826",
+  "name": "Mozzarella Grated",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "29145270",
+  "name": "Original Creamy Soft Cheese",
+  "brand": "Marks & Spencers",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01810387",
+  "name": "lighter SOFT CHEESE",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "3236240070313",
+  "name": "Cream Cheese",
+  "brand": "Paysan Breton",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000295141612",
+  "name": "Our Lighter Mature Cheddar",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057967395033",
+  "name": "Soft Cheese",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5900531007019",
+  "name": "Serek Wiejski wysokobiałkowy",
+  "brand": "Piątnica",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600100432",
+  "name": "Cottage Cheese Natural",
+  "brand": "Emporium",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489148739",
+  "name": "Creamy Greek Style Natural Yogurt",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5201054017418",
+  "name": "Total 0% fat",
+  "brand": "Fage",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5201054017432",
+  "name": "Total 5% Fat Greek Yogurt",
+  "brand": "Fage",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600060941",
+  "name": "Greek 0% Fat Authentic Greek Yogurt",
+  "brand": "Brooklea",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600060880",
+  "name": "Greek 10% fat authentic yogurt",
+  "brand": "Brooklea",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5201054017517",
+  "name": "Total 0% Fat",
+  "brand": "Fage",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589200970",
+  "name": "Greek style natural yoghurt",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5201054017531",
+  "name": "Total 5% Fat",
+  "brand": "Fage",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589255598",
+  "name": "Yogurt",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000462416772",
+  "name": "Greek Style Yogurt",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5052320269839",
+  "name": "Greek Yogurt",
+  "brand": "Tesco Finest",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060853640049",
+  "name": "Kefir live yogurt vanilla",
+  "brand": "Bio & Me",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600284897",
+  "name": "Greek Style Natural Yogurt",
+  "brand": "Brooklea",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057373489593",
+  "name": "Greek style yogurt",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20577391",
+  "name": "Greek Natural Yogurt 0% Fat",
+  "brand": "Milikana",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01206111",
+  "name": "Greek style natural yogurt",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589253532",
+  "name": "Greek Recipe",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00277679",
+  "name": "GREEK STYLE NATURAL YOGURT",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5035251000191",
+  "name": "Natural Bio Yogurt",
+  "brand": "Lancashire Farm",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5056138201807",
+  "name": "Suckies Strawberry",
+  "brand": "The Collective",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589252597",
+  "name": "Kefir, Mango and Passion Fruit",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489263951",
+  "name": "Authentic Greek Natural Yogurt 5% Fat",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060337222150",
+  "name": "kefir yogurt Madagascan vanilla",
+  "brand": "Biotiful",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00282123",
+  "name": "Authentic Greek Yogurt",
+  "brand": "Sainsbury's Taste the Difference",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060337222174",
+  "name": "kefir PROTEIN original",
+  "brand": "Biotiful gut health",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589253471",
+  "name": "Greek Recipe Strained Natural Yogurt",
+  "brand": "Yeo Valley Organic",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589255710",
+  "name": "Fruity favourites",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060337221931",
+  "name": "Kefir Drink",
+  "brand": "Biotiful Dairy Ltd",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00038317",
+  "name": "Authentic Greek Yogurt Natural",
+  "brand": "M&S Collection",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489851752",
+  "name": "Lidl High Protein Greek Yog",
+  "brand": "Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589201687",
+  "name": "Greek Style Natural Yogurt",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589254874",
+  "name": "KEFIR MANGO & PASSION FRUIT",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489518273",
+  "name": "Greek style natural yogurt",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060853640032",
+  "name": "Original Gut-Loving Prebiotic* Yoghurt",
+  "brand": "Bio & Me",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5025840005447",
+  "name": "Kefir yogurt",
+  "brand": "Grahams",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7610900299072",
+  "name": "Onken Set Natural Yogurt",
+  "brand": "natural set yogurt",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5025840005454",
+  "name": "Kefir Yoghurt",
+  "brand": "Graham's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589255550",
+  "name": "Yoghurt",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5036589203896",
+  "name": "Greek Style Honey",
+  "brand": "Yeo Valley Organic",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489148975",
+  "name": "Creamy Natural Yogurt",
+  "brand": "Milbona",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5391115000302",
+  "name": "Yogurt Oats Strawberry",
+  "brand": "Clusters",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "6413300018042",
+  "name": "Strawberry Protein Yogurt with Sweetener",
+  "brand": "Arla, Arla Oy",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5201054017012",
+  "name": "Total 0% Fat",
+  "brand": "Fage",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00843430",
+  "name": "Authentic Greek Yogurt Natural",
+  "brand": "M&S Collection",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5014067153833",
+  "name": "Strawberry Bio Live Yoghurt",
+  "brand": "Yeo Valley",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600266008",
+  "name": "Greek style natural yoghurt",
+  "brand": "Aldi, Brooklea",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5025840005430",
+  "name": "Kefir Yogurt",
+  "brand": "Graham’s",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "7610900037360",
+  "name": "Mango Papaya Passion Fruit",
+  "brand": "Onken",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "6413300018028",
+  "name": "Blueberry Protein Yoghurt",
+  "brand": "Arla, Arla Oy",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5051140150471",
+  "name": "Free range British eggs",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5019503047615",
+  "name": "Picnic Eggs",
+  "brand": "Quorn",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175209",
+  "name": "Large Free Range Eggs",
+  "brand": "Woodcote",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175322",
+  "name": "15 Mixed Sized Free Range Scottish Eggs",
+  "brand": "Woodcote",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000326011242",
+  "name": "Organic Eggs",
+  "brand": "Purely Organic",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01454468",
+  "name": "12 British Free Range Eggs Medium",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600231907",
+  "name": "12 Medium Eggs",
+  "brand": "Merevale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "03340936",
+  "name": "EGG PROTEIN POT",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01217155",
+  "name": "British Free Range Eggs",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01454437",
+  "name": "12 free range British eggs",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060150940002",
+  "name": "Liquid Egg Whites",
+  "brand": "two chicks",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000326010030",
+  "name": "10 Large Eggs",
+  "brand": "The Happy Egg Co.",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5018374888303",
+  "name": "6 Free Range Eggs",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5051140150457",
+  "name": "Tesco Large Free Range Eggs 12 Pack",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060150940576",
+  "name": "Egg White",
+  "brand": "two chicks",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600170633",
+  "name": "BRITISH FREE RANGE 12 LARGE EGGS",
+  "brand": "MEREVILLE",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5052320423460",
+  "name": "Organic 6 Mixed Sizes Free Range Eggs",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "50378289",
+  "name": "Large Eggs",
+  "brand": "Noble Foods, The Happy Egg Co.",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5018374888341",
+  "name": "6 Free Range Eggs",
+  "brand": "Tesco",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600231921",
+  "name": "BRITISH FREE RANGE 15 MIXED SIZE EGGS",
+  "brand": "Merevale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000306004301",
+  "name": "Burford Browns",
+  "brand": "Clarence Court",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175315",
+  "name": "Free Range Eggs",
+  "brand": "Lidl, Lidl Woodcote, Woodcote",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175162",
+  "name": "Free range eggs",
+  "brand": "Lidl",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5063334005566",
+  "name": "Golden Yoke Free Range Eggs",
+  "brand": "Sainsbury's, Sainsbury's Taste the Difference",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "01217117",
+  "name": "6 Free Range British Eggs Large",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000306004240",
+  "name": "Burford Browns 6 Large Eggs",
+  "brand": "Clarence Court",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600170473",
+  "name": "British Free Range Eggs",
+  "brand": "Merevale",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600141596",
+  "name": "Free Range 6 Golden Yolk Eggs",
+  "brand": "Waitrose & Partners",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00198707",
+  "name": "2 Scotch Eggs",
+  "brand": "Marks & Spencers",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489198871",
+  "name": "BRITISH GOLDEN YOLK FREE RANGE EGGS",
+  "brand": "Deluxe",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060156990971",
+  "name": "Eggs",
+  "brand": "Rick Yolk",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "20406103",
+  "name": "Free Range Large Eggs",
+  "brand": "Asda",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00018647",
+  "name": "British Free Range Mixed Size Eggs",
+  "brand": "Simply M&S",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000306004424",
+  "name": "Eggs Large",
+  "brand": "Big ‘N’ Free",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5057753932404",
+  "name": "Brltlsh",
+  "brand": "NI Class A Barn Egg",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175186",
+  "name": "Free Range 6 Large Eggs",
+  "brand": "Woodcote",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5010251564867",
+  "name": "12 Large Free Range Eggs",
+  "brand": "Morrison's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00420044",
+  "name": "FREE RANGE EGG POT",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5060156990476",
+  "name": "RICH YOLK",
+  "brand": "St. Ewe",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4056489175353",
+  "name": "Organic Large Free Range Eggs",
+  "brand": "Woodcote",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00351010",
+  "name": "2 Scotch Eggs",
+  "brand": "Sainsbury's",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00389457",
+  "name": "Half Fat Mature Cheddar",
+  "brand": "Cathedral City",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000326011624",
+  "name": "Tesco golden yoker",
+  "brand": "golden yolker",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "4088600239026",
+  "name": "British Organic Eggs",
+  "brand": "Organic",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000128412773",
+  "name": "6 large free range eggs",
+  "brand": "Coop",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "00389273",
+  "name": "10 mixed size eggs",
+  "brand": "J.James",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "50378265",
+  "name": "Medium Eggs",
+  "brand": "The Happy Egg Co.",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000129351972",
+  "name": "Free range hard boiled eggs",
+  "brand": "Co-op",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000326010832",
+  "name": "happy egg",
+  "brand": "The Happy Egg Co.",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5010251564850",
+  "name": "Free range eggs",
+  "brand": "Morrisons",
+  "category": "Dairy and Eggs"
+ },
+ {
+  "code": "5000116111978",
+  "name": "OMEGA 3 BREADED ALASKA POLLOCK FISH FINGERS",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116111947",
+  "name": "Cod Fish Fingers",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489350804",
+  "name": "Skinless & Boneless Mackerel Fillets in Tomato Sauce",
+  "brand": "Nixe",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489431039",
+  "name": "Omega-3 Fish Fingers",
+  "brand": "Ocean Sea",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600253961",
+  "name": "Breaded Omega 3 Fish Fingers",
+  "brand": "THE FISHMONGER",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000205046990",
+  "name": "Lightly Dusted Sea Salt & Cracked Black Pepper Basa Fillets",
+  "brand": "Young's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00192125",
+  "name": "Tunа Chunks in Spring Water",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000232005915",
+  "name": "Tuna Chunks in Spring Water",
+  "brand": "Princes",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600107004",
+  "name": "Mackerel Fillets in Tomato Sauce",
+  "brand": "The Fishmonger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116128945",
+  "name": "Cod Fish Fingers",
+  "brand": "BirdsEye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5054775579587",
+  "name": "2 Smoked Haddock Fishcakes",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697687150",
+  "name": "Smoked Salmon",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000205046983",
+  "name": "Tempura Battered Lemon & Herb Basa Fillets",
+  "brand": "Youngs",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5391511420780",
+  "name": "A Lightly Smoked Haddock & Salmon Chowder",
+  "brand": "Cully & Sully",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600257266",
+  "name": "10 Breaded Cod Fish Fingers",
+  "brand": "The Fishmonger Aldi",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697737428",
+  "name": "Mackerel In Spring Water",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600370842",
+  "name": "Anchovy Fillets in Olive Oil",
+  "brand": "The Fishmonger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116128914",
+  "name": "Cod Fish Fingers",
+  "brand": "BirdsEye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01766820",
+  "name": "Chunky cod fillet fish fingers",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057373699688",
+  "name": "2 Boneless Salmon Fillets",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000171033635",
+  "name": "Boneless Sardines in Tomato Sauce",
+  "brand": "John West",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600556161",
+  "name": "Fish Fingers",
+  "brand": "Everyday Essentials",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01261448",
+  "name": "Mackerel Fillets in Olive Oil",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000171061492",
+  "name": "TUNA CHUNKS in Spring Water",
+  "brand": "JOHN WEST",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "03341186",
+  "name": "TUNA CHUNKS",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057967621057",
+  "name": "Tuna Chunks In Spring Water",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00328678",
+  "name": "British Mackerel Fillets",
+  "brand": "dawtona",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489664826",
+  "name": "Mackerel fillets in olive oil",
+  "brand": "Nixe",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00456814",
+  "name": "Cod fillet fish fingers",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5052319210767",
+  "name": "Mackerel in Spicy Tomato Sauce",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00080477",
+  "name": "Skinless and boneless mackerel fillets in a tomato sauce",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5018374363237",
+  "name": "Tesco Sardines in Tomato Sauce",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00115292",
+  "name": "Olive Oil",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5018374363251",
+  "name": "Tesco Sardines in Sunflower Oil",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116124114",
+  "name": "Chunky Fish Fingers",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00328586",
+  "name": "Mild Scotish Smoked Salmon",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600099576",
+  "name": "2 Salt & Pepper Dusted Basa Fillets",
+  "brand": "The Fishmonger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5051790009976",
+  "name": "Omega 3 fish fingers",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5018374363411",
+  "name": "Mackerel in tomato sauce",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00389327",
+  "name": "Scottish smoked salmon",
+  "brand": "Sainsbury's SO Organic",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000171053015",
+  "name": "Boneless Sardines in Olive Oil",
+  "brand": "John West",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000205048284",
+  "name": "Light & Crispy Fish Fillets",
+  "brand": "Gastro",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5011826118003",
+  "name": "Sardines in Tomato Sauce",
+  "brand": "Kingfisher",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057753304041",
+  "name": "Tuna Steak with a little spring water",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600058795",
+  "name": "Seafood Sticks",
+  "brand": "The Fishmonger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01123654",
+  "name": "Mackerel Fillets in Spicy Tomato Sauce",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600150796",
+  "name": "Mackerel in tomato sauce",
+  "brand": "The Fishmonger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000232030382",
+  "name": "Skinless and boneless mackerel fillets olive oil",
+  "brand": "Princes",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5036820001342",
+  "name": "Smoked Sockeye Salmon",
+  "brand": "Leap",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317350033",
+  "name": "HECK 97% 6 SAUSAGES",
+  "brand": "HECK",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055251548",
+  "name": "6 Pork Sausages",
+  "brand": "Finnebrogue Naked",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317350040",
+  "name": "Chicken Italia Chipolatas",
+  "brand": "HECK",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317351474",
+  "name": "Simply Chicken 10 Chipolatas",
+  "brand": "HECK",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5013683305527",
+  "name": "Lincolnshire sausages",
+  "brand": "Cauldron",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5010498509218",
+  "name": "Outdoor Bred Proper Porkers 6 British Sausages with rubbed sage",
+  "brand": "The Jolly Hog",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317350408",
+  "name": "Chipolatas",
+  "brand": "Heck",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060084340237",
+  "name": "6 premium pork sausages",
+  "brand": "Black Farmer",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055255102",
+  "name": "Naked Good Little Chipolatas",
+  "brand": "Finnebrogue",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317355687",
+  "name": "6 Sausage Rashers",
+  "brand": "HECK",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5019503047554",
+  "name": "Cocktail Sausages",
+  "brand": "Quorn",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5053947859342",
+  "name": "Pork Sausages",
+  "brand": "Tesco, Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5010498509232",
+  "name": "British Chipolatas",
+  "brand": "The Jolly Hog",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000169149508",
+  "name": "Organic Free Range Pork Sausages",
+  "brand": "Duchy Organic, Waitrose, Waitrose Duchy Organic",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "3154230045984",
+  "name": "Smoked Pork Frankfurters",
+  "brand": "Herta",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055251883",
+  "name": "12 Pork Chipolatas",
+  "brand": "Finnebrogue, Naked Sausages",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057373620309",
+  "name": "Spanish Chorizo",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600213293",
+  "name": "6 Onion & Rosemary Sausages",
+  "brand": "Plant Menu",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01167351",
+  "name": "Taste the Difference 6 Outdoor Bred British Pork Sausages",
+  "brand": "Sainsbury's, Sainsbury’s taste the difference, Taste the difference",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01075045",
+  "name": "Cumberland sausage",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489555872",
+  "name": "Salt & Pepper 10 Chicken Chipolatas",
+  "brand": "Lidl",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5019503047578",
+  "name": "20 Cocktail Sausages",
+  "brand": "Quorn",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4061459916959",
+  "name": "Chicken Sausages",
+  "brand": "Ashfields",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5010204463353",
+  "name": "12 Pork Chipolatas",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060317354543",
+  "name": "Meat-Free Sausages",
+  "brand": "Heck",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000169149539",
+  "name": "Duchy Organic Free Range British Pork Chipolatas",
+  "brand": "Waitrose",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697265716",
+  "name": "4 Signature Pork Sausages",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5053947858932",
+  "name": "British Pork Cumberland Sausages",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060044511059",
+  "name": "6 Surrey Premium Pork Sausages",
+  "brand": "Porky Whites",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5054269765052",
+  "name": "Pork & herb Sausage Patties",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057624360664",
+  "name": "8 Thick Pork Sausages",
+  "brand": "Richmond",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5056053306502",
+  "name": "Vegetarian sausages",
+  "brand": "Linda McCartney's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600040073",
+  "name": "Frankfurters",
+  "brand": "Aldi, The Deli",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5011673403604",
+  "name": "Dino’s Famous",
+  "brand": "",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057624360756",
+  "name": "12 Thick Pork Sausages",
+  "brand": "Richmond",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000169149560",
+  "name": "Organic free range british pork sausages with mixed herbs",
+  "brand": "Waitrose",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5018374441089",
+  "name": "Baked Beans & Pork Sausages in Tomato Sauce",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5053947861079",
+  "name": "10 Pork Sausages",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489296300",
+  "name": "10 Chicken Chipolatas",
+  "brand": "Lidl",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00814188",
+  "name": "2 Classic Pork Sausage Rolls",
+  "brand": "M&S Collection",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5010498509225",
+  "name": "Jolly Hog",
+  "brand": "The Jolly Hog",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4010142026253",
+  "name": "8 Hot Dogs",
+  "brand": "Wikinger",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "29033904",
+  "name": "12 pork chipolatas",
+  "brand": "Marks & Spencers, Select",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600315478",
+  "name": "Chicken Chipolatas",
+  "brand": "Ashfields",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000128752640",
+  "name": "Pork Sausages",
+  "brand": "Co-op Irresistible",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600091709",
+  "name": "Pork chipolata",
+  "brand": "Specially Selected",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "29098583",
+  "name": "BRITISH FREE RANGE 12 PORK CHIPOLATAS",
+  "brand": "M&S COLLECTION",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5063089485682",
+  "name": "6 Classic Pork Sausages",
+  "brand": "Exceptional",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5010292948466",
+  "name": "Chorizo rojano IGP Dulce",
+  "brand": "Artysan",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4056489184652",
+  "name": "Kielbasa slaska",
+  "brand": "Lidl",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600072517",
+  "name": "Baked Beans",
+  "brand": "BRAMWELLS",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5051399182506",
+  "name": "CHICKPEAS IN WATER",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232902450",
+  "name": "Baked Beans in a Rich, Thick, Tomatoey Sauce",
+  "brand": "Branston",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000354800931",
+  "name": "Rice Pudding",
+  "brand": "Ambrosia",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157024886",
+  "name": "Beanz in a rich tomato sauce",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00359047",
+  "name": "Italian Tomato Purée Double Concentrate",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "20522612",
+  "name": "Tomato Purée",
+  "brand": "Baresa",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232844217",
+  "name": "Chickpeas drained",
+  "brand": "Napolina",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01162622",
+  "name": "Chickpeas in water",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012818160154",
+  "name": "Chopped Garlic",
+  "brand": "Very Lazy",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4056489903703",
+  "name": "Chickpeas in Water",
+  "brand": "Freshona",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "20475604",
+  "name": "Baked Beans in a rich tomato sauce",
+  "brand": "NEWGATE",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060430292760",
+  "name": "Protein Power Soup Garden Pea & Spinach",
+  "brand": "BOL",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "20522605",
+  "name": "Tomato Passata",
+  "brand": "Baresa",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232849816",
+  "name": "Five Bean Salad",
+  "brand": "Napolina",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232875303",
+  "name": "Baked Beans",
+  "brand": "Branston",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232001108",
+  "name": "Napolina lentils in water",
+  "brand": "Napolina",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060336505209",
+  "name": "Small chunk pickle",
+  "brand": "Branston",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8001060000261",
+  "name": "Pesto Sun-Dried Tomato",
+  "brand": "Saclà",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012427072206",
+  "name": "Mixed Vegetable and Lentil Soup",
+  "brand": "Baxters",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5013635312160",
+  "name": "Chickpeas In Salted Water",
+  "brand": "KTC",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01167177",
+  "name": "green lentils in water",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060178070866",
+  "name": "Organic baked beans",
+  "brand": "mr organic",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157024855",
+  "name": "Beans In a rich tomato sauce",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8727200500209",
+  "name": "REFRIED BEANS",
+  "brand": "General Mills International Sárl",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8001060002319",
+  "name": "Organic Vegetarian Pesto Basil",
+  "brand": "Saclà",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157062680",
+  "name": "Cream of Chicken Soup",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4061462190681",
+  "name": "Chickpeas in Water",
+  "brand": "Four Seasons",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4008100151611",
+  "name": "Chucrut al estilo bávaro",
+  "brand": "Hengstenberg GmbH & Co. KG",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "20443375",
+  "name": "Grüne Oliven ohne Stein",
+  "brand": "Baresa",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000232844231",
+  "name": "Red Kidney Beans in Water",
+  "brand": "Napolina",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00894531",
+  "name": "Chunky Chicken Vegetable & Grain Broth",
+  "brand": "Marks & Spencers",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8005110630408",
+  "name": "Passata di Pomodoro",
+  "brand": "Mutti",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600247601",
+  "name": "Taco Mixed Beans in a Tomato Sauce",
+  "brand": "Four Seasons",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00427920",
+  "name": "black beans in water",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010046001003",
+  "name": "Green Giant Original Naturally Sweet Corn",
+  "brand": "Green Giant",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018374442277",
+  "name": "Taco Mixed Beans in Spicy Tomato Sauce",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01002553",
+  "name": "Baked Beans in Tomato Sauce",
+  "brand": "Sainsbury's, Hubbard's Foodstore",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000169061046",
+  "name": "Baked Beans In Tomato Sauce",
+  "brand": "Essential Waitrose",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5051399183589",
+  "name": "Cannellini Beans In Water",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157062673",
+  "name": "Cream of Tomato Soup",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053308742",
+  "name": "Vegetable and roast chicken soup",
+  "brand": "Yorkshire Provender",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053305703",
+  "name": "Classic Chicken",
+  "brand": "New Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053305802",
+  "name": "Vegetable soup",
+  "brand": "New Covent Garden",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5391511420209",
+  "name": "CHICKEN & VEGETABLE SOUP",
+  "brand": "CULLY & SULLY",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000118203503",
+  "name": "Chicken & Mushroom Flavour",
+  "brand": "POT noodle",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053307684",
+  "name": "Creamy tomato Soup",
+  "brand": "New Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053305826",
+  "name": "Covent garden soup",
+  "brand": "Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053308803",
+  "name": "Chicken & Lentil with Butternut Squash",
+  "brand": "Yorkshire Provender",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01799095",
+  "name": "Lentil Dhal Soup",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060430292784",
+  "name": "Butternut squash & chilli immunity power soup",
+  "brand": "BOL",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01498257",
+  "name": "Spicy tomato, lentil and red pepper soup",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060430291909",
+  "name": "Spanish butter bean stew",
+  "brand": "BOL",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053305789",
+  "name": "Mushroom soup",
+  "brand": "Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060262489741",
+  "name": "Rice noodles chick-n ramen",
+  "brand": "Itsu",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5034124007626",
+  "name": "Indian Lentil & Spinach Dhal",
+  "brand": "Tideford Organics",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5052003557963",
+  "name": "THREE BEAN CHILLI",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060262485262",
+  "name": "Katsu rice noodles cup",
+  "brand": "Itsu",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060262485408",
+  "name": "Miso Easy (Traditional)",
+  "brand": "Itsu",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157062734",
+  "name": "Lentil Soup heinz",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600068367",
+  "name": "Cream of Tomato Soup",
+  "brand": "Aldi Bramwells",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053305741",
+  "name": "Spiced Butternut soup",
+  "brand": "New Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8712566479528",
+  "name": "intense rich beef",
+  "brand": "Knorr",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157062741",
+  "name": "Vegetable Soup",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053308780",
+  "name": "Moroccan vegetable tagine soup",
+  "brand": "Yorkshire provender",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000157062758",
+  "name": "Cream of Tomato Soup",
+  "brand": "Heinz",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00851985",
+  "name": "Spiced Lentil & Tomato Soup",
+  "brand": "Marks & Spencers",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060430292746",
+  "name": "protein power soup red pepper, tomato & lentil",
+  "brand": "BOL",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00122030",
+  "name": "Sweet potato coconut and chilli soup",
+  "brand": "Sainsbury's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5063250549274",
+  "name": "Cream Of Tomato Soup",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "01538229",
+  "name": "Moroccan Style Chicken & Chickpea Soup",
+  "brand": "Sainsbury's, Sainsbury's Taste The Difference",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012427212404",
+  "name": "Super Good Pea, Broccoli and Basil Pesto",
+  "brand": "Baxters",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060660910588",
+  "name": "MY GOODNESS",
+  "brand": "MY SOUPER STARS",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012427141100",
+  "name": "Country Garden Soup",
+  "brand": "Baxters",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5036589255451",
+  "name": "CREAM OF TOMATO",
+  "brand": "Yeo Valley",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012427142701",
+  "name": "Cream of Tomato",
+  "brand": "Baxters",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5036589255475",
+  "name": "Leek & Potato Soup",
+  "brand": "Yeo Valley",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060660910038",
+  "name": "Soup Roasted Carrot Ginger",
+  "brand": "NOURISH + DIGEST",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5056053309978",
+  "name": "Pumpkin Spice Soup",
+  "brand": "New Covent Garden Soup Co",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060660910557",
+  "name": "Pea Leek Watercress Soup",
+  "brand": "Nourish",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060960662309",
+  "name": "Broth For Noodles Sesame Chicken",
+  "brand": "Itsu",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060430208730",
+  "name": "Immunity power soup butternut squash",
+  "brand": "BOL",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5012427142503",
+  "name": "Chicken broth",
+  "brand": "Baxters",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "00163514",
+  "name": "chicken stock",
+  "brand": "Marks & Spencers",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029000016",
+  "name": "Weetabix",
+  "brand": "Weetabix",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5059319030517",
+  "name": "Corn Flakes",
+  "brand": "Kellogg's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357012497",
+  "name": "simply nutty muesli",
+  "brand": "dorset cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5070000126579",
+  "name": "Granola Super Nutty",
+  "brand": "Bio&Me",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029000801",
+  "name": "Weetabix",
+  "brand": "Weetabix Limited",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600247519",
+  "name": "Wheat bisk",
+  "brand": "Harvest morn",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029000504",
+  "name": "Whole wheat cereal with added vitamins and iron. 12 Biscuits",
+  "brand": "Weetabix Limited",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029226188",
+  "name": "Muesli Recipe",
+  "brand": "Alpen",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5070000126548",
+  "name": "GRANOLA LOW SUGAR, NATURALLY",
+  "brand": "Bio&Me",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5099801003339",
+  "name": "Organic Jumbo Oats",
+  "brand": "Flahavan's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "7613287194374",
+  "name": "Bitesize Shredded Wheat",
+  "brand": "Nestlé",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357804764",
+  "name": "Nutty Granola",
+  "brand": "Dorset Cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029229035",
+  "name": "CRISPY MINIS CHOCOLATE CHIP",
+  "brand": "Weetabix",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000108022152",
+  "name": "PORRIDGE OATS",
+  "brand": "Quaker",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "7613031473113",
+  "name": "Shredded wheat",
+  "brand": "Nestlé",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000436857112",
+  "name": "Malt Wheats Toasty Crunch",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5057753158422",
+  "name": "BRAN FLAKES",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060201621805",
+  "name": "chocolate chunks granola protein boosted",
+  "brand": "Fuel",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600056135",
+  "name": "Organic Jumbo Porridge Oats",
+  "brand": "Kavanagh's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060092030977",
+  "name": "Lizis high protein granola nuts and seeds",
+  "brand": "Lizi's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "7613287152183",
+  "name": "Shreddies",
+  "brand": "Nestlé",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000119117342",
+  "name": "Wheat Biscuits",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357012534",
+  "name": "Simply Fruity muesli",
+  "brand": "Dorset cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4056489438564",
+  "name": "Granola coconut, cashew and almond",
+  "brand": "Crownfield",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8410076600790",
+  "name": "Nature Valley Crunchy Oats & Honey",
+  "brand": "Nature Valley, General Mills",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357804849",
+  "name": "oat granola",
+  "brand": "dorset cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060853640131",
+  "name": "Protein granola",
+  "brand": "Bio&me",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5060482841565",
+  "name": "Nutty Granola",
+  "brand": "deliciously ella",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357012350",
+  "name": "Gloriously nutty muesli",
+  "brand": "dorset cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4056489239956",
+  "name": "Honey and seed granola",
+  "brand": "Lidl",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000127062092",
+  "name": "Bran Flakes",
+  "brand": "Kellogg's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010477347312",
+  "name": "Simply Granola with a hint of honey",
+  "brand": "Jordans",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4056489159506",
+  "name": "LOW SUGAR Granola ORIGINAL",
+  "brand": "Crownfield",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8445291301948",
+  "name": "Multigrain Cheerios",
+  "brand": "Nestlé",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5059319029702",
+  "name": "Rice Krispies",
+  "brand": "Kellogg's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5018357012411",
+  "name": "Simply Delicious Muesli",
+  "brand": "Dorset Cereals",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010029202410",
+  "name": "Weetabix",
+  "brand": "Weetabix",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010477353115",
+  "name": "Crunchy Oat Granola Raisin & Almond",
+  "brand": "Jordans",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600169934",
+  "name": "Muesli Swiss Style",
+  "brand": "Harvest Morn",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5010477364654",
+  "name": "Added Sugar Granola Triple Nut",
+  "brand": "Jordans",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000108022176",
+  "name": "Porage Oats Traditional Smooth Cut",
+  "brand": "Scott's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000436616443",
+  "name": "Corn Flakes",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5013803001070",
+  "name": "low sugar granola whole grain oats, almonds & seeds",
+  "brand": "Eat Natural",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5000119117359",
+  "name": "Wheat Biscuits",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5059319029016",
+  "name": "SPECIAL K The Original",
+  "brand": "Kellogg's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600247458",
+  "name": "Wheaties Original",
+  "brand": "Harvest Morn",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4088600326252",
+  "name": "Bran Flakes",
+  "brand": "Aldi",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "4056489825623",
+  "name": "Scottish Porridge Oats",
+  "brand": "Crownfield",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5059319033501",
+  "name": "Cornflakes",
+  "brand": "Kellogg's",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "5052003786561",
+  "name": "Tesco No Added Sugar or Salt Swiss Style Muesli",
+  "brand": "Tesco",
+  "category": "Tins and Packets"
+ },
+ {
+  "code": "8001665705073",
+  "name": "Rana Spinach and Ricotta Fresh Tortelloni",
+  "brand": "Rana",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354924712",
+  "name": "Medium Egg Noodles",
+  "brand": "Sharwood's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5057545807132",
+  "name": "Spinach and Ricotta Tortelloni",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354405099",
+  "name": "Chicken Noodles",
+  "brand": "Batchelors",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00336789",
+  "name": "Spinach & Ricotta Tortelloni",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000119319906",
+  "name": "WHOLEWHEAT FUSILLI",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489632078",
+  "name": "Fusilli Integrali",
+  "brand": "Combino",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060262485286",
+  "name": "Rice noodles Satay flavour",
+  "brand": "Itsu",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060262485583",
+  "name": "Chicken Gyoza Dinner Dumplings",
+  "brand": "itsu",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489365310",
+  "name": "Medium Egg Noodles",
+  "brand": "Lidl, Taste Of",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010338103767",
+  "name": "Medium Egg Noodles",
+  "brand": "Blue Dragon",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010338103781",
+  "name": "Wheat noodles whole wheat",
+  "brand": "Blue Dragon",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5052909539339",
+  "name": "Medium Egg Noodles",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8001665705066",
+  "name": "mushroom & mascarpone tortelloni",
+  "brand": "Rana",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000118203664",
+  "name": "POT noodle Chicken & Mushroom flavour",
+  "brand": "KING",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00322775",
+  "name": "Wholewheat Medium Noodles",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00322768",
+  "name": "Medium Egg Noodles",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060262485309",
+  "name": "Rice noodles chilli miso",
+  "brand": "itsu",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060262489932",
+  "name": "udon noodles",
+  "brand": "itsu",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8001665705059",
+  "name": "Aubergine Parmigiana Fresh Tortelloni",
+  "brand": "Rana",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354404009",
+  "name": "Pasta 'N' Sauce Cheese & Broccoli",
+  "brand": "Batchelors",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600401096",
+  "name": "Medium Egg Noodles",
+  "brand": "Aldi, Asia Specialities",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "0702811594777",
+  "name": "Noodles",
+  "brand": "Bare naked foods, BareNaked Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489175599",
+  "name": "Egg noodles",
+  "brand": "Lidl",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5051140350352",
+  "name": "WHOLEWHEAT PENNE",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000119532305",
+  "name": "Fusilli",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00435154",
+  "name": "Basil and Pine Nut Ravioli",
+  "brand": "Sainsbury's, Sainsbury's Taste the Difference",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600206462",
+  "name": "Red Lentil & Beetroot Fusilli",
+  "brand": "Aldi Free From Gluten Free, The Foodie Market",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489799009",
+  "name": "Fusilli",
+  "brand": "Combino",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000232024602",
+  "name": "Spaghetti no. 6",
+  "brand": "Napolina",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354924729",
+  "name": "Fine egg noodles",
+  "brand": "Sharwood's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8001665717892",
+  "name": "Spinach & Mozzarella Filled Pan-Fry Gnocchi",
+  "brand": "Rana",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600206486",
+  "name": "Chickpea Fusilli Legume Pasta",
+  "brand": "Free From",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600206479",
+  "name": "Green Pea Penne",
+  "brand": "The Foodie Market",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010338301385",
+  "name": "Medium Noodles - wok ready",
+  "brand": "Blue Dragon",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8851876201549",
+  "name": "Instant Rice Noodles",
+  "brand": "MAMA",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5057967394784",
+  "name": "Spinach, Buffalo Ricotta, Pine Nuts Girasoli",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489845492",
+  "name": "Tagliatelle bronze die pasta",
+  "brand": "Deluxe",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5057545092514",
+  "name": "SPAGHETTI",
+  "brand": "HEARTY FOOD CO.",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00434973",
+  "name": "Butternut Squash & Sage Ravioli",
+  "brand": "",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600104751",
+  "name": "Egg Noodles",
+  "brand": "Nature's pick",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000232024725",
+  "name": "Rigatoni",
+  "brand": "Napolina",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600401270",
+  "name": "Whole wheat fusilli",
+  "brand": "Cucina",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5056053308667",
+  "name": "Thai Green Chicken Noodles Soup",
+  "brand": "Yorkshire Provender",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489633112",
+  "name": "Linguine Bronze Die Pasta",
+  "brand": "Deluxe, Lidl",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5057545807217",
+  "name": "Tortelloni Four Cheese",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489009191",
+  "name": "Tortelloni Ricotta et épinards",
+  "brand": "LIDL",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5018095004341",
+  "name": "Spanish Style Grains",
+  "brand": "Merchant Gourmet",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157992662",
+  "name": "Basmati & Wild Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600206721",
+  "name": "SPANISH STYLE GRAINS",
+  "brand": "WORLDWIDE FOODS",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600157962",
+  "name": "Classic Wholegrain Rice",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5056215600431",
+  "name": "Brown, Red & Wild Rice",
+  "brand": "Merchant Gourmet",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5051008067439",
+  "name": "Wholegrain Rice",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489222446",
+  "name": "Microwave Wholegrain Rice",
+  "brand": "Taste of",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489240853",
+  "name": "Wholegrain red & wild microwavable rice",
+  "brand": "Lidl",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157120706",
+  "name": "Wholegrain Basmati & Quinoa Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034015098",
+  "name": "Wholegrain",
+  "brand": "Ben's Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600043364",
+  "name": "Wholegrain Rice, Quinoa, Pumpkin & Sunflower Seeds",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034014152",
+  "name": "Spicy Mexican Style",
+  "brand": "Ben's Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600043357",
+  "name": "Special Wholegrain, Wild & Red Rice",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600157924",
+  "name": "Classic Basmati Rice",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157888156",
+  "name": "Pilau Basmati Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5016805010156",
+  "name": "Basmati Rice",
+  "brand": "Veetee",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000358218312",
+  "name": "Basmati Rice",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600165417",
+  "name": "Wholegrain Rice & Quinoa",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5063334012687",
+  "name": "Basmati Rice",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157888163",
+  "name": "Lime & Coriander Basmati Rice",
+  "brand": "Tilda Limited",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034013674",
+  "name": "LONG GRAIN",
+  "brand": "Ben's Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157996738",
+  "name": "Sticky Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000119410696",
+  "name": "Brown Rice",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034013803",
+  "name": "Mexican Style Rice",
+  "brand": "Bens Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5016805010255",
+  "name": "Sticky Rice",
+  "brand": "VEETEE",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157996752",
+  "name": "Golden Vegetable Rice",
+  "brand": "Tilda, Tilda Limited",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157670119",
+  "name": "Wholegrain Brown Basmati Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157995403",
+  "name": "Fragrant Jasmine Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034014206",
+  "name": "Bens Original Wholegrainn Spicy Mexican Style Rice",
+  "brand": "bens original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600134086",
+  "name": "Special Coconut Rice",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157888316",
+  "name": "Coconut Basmati Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8001420009118",
+  "name": "Risotto Rice",
+  "brand": "Riso Gallo SpA",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157888125",
+  "name": "Tilda Steamed Egg Fried Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600157931",
+  "name": "Classic Long Grain Rice",
+  "brand": "Aldi Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034013735",
+  "name": "EGG FRIED RICE",
+  "brand": "Ben's Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5050665038820",
+  "name": "Japanese Style Katsu Curry Rice",
+  "brand": "Naked",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5016805010217",
+  "name": "Veetee Thai Jasmine Rice",
+  "brand": "Veetee",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489649694",
+  "name": "Spanish Style Grains",
+  "brand": "Lidl",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000119309235",
+  "name": "Basmati Rice",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489240792",
+  "name": "spicy Mexican style microwave rice",
+  "brand": "Lidl",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5010034013681",
+  "name": "Basmati",
+  "brand": "Ben's Original",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600289007",
+  "name": "Brown Rice",
+  "brand": "Aldi",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5011157671222",
+  "name": "Brown Basmati Rice",
+  "brand": "Tilda",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600289137",
+  "name": "Classic Basmati Rice",
+  "brand": "Worldwide Foods",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5057008025165",
+  "name": "GOLDEN VEGETABLE RICE",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50457236",
+  "name": "Tomato Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50457250",
+  "name": "Tomato Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060228323799",
+  "name": "Heavenly Houmous",
+  "brand": "Ramona's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50457243",
+  "name": "Heinz Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8718114724485",
+  "name": "mayonnaise",
+  "brand": "Hellmann's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000111046244",
+  "name": "HP Sauce",
+  "brand": "HP",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8720182592446",
+  "name": "Real Mayonnaise",
+  "brand": "Hellmann's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8001060375109",
+  "name": "Classic BASIL PESTO",
+  "brand": "Saclà",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060092690331",
+  "name": "Real Mayonnaise",
+  "brand": "Stokes",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157143037",
+  "name": "Seriously good mayonnaise",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8722700479475",
+  "name": "REAL MAYONNAISE",
+  "brand": "Hellmann's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000184321071",
+  "name": "REAL MAYONNAISE",
+  "brand": "Hellmann's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000184321064",
+  "name": "Majoneesi",
+  "brand": "Hellmann's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "7290104507045",
+  "name": "Sabra Houmous Extra",
+  "brand": "Sabra",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600003429",
+  "name": "Houmous",
+  "brand": "The Deli",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "01784060",
+  "name": "SO organic Mayonnaise",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157079602",
+  "name": "Tomato Ketchup 50% Less Sugar & Salt",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "0043647868039",
+  "name": "TOMATO KETCHUP",
+  "brand": "Tiptree",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060228323980",
+  "name": "Jalapeño Ramona's Heavenly Houmous",
+  "brand": "Ramona's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000111041836",
+  "name": "Worcestershire Sauce",
+  "brand": "Lea & Perrins",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354908248",
+  "name": "Original Custard powder",
+  "brand": "Bird's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489559795",
+  "name": "Green Pesto with Basil",
+  "brand": "Baresa",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157140920",
+  "name": "Tomato Ketchup Zero Sugar & Salt",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000119560445",
+  "name": "ITALIAN TOMATO PASSATA",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157146342",
+  "name": "HEINZ TOMATO, GRANA PADANO & MASCARPONE PASTA SAUCE",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00302661",
+  "name": "Organic Houmous ~ With added extra virgin olive oil",
+  "brand": "Marks & Spencers",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50147588",
+  "name": "Colman's English Mustard",
+  "brand": "Colman's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000111047517",
+  "name": "HP Sauce",
+  "brand": "HP",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4088600054513",
+  "name": "Pesto Alla Genovese",
+  "brand": "Specially Selected",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50157709",
+  "name": "Organic Tomato Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354168550",
+  "name": "Tomato & Basil Sauce",
+  "brand": "Loyd Grossman",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "8715700423951",
+  "name": "Tomato Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5052004706292",
+  "name": "Green Pesto",
+  "brand": "Tesco",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157146298",
+  "name": "SUN-RIPENED CHERRY TOMATO & BASIL",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000354800870",
+  "name": "Devon Custard",
+  "brand": "Ambrosia",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "0041500007229",
+  "name": "French's Classic Yellow Mustard",
+  "brand": "French's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "01853315",
+  "name": "Sainsbury's Italian Passata",
+  "brand": "Sainsbury's",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "00349222",
+  "name": "Organic Houmous",
+  "brand": "Sainsbury's, So Organic",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "50157655",
+  "name": "Chef Ketchup",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5060092690461",
+  "name": "Tomato Ketchup",
+  "brand": "Stokes",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "0787099923204",
+  "name": "All Natural Avocado Oil Mayo",
+  "brand": "Dr Wills",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000111041843",
+  "name": "Worcestershire Sauce",
+  "brand": "Lea & Perrins",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "4056489519706",
+  "name": "REAL MAYONNAISE",
+  "brand": "BATTS",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5020580016999",
+  "name": "SRIRACHA HOT CHILLI SAUCE",
+  "brand": "THAI DRAGON",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157076427",
+  "name": "Light Mayonnaise",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157143075",
+  "name": "Light Mayonnaise",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000157075154",
+  "name": "Salad Cream Original",
+  "brand": "Heinz",
+  "category": "Pasta, Rice and Cooking Sauces"
+ },
+ {
+  "code": "5000168036755",
+  "name": "Digestives The ORIGINAL",
+  "brand": "McVitie's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0612322000202",
+  "name": "Fruit & Seed Oatcakes",
+  "brand": "Nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0039047011304",
+  "name": "Shortbread Fingers",
+  "brand": "Walker’s",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232201948",
+  "name": "Cheese Oatcakes",
+  "brand": "nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232200545",
+  "name": "Fine Milled Oatcakes",
+  "brand": "nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059512738814",
+  "name": "All butter shortbread fingers",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232202556",
+  "name": "Dark Chocolate Chip Oat Biscuits",
+  "brand": "nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0072417196379",
+  "name": "Shortbread Fingers",
+  "brand": "Paterson's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622202018701",
+  "name": "Bolachas Belvita Breakfast Milk & Cereals",
+  "brand": "Belvita",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622201499679",
+  "name": "Le Petit Beurre",
+  "brand": "LU",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00672566",
+  "name": "All Butter Scottish Shortbread Fingers",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232202952",
+  "name": "Fine Milled Oatcakes",
+  "brand": "Nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00019101",
+  "name": "SHORTBREAD all butter fingers",
+  "brand": "Sainsbury's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00130509",
+  "name": "Wheat Biscuits",
+  "brand": "Sainsbury's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232201047",
+  "name": "Stem Ginger Oat Biscuits",
+  "brand": "Nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4088600107998",
+  "name": "Shortbread Fingers",
+  "brand": "Bakers Selection",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0061232200293",
+  "name": "Oatcakes - Organic",
+  "brand": "Nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168001210",
+  "name": "McVities Rich Tea Biscuits",
+  "brand": "McVitie's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0072417143700",
+  "name": "Raspberry Flavor Shortcake Cookies",
+  "brand": "Jammie Dodgers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "50168101",
+  "name": "CHEDDARS ORIGINAL",
+  "brand": "JACOB'S",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168085555",
+  "name": "Melts Original",
+  "brand": "Carr's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622202232633",
+  "name": "Soft Bakes Choc Chips",
+  "brand": "Belvita",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0612322000219",
+  "name": "Fruit & Seed Oatcakes on the go",
+  "brand": "Nairn's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210740427",
+  "name": "Belvita Crunchy Cocoa with Choc Chips",
+  "brand": "Belvita",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168194189",
+  "name": "Digestives Milk Chocolate",
+  "brand": "McVitie's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622201766375",
+  "name": "Soft Bakes Blueberry",
+  "brand": "Belvita, Mondelez",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622202219214",
+  "name": "Brunch Choc Chip",
+  "brand": "Cadbury",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622300315283",
+  "name": "Oreo Original Challenge",
+  "brand": "Oreo",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0652655001156",
+  "name": "Dark Chocolate Ginger",
+  "brand": "Border",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5010029219494",
+  "name": "Redy Brek",
+  "brand": "Weetabixfood",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5015168000026",
+  "name": "Oatcakes",
+  "brand": "Stockan's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5054402919854",
+  "name": "BOURBON CREAMS",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168197586",
+  "name": "Fruit & Oat Bakes Apple",
+  "brand": "Go Ahead",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059697770203",
+  "name": "Salt & pepper crackers",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "20018924",
+  "name": "Ginger Nuts",
+  "brand": "Tower Gate",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622202230998",
+  "name": "Soft Bakes Choco Hazelnut Flavour",
+  "brand": "Belvita",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5010975030020",
+  "name": "Tunnocks Teacakes Chocolate 6pk",
+  "brand": "Thomas Tunnock Ltd",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5057753083922",
+  "name": "Wheat Biscuits",
+  "brand": "Stockwell",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5050974000556",
+  "name": "Fruit Crunch Crisp",
+  "brand": "Ryvita",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4088600226736",
+  "name": "Savoury Crackers Lightly Salted",
+  "brand": "Savour Bakes",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168164045",
+  "name": "Ginger Nuts",
+  "brand": "McVitie's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4017100207136",
+  "name": "CHOCO LEIBNIZ milk",
+  "brand": "Bahlsen",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "50168064",
+  "name": "Penguin Biscuit Bar",
+  "brand": "McVitie's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "20018986",
+  "name": "Rich Tea",
+  "brand": "Tower Gate",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000137440903",
+  "name": "Digestive Biscuits with Wheatgerm",
+  "brand": "Hovis",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5410126676037",
+  "name": "LOTUS BISCOFF Original Pocket Format Familial - 248g (16x2p)",
+  "brand": "Lotus",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5010204049458",
+  "name": "Finest Scottish Shortbread Fingers",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5410126656022",
+  "name": "Biscoff",
+  "brand": "Lotus",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5010975070095",
+  "name": "Tunnock's Caramel Wafer Biscuits",
+  "brand": "Tunnock's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210584724",
+  "name": "Dark chocolate",
+  "brand": "GREEN & BLACK'S ORGANIC",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210578464",
+  "name": "Organic 70% Dark Chocolate Bar",
+  "brand": "Green & Black's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059697731860",
+  "name": "Dark Chocolate",
+  "brand": "Tesco Finest",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "20995553",
+  "name": "Шоколад 85% какаова маса",
+  "brand": "J.D: Gross",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059697684616",
+  "name": "Dark Chocolate",
+  "brand": "Tesco Finest",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059697710001",
+  "name": "Dark Milk Chocolate",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4088600132334",
+  "name": "85% Cocoa - Dark Chocolate",
+  "brand": "Moser Roth",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "8717677339914",
+  "name": "Milk Chocolate",
+  "brand": "Tony's Chocolonely",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210580092",
+  "name": "Organic Milk Chocolate 37% Cocoa",
+  "brand": "Green & Black's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00938150",
+  "name": "single origin milk chocolate",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000128981330",
+  "name": "85% Cocoa Dark Chocolate",
+  "brand": "Co-op Irresistible",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4088600132341",
+  "name": "70% Dark Chocolate",
+  "brand": "Moser Roth",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060719920001",
+  "name": "Absolute black dark chocolate",
+  "brand": "GREAT BRITISH CONFECTIONERY GROUP LIMITED, Montezuma's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "1230000097048",
+  "name": "HAZELNUT BUTTER DARK CHOCOLATE",
+  "brand": "Hu",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210249661",
+  "name": "Dark Chocolate",
+  "brand": "Cadbury Bournville",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00557825",
+  "name": "dark chocolate",
+  "brand": "M&S Collection",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "3046920028400",
+  "name": "lindt",
+  "brand": "Lindt",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060719920285",
+  "name": "Black Forest cherry dark chocolate",
+  "brand": "Montezuma's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00392754",
+  "name": "80% Dark Chocolate",
+  "brand": "Sainsbury's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "8717677339938",
+  "name": "milk chocolate with caramel pieces and sea salt",
+  "brand": "Tony's Chocolonely",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "29398003",
+  "name": "Dark milk chocolate with blood orange",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00392778",
+  "name": "Single Estate Venezuelan Dark clChocolate",
+  "brand": "Sainsbury's, Sainsbury's taste the difference",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060719920162",
+  "name": "Happy Hippy 74% Cocoa Organic Orange & Geranium Dark Chocolate",
+  "brand": "Montezuma's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622201148782",
+  "name": "DAIRY MILK",
+  "brand": "Cadbury",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000426171518",
+  "name": "AFTER EIGHT Coffret 300g",
+  "brand": "After Eight, Nestlé, Nestle UK Limited",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000169567555",
+  "name": "Dark Chocolate",
+  "brand": "Waitrose & Partners",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00392730",
+  "name": "Ugandan dark chocolate",
+  "brand": "Sainsbury's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00938112",
+  "name": "Intense Dark Chocolate 85% Cocoa Solids",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "1230000097055",
+  "name": "ALMOND BUTTER + CRISPY QUINOA DARK CHOCOLATE",
+  "brand": "Hu",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "20177218",
+  "name": "Chocolat 70% caramel",
+  "brand": "Lidl",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "1230000097062",
+  "name": "NUT BUTTER FILLED CASHEW BUTTER + PURE VANILLA BEAN DARK CHOCOLATE",
+  "brand": "Hu",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622201786373",
+  "name": "Green & Blacks Smooth Mint",
+  "brand": "Green & Blacks",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "1230000097024",
+  "name": "Vanilla Crunch Dark Chocolate",
+  "brand": "Hu",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000169608036",
+  "name": "Belgian dark chocolate",
+  "brand": "Waitrose",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5011835102390",
+  "name": "Organic Dark Cooking Chocolate",
+  "brand": "Green & Black's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000169566558",
+  "name": "Dark Chocolate",
+  "brand": "Waitrose",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "3046920028417",
+  "name": "Mint Intense Dark Chocolate",
+  "brand": "Lindt Excellence",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "20177201",
+  "name": "Шоколад с 6% парченца малини",
+  "brand": "J.D: Gross",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060430551690",
+  "name": "Dark & Salted Caramel Vegan Chocolate",
+  "brand": "raw halo",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5054781841210",
+  "name": "Madagascan Dark Chocolate",
+  "brand": "Asda Extra Special, Extra Special",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "8717677339877",
+  "name": "Dark chocolate with almond pieces and sea salt",
+  "brand": "Tony's Chocolonely",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "29398065",
+  "name": "dark chocolate with freeze-dried raspberries",
+  "brand": "M&S COLLECTION",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000169567418",
+  "name": "Milk Single Origin Chocolate",
+  "brand": "Waitrose",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5057172578825",
+  "name": "Ugandan dark chocolate",
+  "brand": "Asda",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000189120563",
+  "name": "Menier Swiss Dark Chocolate",
+  "brand": "Menier",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "3664346348706",
+  "name": "Chocolate Orange",
+  "brand": "Terry's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "7622210584717",
+  "name": "Ginger 60% Cocoa Bar",
+  "brand": "Green & Black's, Mondelez Schweiz GmbH",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "3046920028424",
+  "name": "Caramel with a Touch of Sea Salt Dark Chocolate",
+  "brand": "Lindt Excellence",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "1230000097031",
+  "name": "Crunchy Mint dark chocolate",
+  "brand": "Hu",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764128104",
+  "name": "Chips",
+  "brand": "Kettle",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5055958706288",
+  "name": "Smoky Barbecue Crunch",
+  "brand": "graze",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764128128",
+  "name": "sea salt & BALSAMIC vinegar of modena",
+  "brand": "Kettle",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5059697729072",
+  "name": "Tortilla chips",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5057373749130",
+  "name": "Ready Salted Crisps",
+  "brand": "Tesco Finest",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764003395",
+  "name": "Chipotle & lime",
+  "brand": "Manomasa",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "51000005",
+  "name": "Walkers Cheese & Onion crisps",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060283762212",
+  "name": "Proper Chips Barbecue Lentil",
+  "brand": "Proper",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5053990179060",
+  "name": "Sour Cream & Onion",
+  "brand": "Pringles",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328028873",
+  "name": "sensations",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328029146",
+  "name": "Chilli Heatwave Flavour Corn Chips",
+  "brand": "Doritos",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "01708752",
+  "name": "Just Snax Tortilla Chips",
+  "brand": "Sainsbury's basics",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328376677",
+  "name": "Walkers Ready Salted Crisps 6pk",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5016451062110",
+  "name": "SEA SALTED POTATO CRISPS",
+  "brand": "Seabrook",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "01294231",
+  "name": "Sainsbury tortillas",
+  "brand": "Sainsbury's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000237117446",
+  "name": "ORIGINAL SALTED POTATO RINGS",
+  "brand": "Hula Hoops",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000436405719",
+  "name": "Lightly Sea Salted Hand Cooked Crisps",
+  "brand": "Tesco Finest",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5057545696439",
+  "name": "Tortilla Chips",
+  "brand": "Stockwell & Co.",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764003142",
+  "name": "Lightly Salted Potato chips",
+  "brand": "Kettle",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000237130612",
+  "name": "Pom-Bear Original 6pk",
+  "brand": "Pom-Bear",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000237132296",
+  "name": "Potato Snacks",
+  "brand": "POM-BEAR",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060042643325",
+  "name": "Furrows Sea Salted imp",
+  "brand": "Tyrrell's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060283762427",
+  "name": "Salt & Vinegar Lentil Chips",
+  "brand": "Proper Chips",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5010228005157",
+  "name": "NAKED OVEN CHIPS",
+  "brand": "McCain",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5055958704123",
+  "name": "Honey Roast Crunch",
+  "brand": "Graze",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4056489296454",
+  "name": "Lentil bites sea salt",
+  "brand": "Lidl",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328154893",
+  "name": "Sweet Chilli flavour wholegrain snack",
+  "brand": "Sun Bites",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764003371",
+  "name": "Manchego & Green Olive",
+  "brand": "Manomasa",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000168035031",
+  "name": "Mini Cheddars",
+  "brand": "Pladis",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5053990167807",
+  "name": "Pringles Original",
+  "brand": "Pringles",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060283762366",
+  "name": "Salt & Vinegar Lentil Chips",
+  "brand": "Proper Chips",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4088600214689",
+  "name": "Lightly Salted Tortilla Chips",
+  "brand": "essentials",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328250687",
+  "name": "Snack a Jacks Minis Rice & Corn Cakes Zingy Salt & Vinegar",
+  "brand": "Snack a Jacks",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328015897",
+  "name": "oven baked cheese & onion flavour potato snack",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5056051802419",
+  "name": "Veg crisps",
+  "brand": "Tyrrell's",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328270548",
+  "name": "Ready Salted Grab Bag Crisps",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764003319",
+  "name": "Serrano chilli & yucatan honey",
+  "brand": "Manomasa",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "4056489296461",
+  "name": "Hummus bites tomato and basil",
+  "brand": "Snaktastic",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764003111",
+  "name": "Lightly Salted Potato Chips",
+  "brand": "Kettle",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5017764130787",
+  "name": "Sweet Chilli & Sour Cream Potato Chips",
+  "brand": "Kettle",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328435756",
+  "name": "Sour Cream & Cracked Black Pepper Flavour Wholegrain Snack",
+  "brand": "Sunbites",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328015927",
+  "name": "oven baked sea salt",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328028613",
+  "name": "Cool Original Flavour Corn Chips",
+  "brand": "Doritos",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "29436637",
+  "name": "100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060321390407",
+  "name": "Tortilla Chips",
+  "brand": "Luchito Mexican",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5060292308500",
+  "name": "Sea Salt & Vinegar Potato Chips",
+  "brand": "Popchips",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "00722803",
+  "name": "Lightly sea salted hand cooked crisps",
+  "brand": "Marks & Spencers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000358754346",
+  "name": "Prawn Crackers",
+  "brand": "Tesco",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "5000328028651",
+  "name": "Tangy Cheese Flavour Corn Chips",
+  "brand": "Doritos",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "51000009",
+  "name": "Salt and Vinegar Flavour Potato Crisps",
+  "brand": "Walkers",
+  "category": "Snacks and Biscuits"
+ },
+ {
+  "code": "0196633965912",
+  "name": "Spring Water",
+  "brand": "Kirkland Signature",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730046",
+  "name": "British Sparkling Spring Water Raspberries",
+  "brand": "Dash",
+  "category": "Drinks"
+ },
+ {
+  "code": "3068320014067",
+  "name": "Evian 75cl PET",
+  "brand": "Evian",
+  "category": "Drinks"
+ },
+ {
+  "code": "3068320130040",
+  "name": "Natural Mineral Water",
+  "brand": "Evian",
+  "category": "Drinks"
+ },
+ {
+  "code": "5034033000220",
+  "name": "APPLE + ELDERFLOWER",
+  "brand": "VIT-HIT",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489609490",
+  "name": "Water",
+  "brand": "Carrick Glen",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730206",
+  "name": "Peaches Sparkling Water",
+  "brand": "DASH WATER",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270000515",
+  "name": "Carbonated Natural Mineral Water (Nestlé, San Pellegrino)",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270018213",
+  "name": "Natural mineral water",
+  "brand": "Nestlé, San Pellegrino, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000034335",
+  "name": "Smart Water",
+  "brand": "smartwater",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730657",
+  "name": "Lime Sparkling Water",
+  "brand": "DASH",
+  "category": "Drinks"
+ },
+ {
+  "code": "5033022002269",
+  "name": "Water",
+  "brand": "ICE VALLEY",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613031214839",
+  "name": "Still water",
+  "brand": "Buxton",
+  "category": "Drinks"
+ },
+ {
+  "code": "3068320055008",
+  "name": "Evian 500ml",
+  "brand": "Evian",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730077",
+  "name": "Raspberry infused sparkling water",
+  "brand": "",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489421719",
+  "name": "Vitamin water: Apple & Elderflower",
+  "brand": "Carrick Glen",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730787",
+  "name": "DASH Raspberry",
+  "brand": "Dash water",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102243705",
+  "name": "Robinsons real fruit rasberry and apple",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "3068320084602",
+  "name": "Evian Mineralwasser, PET, 1.5L",
+  "brand": "Evian",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010459015178",
+  "name": "Highland Spring Spk 1.5L",
+  "brand": "Highland Spring",
+  "category": "Drinks"
+ },
+ {
+  "code": "3057640406843",
+  "name": "Volvic strawberry",
+  "brand": "Volvic",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730053",
+  "name": "British sparkling spring water infused with wonky blackcurrants",
+  "brand": "Dash, Dash water",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000382102144",
+  "name": "Black Cherry Raspberry Sparkling Spring Water",
+  "brand": "Rubicon",
+  "category": "Drinks"
+ },
+ {
+  "code": "3057640100178",
+  "name": "Volvic Nature 150cl PET",
+  "brand": "Volvic",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060489730732",
+  "name": "Dash Grapefruit Sparkling Water",
+  "brand": "Dash",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489787587",
+  "name": "Sparkling Water",
+  "brand": "Carrick Glen",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010459005179",
+  "name": "Highland Spring Spk500ml",
+  "brand": "Highland Spring",
+  "category": "Drinks"
+ },
+ {
+  "code": "4335619173132",
+  "name": "Highland Glen",
+  "brand": "Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102243279",
+  "name": "Sparkling Water infused with apple and blackcurrant",
+  "brand": "Aqua Libra",
+  "category": "Drinks"
+ },
+ {
+  "code": "3057640136993",
+  "name": "Natural Mineral Water",
+  "brand": "Volvic",
+  "category": "Drinks"
+ },
+ {
+  "code": "5033022002306",
+  "name": "Spring Water",
+  "brand": "white rock",
+  "category": "Drinks"
+ },
+ {
+  "code": "4335619173125",
+  "name": "Sparkling Natural Mineral Water",
+  "brand": "Carrick Glen, Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270011054",
+  "name": "San Pellegrino",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060494810221",
+  "name": "Dalston's Fizzy Rhubarb",
+  "brand": "Dalston’s",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000462001015",
+  "name": "tesco Ashbeck english natural mineral water",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010459000457",
+  "name": "Highland spring",
+  "brand": "Highland Spring",
+  "category": "Drinks"
+ },
+ {
+  "code": "3057640510533",
+  "name": "Touch Of Strawberry Sugar Free",
+  "brand": "Volvic",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291218703",
+  "name": "Still Mineral Water",
+  "brand": "Buxton",
+  "category": "Drinks"
+ },
+ {
+  "code": "4088600256221",
+  "name": "Peach & Passion Fruit Flavoured Sparkling Water",
+  "brand": "Aqua Vale",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489943594",
+  "name": "Coconut Water",
+  "brand": "LIDL",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489787747",
+  "name": "Apple and elderflower flavoured Mineral Water",
+  "brand": "Carrick green, Lidl, Lidl Carrick Glen",
+  "category": "Drinks"
+ },
+ {
+  "code": "5056204200178",
+  "name": "Water",
+  "brand": "Gill Beck",
+  "category": "Drinks"
+ },
+ {
+  "code": "5031021335869",
+  "name": "Sparkling Water Apple And Raspberry",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060108450959",
+  "name": "Fever-Tree premium Indian tonic water",
+  "brand": "Waitrose",
+  "category": "Drinks"
+ },
+ {
+  "code": "3057640494383",
+  "name": "Volvic Sugar Free Summer Fruit Water 1.5L",
+  "brand": "Volvic",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060121570313",
+  "name": "Strawberry Flavoured Water",
+  "brand": "Essence",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010459000563",
+  "name": "Sparkling Spring Water",
+  "brand": "Highland Spring Limited",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060042350032",
+  "name": "Harrogate Spa Water Still Spring Water",
+  "brand": "Harrogate Spring Water",
+  "category": "Drinks"
+ },
+ {
+  "code": "54491472",
+  "name": "Cola",
+  "brand": "Coca-Cola",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000053879",
+  "name": "Diet Coke   Top quality",
+  "brand": "Coca-Cola",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270576829",
+  "name": "Sanpellegrino Limonata",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5023762000632",
+  "name": "Tasty Summer Fruits",
+  "brand": "Rocks",
+  "category": "Drinks"
+ },
+ {
+  "code": "4060800103307",
+  "name": "Carbonated Low Calorie Cola Flavoured Soft Drink with Sweeteners",
+  "brand": "Pepsi Max",
+  "category": "Drinks"
+ },
+ {
+  "code": "54491496",
+  "name": "Diet Coke",
+  "brand": "Coca-Cola",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270506833",
+  "name": "Sanpellegrino Aranciata",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102245150",
+  "name": "Orange squash",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267003477",
+  "name": "Ribena No Added Sugar Concentrated Blackcurrant",
+  "brand": "Ribena",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102114135",
+  "name": "Double Concentrate Orange Squash No Added Sugar",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "87170788",
+  "name": "Pepsi Max 500ml",
+  "brand": "Pepsi",
+  "category": "Drinks"
+ },
+ {
+  "code": "87170146",
+  "name": "Pepsi Max Can 330ml",
+  "brand": "Pepsi",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000601971",
+  "name": "Coca-Cola original",
+  "brand": "Coca-Cola",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270396885",
+  "name": "Melograno & Arancia Italian Sparkling Drink",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022019010110",
+  "name": "Boisson petillante Belvoir Fleur de Surea",
+  "brand": "Belvoir Fruit Farms",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000147030156",
+  "name": "Robinsons Nas Summer Fruits 1ltr",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "8002270586835",
+  "name": "Sparkling Blood Orange Beverage",
+  "brand": "Nestlé, San Pellegrino",
+  "category": "Drinks"
+ },
+ {
+  "code": "5057753932992",
+  "name": "APPLE & BLACKCURRANT",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060108450324",
+  "name": "Indian tonic water",
+  "brand": "Fever-Tree",
+  "category": "Drinks"
+ },
+ {
+  "code": "5029578000200",
+  "name": "Ginger Beer with Fiery Jamaican Root Ginger",
+  "brand": "Old Jamaica",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267000704",
+  "name": "Raspberry Flavour Isotonic Drink with Sugars and Sweeteners",
+  "brand": "Lucozade Sport",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060054134323",
+  "name": "Elderflower Lemonade",
+  "brand": "Cawston Press",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022019480111",
+  "name": "Raspberry lemonade",
+  "brand": "Belvoir fruit farms",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000133380",
+  "name": "Schweppes Slimline Tonic Water",
+  "brand": "Schweppes",
+  "category": "Drinks"
+ },
+ {
+  "code": "4060800172396",
+  "name": "Cherry Cola Flavoured Soft Drink",
+  "brand": "Pepsi",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267010710",
+  "name": "Lucozade Energy Orange",
+  "brand": "Lucozade",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000669902",
+  "name": "Coca Cola Zero Sugar",
+  "brand": "Coca-Cola",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489550938",
+  "name": "Cola XX Sugar Free",
+  "brand": "Freeway, Lidl, Lidl Freeway",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060587580109",
+  "name": "Ginger Kombucha",
+  "brand": "No.1 Living",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000193034559",
+  "name": "Dr Pepper",
+  "brand": "Dr Pepper",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060108451659",
+  "name": "Sicilian Lemonade",
+  "brand": "Fever-Tree",
+  "category": "Drinks"
+ },
+ {
+  "code": "9421902090349",
+  "name": "Karma Cola",
+  "brand": "Karma Drinks",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267003385",
+  "name": "Blackurrant",
+  "brand": "Ribena",
+  "category": "Drinks"
+ },
+ {
+  "code": "90162602",
+  "name": "Red Bull Energy Drink",
+  "brand": "Red Bull",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000147030651",
+  "name": "Robinsons lemon Squash",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000193900861",
+  "name": "Schweppes lemonade",
+  "brand": "Schweppes",
+  "category": "Drinks"
+ },
+ {
+  "code": "00464741",
+  "name": "Apple and blackcurrant squash",
+  "brand": "Sainsbury's",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000125019",
+  "name": "Citrus Punch",
+  "brand": "Oasis",
+  "category": "Drinks"
+ },
+ {
+  "code": "5029396003292",
+  "name": "Curiosity Cola",
+  "brand": "Fentimans",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022019930111",
+  "name": "lime and yuzu mojito",
+  "brand": "Belvoir Farm",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000133373",
+  "name": "Indian Tonic Water",
+  "brand": "Schweppes",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060108450966",
+  "name": "Refreshingly Light Indian Tonic Water",
+  "brand": "Fever-Tree",
+  "category": "Drinks"
+ },
+ {
+  "code": "5029396222334",
+  "name": "Ginger Beer",
+  "brand": "Fentimans",
+  "category": "Drinks"
+ },
+ {
+  "code": "4060800166531",
+  "name": "Pepsi Cola - Cherry 2L",
+  "brand": "Pepsi, Pepsico",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000436882787",
+  "name": "Diet Lemonade",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060884851384",
+  "name": "Trip Cucumber & Mint",
+  "brand": "",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000673039",
+  "name": "Diet coke Kate Moss",
+  "brand": "The Coca-Cola Company",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267003644",
+  "name": "Orangina",
+  "brand": "Orangina",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060444850802",
+  "name": "Natural Energy Raspberry & Yuzu",
+  "brand": "TENZING",
+  "category": "Drinks"
+ },
+ {
+  "code": "5023762000137",
+  "name": "Juicy Oranges Whole Fruit Squash",
+  "brand": "Rocks",
+  "category": "Drinks"
+ },
+ {
+  "code": "5449000227409",
+  "name": "100% Apple Juice",
+  "brand": "Appletiser",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102115491",
+  "name": "Double Concentrate Apple & Blackcurrant Squash No Added Sugar",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102245143",
+  "name": "Double Strength Apple And Blackcurrent",
+  "brand": "Robinsons",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489336136",
+  "name": "Bio gyömbér shot",
+  "brand": "Solevita",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862139991",
+  "name": "BLUE BOLT",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267003378",
+  "name": "Blackcurrant Squash",
+  "brand": "Ribena",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862102704",
+  "name": "pure fruit juice SMOOTH ORANGE",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060406461725",
+  "name": "Raw Boost",
+  "brand": "Mockingbird",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022313000251",
+  "name": "Smooth Orange with no Bits",
+  "brand": "Tropicana",
+  "category": "Drinks"
+ },
+ {
+  "code": "5052910759092",
+  "name": "Orange Juice With Bits Not From Concentrate",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010438013638",
+  "name": "Vimto No Added Sugar",
+  "brand": "MAC, Vimto",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862137522",
+  "name": "Berry Set Go",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060406462296",
+  "name": "RAW SHIELD+",
+  "brand": "MOCKINGBIRD RAW PRESS",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060054134033",
+  "name": "brilliant beetroot",
+  "brand": "cawston press",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022313729824",
+  "name": "Smooth Orange Juice",
+  "brand": "Tropicana",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489181415",
+  "name": "Organic Ginger Turmeric Shot",
+  "brand": "Solevita",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862304504",
+  "name": "Mangoes, Apples & Passion Fruits Fruit Smoothie",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489217435",
+  "name": "Apple, Mango, Spinach & Avocado Smoothie",
+  "brand": "Chef Select",
+  "category": "Drinks"
+ },
+ {
+  "code": "5052910759214",
+  "name": "ORANGE JUICE SMOOTH",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "01180992",
+  "name": "Lemon Juice",
+  "brand": "Sainsbury's",
+  "category": "Drinks"
+ },
+ {
+  "code": "0031200452009",
+  "name": "Cranberry Classic",
+  "brand": "Ocean Spray",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060137770691",
+  "name": "Pom Wonderful 100% Pomegranate Juice",
+  "brand": "Wonderful",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060406461855",
+  "name": "Raw Boost Virgin Smoothie",
+  "brand": "Mockingbird Raw Press",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862102506",
+  "name": "Smooth Orange Juice",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "5015285811123",
+  "name": "PLJ Lemon",
+  "brand": "Rayner's",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862104708",
+  "name": "apple juice",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "20019907",
+  "name": "Succo di limone",
+  "brand": "Italiamo, Solevita",
+  "category": "Drinks"
+ },
+ {
+  "code": "5059697705632",
+  "name": "Orange and mango squash",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5052910758996",
+  "name": "Pressed Apple Juice Not From Concentrate",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5018374023513",
+  "name": "Lemon Juice",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "6001048000902",
+  "name": "100% Sparkling Apple Juice",
+  "brand": "Appletiser (Coca-Cola)",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022313318417",
+  "name": "Blue Machine Super Smoothie",
+  "brand": "Naked",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038512005041",
+  "name": "Apple",
+  "brand": "JUICEBURST",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862104500",
+  "name": "apple juice",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489221920",
+  "name": "Freshly squeezed Orange juice",
+  "brand": "Lidl Flavita",
+  "category": "Drinks"
+ },
+ {
+  "code": "5038862138697",
+  "name": "Bolt from the Blue",
+  "brand": "innocent",
+  "category": "Drinks"
+ },
+ {
+  "code": "5000119010643",
+  "name": "Orange Juice smooth from concentrate",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489238980",
+  "name": "Orange juice",
+  "brand": "Lidl, Naturis",
+  "category": "Drinks"
+ },
+ {
+  "code": "5054267002333",
+  "name": "Blackcurrant",
+  "brand": "Ribena",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060490010502",
+  "name": "Turmeric shot",
+  "brand": "Moju",
+  "category": "Drinks"
+ },
+ {
+  "code": "4088600099071",
+  "name": "Lemon juice",
+  "brand": "Aldi",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010693601960",
+  "name": "Juice Orange Ice Lollies",
+  "brand": "Del Monte",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060054134118",
+  "name": "Sparkling Apple Presse",
+  "brand": "Cawston press",
+  "category": "Drinks"
+ },
+ {
+  "code": "5022313000282",
+  "name": "Orange Juice with Juicy Bits",
+  "brand": "Tropicana",
+  "category": "Drinks"
+ },
+ {
+  "code": "6001048003323",
+  "name": "Appletiser",
+  "brand": "Appletiser",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489238973",
+  "name": "Smooth Orange Juice",
+  "brand": "Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445290044822",
+  "name": "Nescafé Azera Americano instant coffee",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445290044853",
+  "name": "Decaf Americano",
+  "brand": "Nescafé Azera",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613036077514",
+  "name": "GOLD BLEND Instant Coffee",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "5039303005004",
+  "name": "costa Smooth Medium Roast",
+  "brand": "Costa Coffee",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000279472",
+  "name": "Douwe Egberts Pure Gold Coffee 190G",
+  "brand": "Douwe Egberts",
+  "category": "Drinks"
+ },
+ {
+  "code": "4335619110335",
+  "name": "Café soluble",
+  "brand": "Bellarom, Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "5011546415499",
+  "name": "Nescafe Original",
+  "brand": "Nestlé, Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445290856272",
+  "name": "Coffee Mate",
+  "brand": "Nestlé",
+  "category": "Drinks"
+ },
+ {
+  "code": "4088600262529",
+  "name": "Decaff Gold Roast Coffee",
+  "brand": "Alcafe",
+  "category": "Drinks"
+ },
+ {
+  "code": "5018374230775",
+  "name": "Tesco Gold Coffee 200G",
+  "brand": "Tesco",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291692824",
+  "name": "Gold Blend",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8000070036864",
+  "name": "Lavazza Qualita Rossa Coffee",
+  "brand": "Lavazza",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102001978",
+  "name": "Jimmy's original",
+  "brand": "Jimmy's",
+  "category": "Drinks"
+ },
+ {
+  "code": "4335619202078",
+  "name": "Instant Coffer Gold Decaff",
+  "brand": "Bellarom, Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291746879",
+  "name": "Cappuccino",
+  "brand": "Nescafé, Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445290044877",
+  "name": "Americano Intense Instant Coffee with Finely Ground Beans",
+  "brand": "Nescafé Azera",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489798392",
+  "name": "Americano coffee",
+  "brand": "Bellarom, Lidl",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613036077538",
+  "name": "Gold Blend Decaff",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519141",
+  "name": "Millicano Americano Original",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519479",
+  "name": "Coffee - Decaff",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445290000040",
+  "name": "Instant coffee Espresso Gold Blend",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519448",
+  "name": "Rich Roast Coffee",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102004184",
+  "name": "Jimmy’s Iced Coffee High Protein",
+  "brand": "Jimmy's",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291846975",
+  "name": "NESCAFE GOLD BLEND",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519110",
+  "name": "Millicano Americano Decaf Instant Coffee",
+  "brand": "Douwe Egberts",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519417",
+  "name": "Smooth Well-Rounded Medium Roast",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613037037852",
+  "name": "Nescafé Gold Capuccino",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613287005700",
+  "name": "Alta rica gold blend",
+  "brand": "Nestlé",
+  "category": "Drinks"
+ },
+ {
+  "code": "5039303005011",
+  "name": "Coffee",
+  "brand": "Costa Coffee",
+  "category": "Drinks"
+ },
+ {
+  "code": "0615357752665",
+  "name": "Taylor’s of Harrogate Rich Italian Ground Coffee",
+  "brand": "Taylor’s of harrogate",
+  "category": "Drinks"
+ },
+ {
+  "code": "5711953145278",
+  "name": "Caramel frappuccino coffee drink",
+  "brand": "Starbucks",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519202",
+  "name": "Millicano Americano Original Instant Coffee",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519325",
+  "name": "Smooth Well-Rounded Medium Roast",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291346024",
+  "name": "NESCAFE GOLD BLEND. SMOOTH VANILLA FLAVOURED INSTA",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "5010102004061",
+  "name": "Jimmy’s Iced Coffee Original",
+  "brand": "Jimmy's",
+  "category": "Drinks"
+ },
+ {
+  "code": "5011546415482",
+  "name": "Nescafé Original",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000449684",
+  "name": "Pure Decaf",
+  "brand": "Douwe Egberts",
+  "category": "Drinks"
+ },
+ {
+  "code": "4056489005186",
+  "name": "Decaf Blend",
+  "brand": "Bellarom",
+  "category": "Drinks"
+ },
+ {
+  "code": "0615357122468",
+  "name": "Rich Italian Coffee Bags",
+  "brand": "Taylors of Harrogate",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060198252754",
+  "name": "Machu Picchu",
+  "brand": "Café direct",
+  "category": "Drinks"
+ },
+ {
+  "code": "5711953145421",
+  "name": "TRIPLE SHOT ESPRESSO",
+  "brand": "Starbucks",
+  "category": "Drinks"
+ },
+ {
+  "code": "0615357752603",
+  "name": "Decaffé Ground Roast Coffee",
+  "brand": "Taylors of Harrogate",
+  "category": "Drinks"
+ },
+ {
+  "code": "5039303007558",
+  "name": "coffee",
+  "brand": "Costa",
+  "category": "Drinks"
+ },
+ {
+  "code": "8445291847248",
+  "name": "Nescafé Gold Blend Decaf",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "7613036069816",
+  "name": "GOLD BLEND Instant Coffee",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "5011546415468",
+  "name": "Nescafé Original",
+  "brand": "Nescafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "4088600262505",
+  "name": "Gold rost",
+  "brand": "Alcafé",
+  "category": "Drinks"
+ },
+ {
+  "code": "8711000519233",
+  "name": "Millicano Americano intense",
+  "brand": "Kenco",
+  "category": "Drinks"
+ },
+ {
+  "code": "5060055251234",
+  "name": "unsmoked back bacon rashers",
+  "brand": "Finnebrogue, naked bacon",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055251272",
+  "name": "6 Smoked Back Bacon Rashers",
+  "brand": "Finnebrogue Naked",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116123919",
+  "name": "chicken dippers",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697694509",
+  "name": "Roast Chicken Breast",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00286558",
+  "name": "Chargrilled British Chicken Breast Slices",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697724442",
+  "name": "ROAST CHICKEN",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057545864302",
+  "name": "Sliced Chicken",
+  "brand": "Eastman's Deli Foods",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116111848",
+  "name": "Crunchy southern fried chicken",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055255591",
+  "name": "Naked Wafer Thin Ham Slices",
+  "brand": "Finnebrogue",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000232414700",
+  "name": "princess Corned Beef",
+  "brand": "Princes",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4251097401669",
+  "name": "10 Lunchbox Minis",
+  "brand": "Peperami",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5052004654777",
+  "name": "Prosciutto Crudo",
+  "brand": "Tesco, Tesco Italian",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "8422229110100",
+  "name": "Chorizo riojano",
+  "brand": "HIJO DE JOSE MARTINEZ SOMALO S.L.",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697739514",
+  "name": "Finely Sliced Honey Roast Ham",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5057008920361",
+  "name": "ROAST CHICKEN SLICES",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000116123902",
+  "name": "Chicken Dippers",
+  "brand": "Birds Eye",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5018374928993",
+  "name": "British Beef Lean Steak Mince - 5% Fat",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060051271069",
+  "name": "4 Traditional Black Pudding Slices",
+  "brand": "The Bury Black Pudding Co.",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01824155",
+  "name": "BEEF MINCE",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697766954",
+  "name": "FLAMEGRILLED ROAST CHICKEN BREAST SLICES",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697390418",
+  "name": "ROAST BEEF",
+  "brand": "Tesco",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "0037600209571",
+  "name": "CHOPPED PORK AND HAM",
+  "brand": "SPAM",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5022240016103",
+  "name": "Roasted Turkey Slices",
+  "brand": "Premier Deli",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000342000992",
+  "name": "Turkey Rashers Lightly Smoked",
+  "brand": "Mattessons",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060549450143",
+  "name": "Pork Puffs Original Salted",
+  "brand": "The Curators",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00220576",
+  "name": "Chicken, Mushroom & Rice Soup",
+  "brand": "Marks & Spencers",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00595445",
+  "name": "Breaded Chicken Nuggets",
+  "brand": "Marks & Spencers",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01681611",
+  "name": "Roast Chicken Breast Slices",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5051898591489",
+  "name": "Roast Chicken Breasts",
+  "brand": "Tesco, Tesco Stores Limited",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4088600209906",
+  "name": "THINS CHEDDAR & CRACKED BLACK PEPPER FLATBREADS",
+  "brand": "SAVOUR BAKES",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000342000275",
+  "name": "Slow Roasted Chicken Bites",
+  "brand": "Fridge Raiders",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000178113040",
+  "name": "slow roasted chicken bites",
+  "brand": "FRIDGE RAIDERS",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "00408752",
+  "name": "British Butter Roast Chicken",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "4335619070714",
+  "name": "Roast Chicken Breast Fillets",
+  "brand": "Simply",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5000342001005",
+  "name": "Turkey Rashers",
+  "brand": "Mattessons",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060558351363",
+  "name": "Japanese Style Chicken Curry with rice",
+  "brand": "MYPROTEIN",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5059697734205",
+  "name": "Slow Cooked Charred Topside Beef",
+  "brand": "Tesco Finest",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "01081213",
+  "name": "Roast 2 British Chicken Breast Fillets",
+  "brand": "Sainsbury's",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "5060055251296",
+  "name": "12 Smoked Streaky Bacon",
+  "brand": "Finnebrogue, Naked",
+  "category": "Meat and Fish"
+ },
+ {
+  "code": "3415581101928",
+  "name": "Vanilla Ice Cream",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5012262004011",
+  "name": "Traditional Dairy Ice Cream",
+  "brand": "Mackie's of Scotland",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010238020355",
+  "name": "Cornish Clotted Cream",
+  "brand": "Kelly's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327529793",
+  "name": "Madagascan Vanilla",
+  "brand": "Carte d'Or",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8714100590430",
+  "name": "Swedish Glace dairy-free smooth Vanilla",
+  "brand": "Wall's, Miko",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00393645",
+  "name": "Taste the Difference vanilla ice cream",
+  "brand": "Sainsbury's, Taste the difference",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000169595336",
+  "name": "Organic Vanilla Ice Cream",
+  "brand": "Waitrose",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5036589250838",
+  "name": "Vanilla Ice Cream",
+  "brand": "Yeo Valley",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581105926",
+  "name": "Strawberries & Cream Ice Cream",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5012262004516",
+  "name": "Honeycomb Real Dairy Ice Cream",
+  "brand": "Mackie's of Scotland",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327373013",
+  "name": "Phish food",
+  "brand": "Ben & Jerry's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581176025",
+  "name": "Strawberry Cheesecake Ice Cream",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489977681",
+  "name": "Deluxe Madagascar Vanilla Ice Cream",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057967164523",
+  "name": "Finest Madagascan Vanilla Ice Cream",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5012262004028",
+  "name": "Traditional Real Dairy Ice Cream",
+  "brand": "Mackie's of Scotland",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327637696",
+  "name": "Cookie Dough",
+  "brand": "Ben & Jerry's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060081113735",
+  "name": "Vanilla Clotted Ice Cream",
+  "brand": "Jude's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8712566291144",
+  "name": "Soft scoop",
+  "brand": "Wall's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581152920",
+  "name": "Häagen-Dazs Cookies & Cream Ice Cream",
+  "brand": "Häagen-Dazs, Isdalen AS",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000169263594",
+  "name": "Madagascan Vanilla Ice Cream",
+  "brand": "Waitrose",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581153026",
+  "name": "Häagen Dazs pralines cream",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5029728010004",
+  "name": "Classic Cones With Sweetener",
+  "brand": "Askeys",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5026646000452",
+  "name": "100 ml/51 g Anergi 501 k KELLY'S CRAFTED IN CORNWA",
+  "brand": "Kelly’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5026646020702",
+  "name": "Dairy Vanilla",
+  "brand": "Kelly's of Cornwall",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327574991",
+  "name": "Magnum",
+  "brand": "Magnum",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00393638",
+  "name": "Belgian Chocolate Ice Cream",
+  "brand": "Sainsbury's, Sainsbury's Taste The Difference",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000159560764",
+  "name": "Mars Ice Cream",
+  "brand": "Mars",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063334007737",
+  "name": "strawberry's and clotted cream ice cream",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010525354125",
+  "name": "Madagascan Vanilla Ice Cream",
+  "brand": "Morrisons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581520927",
+  "name": "Fruit Collection",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327318373",
+  "name": "Cornetto Eis",
+  "brand": "Walls",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489223368",
+  "name": "Eis Mandel 6er Pack",
+  "brand": "Bon Gelati, Lidl, Lidl Bon Gelati",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5036589253419",
+  "name": "Frozen kefir strawberry",
+  "brand": "Yeo Valley",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000169263587",
+  "name": "Colombian coffee ice cream",
+  "brand": "Waitrose",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "29141586",
+  "name": "West Country Pistachio Luxury Ice Cream",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327576957",
+  "name": "Twister Mini",
+  "brand": "Twister",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060002043981",
+  "name": "Chocolate Salted Caramel",
+  "brand": "Booja Booja",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327575011",
+  "name": "White Chocolate Ice Cream",
+  "brand": "Magnum",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060392490006",
+  "name": "Ice cream",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5059697752025",
+  "name": "Roasted Pistachio Ice Cream",
+  "brand": "Tesco Finest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327534001",
+  "name": "Delightful Strawberry",
+  "brand": "Unilever",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8711327611757",
+  "name": "Magnum Almond",
+  "brand": "Magnum",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415581165920",
+  "name": "Häagen-Dazs MANGO & RASPBERRY",
+  "brand": "Häagen-Dazs",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060392490099",
+  "name": "REMEO Gelato Stracciatella di Bergamo",
+  "brand": "Remeo",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600320991",
+  "name": "Salted Caramel ice cream",
+  "brand": "Mccallums",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4061462778940",
+  "name": "Peanut Ice Cream",
+  "brand": "Gianni’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "3415584409922",
+  "name": "Blueberry Ice Cream",
+  "brand": "Hagen Das",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600007304",
+  "name": "Giannis Real Diary Ice Cream Traditional",
+  "brand": "Aldi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "8714100083529",
+  "name": "Delightful raspberry",
+  "brand": "Swedish Glace",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010238020133",
+  "name": "Raspberry ripple",
+  "brand": "Kelly’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391528180073",
+  "name": "Oven Baked Sweet Potato Fries",
+  "brand": "Strong Roots",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00414234",
+  "name": "Fettuccine Alfredo",
+  "brand": "Trader Giotto's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724042105",
+  "name": "Ristorante Mozzarella (dr. Oetker)",
+  "brand": "Dr. Oetker",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198644177",
+  "name": "Margherita Pizzetta",
+  "brand": "Crosta Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228005195",
+  "name": "Naked Oven Chips",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198643088",
+  "name": "Margherita Pizza",
+  "brand": "Crosta Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198646034",
+  "name": "Regina sourdough pizza ham mushroom & mozzarella",
+  "brand": "Crosta & Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060139430241",
+  "name": "Bear Pure Fruit Yoyos Strawberry 20G",
+  "brand": "BEAR",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5019503002133",
+  "name": "Quorn Pieces",
+  "brand": "Quorn",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228001845",
+  "name": "Crispy French Fries",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116102709",
+  "name": "Veggie Fingers",
+  "brand": "higgidy-family-kitchen",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619011625",
+  "name": "Hash Browns",
+  "brand": "Harvest Basket, Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391527000952",
+  "name": "Margherita Stonebaked Thin Three Cheese Blend",
+  "brand": "Goodfellas",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228000145",
+  "name": "Jackets Slow Baked",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228005287",
+  "name": "Home Chips",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228001081",
+  "name": "Home Chips",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489713425",
+  "name": "2 cheese and tomato pizzas",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391528181216",
+  "name": "Crispy skinny fries",
+  "brand": "Strong Roots",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000227000185",
+  "name": "Golden Yorkshires",
+  "brand": "Aunt Bessie's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00185363",
+  "name": "4 Spicy Bean Quarter Pounders",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600101163",
+  "name": "Straight Cut Chips",
+  "brand": "Four Seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600419947",
+  "name": "Crispy Skin On Fries",
+  "brand": "Four Seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116102464",
+  "name": "crispy batter fish fingers",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20991371",
+  "name": "Straight cut chips",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060419860003",
+  "name": "Riced Cauliflower",
+  "brand": "FullGreen",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5053947703836",
+  "name": "SWEET POTATO CHIPS",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010228005218",
+  "name": "Lightly Spiced Wedges",
+  "brand": "McCain",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489008248",
+  "name": "British Garden Peas",
+  "brand": "Freshona",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057753907532",
+  "name": "Mediterranean Style Roasting Vegetables",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116107803",
+  "name": "Steamfresh family favourite mix",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489749981",
+  "name": "Country mixed vegetables",
+  "brand": "Freshona, Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4061462527852",
+  "name": "Sweet Potatoe Fries",
+  "brand": "Aldi, Four seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5053526955151",
+  "name": "BROCCOLI FLORETS",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20625511",
+  "name": "MIXED VEGETABLES",
+  "brand": "Freshona",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "01689532",
+  "name": "Cauliflower Cheese",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116128846",
+  "name": "Steam fresh",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600033327",
+  "name": "Cauliflower Cheese",
+  "brand": "Aldi, Four Seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "01804171",
+  "name": "Chargrilled mediterranean vegetables",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20068189",
+  "name": "Gemüsepfanne Asiatische Art",
+  "brand": "Freshona, Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00252829",
+  "name": "Edamame Beans",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000227510066",
+  "name": "Honey Glazed Parsnips",
+  "brand": "Aunt Bessie's, Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057753894887",
+  "name": "Mixed Vegetables",
+  "brand": "The Grower's Harvest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00460330",
+  "name": "Stir fry vegetables",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5018374323187",
+  "name": "Cauliflower Cheese",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057008858442",
+  "name": "Mediterranean veg",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000169489154",
+  "name": "Straight cut oven chips",
+  "brand": "Waitrose",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057545678084",
+  "name": "Garden Peas",
+  "brand": "Grower's Harvest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00462464",
+  "name": "mixed vegetables with pak choi, carrots and baby corn",
+  "brand": "Tenderstem",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20068196",
+  "name": "Mexican Style Stir Fry Veg Mix",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116106059",
+  "name": "steamfresh sunshine mix",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "03305195",
+  "name": "Extra Fine Beans",
+  "brand": "Tesco Finest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489218654",
+  "name": "Onion rings",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116112104",
+  "name": "Petits Pois",
+  "brand": "Birdseye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5031021614711",
+  "name": "Frozen GARDEN PEAS",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600221267",
+  "name": "Garden peas",
+  "brand": "Aldi, Four Seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00378451",
+  "name": "Garden Peas",
+  "brand": "Sainsbury's, Stamford Street Co",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5051898302276",
+  "name": "SUPERSWEET SWEETCORN cut from the cob",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391528180998",
+  "name": "Stir Fry Greens",
+  "brand": "Strong Roots",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600221243",
+  "name": "Four Seasons Country Vegetable Mix",
+  "brand": "Four Seasons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060465810625",
+  "name": "Frozen avocado",
+  "brand": "PACK’D",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "01807363",
+  "name": "green vegetable selection",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5017079006104",
+  "name": "Diced Garlic",
+  "brand": "Taj, Taj Foods",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116127771",
+  "name": "Garden Peas",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5031021453181",
+  "name": "PETITS POIS sweet & tender",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000227000659",
+  "name": "Aunt Bessies Hunt Bessie's Ba GLUTEN FREE Crispy S",
+  "brand": "Aunt Bessie’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116106080",
+  "name": "Farmhouse mix",
+  "brand": "Farm Fresh",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5053526969790",
+  "name": "Leaf spinach",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5051898302887",
+  "name": "Classic Mixed Vegetables",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00514002",
+  "name": "Supersweet sweetcorn",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "03285749",
+  "name": "British Curly Kale",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20443955",
+  "name": "British Petits Pois",
+  "brand": "Deluxe",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20225728",
+  "name": "Cauliflower",
+  "brand": "Oaklands",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4061459766561",
+  "name": "Petits pois",
+  "brand": "Specially Selected Aldi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5056297000051",
+  "name": "Vegetable Gyoza Yakisoba",
+  "brand": "Wasabi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060136256110",
+  "name": "Roasted Sweet Potato, Spinach & Feta Pie",
+  "brand": "Higgidy",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000205047850",
+  "name": "Admiral's Pie",
+  "brand": "Young's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5033665209810",
+  "name": "CHILLI CON CARNE & MEXICAN RICE",
+  "brand": "Charlie Bingham's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5054269267976",
+  "name": "CHICKEN CHOW MEIN",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060136256158",
+  "name": "Three Cheese Cauliflower Pie",
+  "brand": "Higgidy",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489900641",
+  "name": "CHICKEN TIKKA MASALA WITH CHICKPEA PILAU RICE",
+  "brand": "Chef Select",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000128793568",
+  "name": "Curry",
+  "brand": "Co-op",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00485326",
+  "name": "Rich & Creamy Fish Pie",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482925765",
+  "name": "Beef Pasta Bolognese",
+  "brand": "MYPROTEIN",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489902775",
+  "name": "Penne Beef Bolognese",
+  "brand": "Chef Select",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482949563",
+  "name": "Cajun Chicken Pasta",
+  "brand": "MYPROTEIN",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063210026401",
+  "name": "6 Vegetable Spring Rolls",
+  "brand": "Waitrose & Partners",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600048536",
+  "name": "Lamb Hot Pot",
+  "brand": "Aldi, Crestwood",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5053947817724",
+  "name": "Sheperds pie",
+  "brand": "Tesco Finest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065010803046",
+  "name": "Pork Rendang",
+  "brand": "Stocked Food",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482925727",
+  "name": "Meat Feast Pasta",
+  "brand": "MYPROTEIN",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063334010331",
+  "name": "Bubble & squeak vegan smoked cheddar melt",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060482843743",
+  "name": "Five-Bean Chilli",
+  "brand": "all plants",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060482842883",
+  "name": "Cauliflower & Lentil Dahl",
+  "brand": "Plants",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060558350762",
+  "name": "Mac & Cheeze",
+  "brand": "Kirsty's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00403337",
+  "name": "No chicken tikka masala with pilau rice",
+  "brand": "plant pioneers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "29235070",
+  "name": "Gunpowder potatos",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057545829912",
+  "name": "CHICKEN TIKKA MASALA WITH PILAU RICE",
+  "brand": "Tesco, Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060558351387",
+  "name": "NEW Bigger Pack Kirsty's Vegetable Lasagne FREE FR",
+  "brand": "Kristy’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065016643202",
+  "name": "Polpette Alfredo",
+  "brand": "Planty",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060212650900",
+  "name": "Mutton Biryani",
+  "brand": "Elakkia",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00344760",
+  "name": "Chicken Tikka Masala with rice",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5033665213084",
+  "name": "Salmon en croute",
+  "brand": "Charlie Bigham's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060262487150",
+  "name": "Spicy Veg Bao Buns",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482579968",
+  "name": "Slimming World Chicken Tikka Masala",
+  "brand": "Slimming World",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482753665",
+  "name": "Braised steak root mash",
+  "brand": "S&W",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010251615729",
+  "name": "Macaroni cheese",
+  "brand": "Morrisons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5061010370106",
+  "name": "Vegan lentil ragu",
+  "brand": "Zizzi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5023823004807",
+  "name": "Big Stack",
+  "brand": "Snacksters",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010482838430",
+  "name": "Iceland COTTAGE PIE For Best Before see side of pa",
+  "brand": "Iceland",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5059697740664",
+  "name": "Chicken Arrabbiata",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010525051260",
+  "name": "Sausage & Mash",
+  "brand": "Morrisons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065010803015",
+  "name": "Curried Chickpeas",
+  "brand": "Stocked",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489756682",
+  "name": "Chicken Korma",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065016643073",
+  "name": "cauliflower lorma",
+  "brand": "planty",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065016643233",
+  "name": "Rigatoni Carbonara",
+  "brand": "Planty",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5010251733508",
+  "name": "Sweet & Sour Battered Chicken with Egg Fried Rice",
+  "brand": "Morrisons",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065016643332",
+  "name": "Zesty xinxim",
+  "brand": "Planty",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600449456",
+  "name": "Balanced meatballs with kale",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00511889",
+  "name": "Paneer Tikka Masala",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5056638100129",
+  "name": "Miso and Tamari Buddha Bowl",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5065016643189",
+  "name": "Mushroom Massaman Curry",
+  "brand": "Planty",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057545678930",
+  "name": "Thin and Crispy Cheese and Tomato Pizza",
+  "brand": "Hearty foods co.",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5051873005253",
+  "name": "Sloppy Giuseppe Pizza",
+  "brand": "Pizza Express",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00311120",
+  "name": "Cheese and Tomato Pizza",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600207032",
+  "name": "Mozzarella and Basil Pizza",
+  "brand": "Carlos Stonebaked",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5019312081817",
+  "name": "ORIGINAL DEEP DISH",
+  "brand": "Chicago Town",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600264479",
+  "name": "Cheese & tomato pizza",
+  "brand": "Everyday essentials",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600133331",
+  "name": "Stonebaked Flatbread Mozz&Basil Pizza",
+  "brand": "Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619032248",
+  "name": "Mozzarella Pizza Extra Thin Crispy",
+  "brand": "Lidl, Trattoria Alfredo",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4061462284113",
+  "name": "stonebaked margarita pizza",
+  "brand": "Aldi Specially Selected",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063250539749",
+  "name": "THE AMERICAN PEPPERONI STONEBAKED",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489712534",
+  "name": "Cheese Feast Classic Crust Pizza",
+  "brand": "Alfredo Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724042228",
+  "name": "PEPPERONI-SALAME",
+  "brand": "Ristorante",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198643866",
+  "name": "Pizzeria Stromboli Spicy Salami Calabrese & Ventricina",
+  "brand": "Crosta & Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391520188749",
+  "name": "Takeaway Classic The Big Cheese",
+  "brand": "Goodfella's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724035268",
+  "name": "Pizza Margherita Pomodori",
+  "brand": "Dr. Oetker",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198647123",
+  "name": "Regina Sourdough Pizza",
+  "brand": "Crosta & Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619069879",
+  "name": "Aubergine, Mozzarella & Pesto Wood Fired Pizza",
+  "brand": "Lidl Deluxe",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063250556661",
+  "name": "Mixed Vegetable Pizza",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4061461135546",
+  "name": "Mushroom & Truffle Pinsa",
+  "brand": "Specially Selected Aldi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724819103",
+  "name": "Pizza Funghi",
+  "brand": "Dr. Oetker",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600198156",
+  "name": "Garlic & Cheese Pizza Bread",
+  "brand": "Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198643811",
+  "name": "Pizzas Margherita",
+  "brand": "",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619069886",
+  "name": "Grilled Vegetable, Mozzarella & Pesto Wood Fired Pizza",
+  "brand": "Deluxe Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5063089690550",
+  "name": "Stone baked Margherita Pizza",
+  "brand": "Saporito",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600374383",
+  "name": "Thin Crust Stonebaked Margherita",
+  "brand": "Aldi, Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5391520182129",
+  "name": "Stone Baked Thin Chicken with a Herb Dressing",
+  "brand": "Goodfella's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5019312896428",
+  "name": "Tomato Stuffed Crust Takeaway Loaded Cheese Pizza",
+  "brand": "Chicago Town",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00311137",
+  "name": "Four cheese pizza",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057545619308",
+  "name": "Hearty Food Thin Pepperoni Pizza",
+  "brand": "Hearty Food Co.",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600296425",
+  "name": "Carlos takeaway double pepperoni",
+  "brand": "Aldi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619032224",
+  "name": "Trattoria Alfredo Thin crust Stonebaked Sweet Chilli Chicken Pizza",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060005421007",
+  "name": "spiced beef meatball, red onion and pecorino pizza",
+  "brand": "Franco Manca",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600456409",
+  "name": "Double Pepperoni",
+  "brand": "Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198645280",
+  "name": "Ortolana sourdough pizza grilled vegetables & mozzarella",
+  "brand": "Crosta & Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5019312896435",
+  "name": "Takeaway Stuffed Crust Loaded Pepperoni with Tomato Sauce Filled Crust",
+  "brand": "Chicago Town",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600489216",
+  "name": "Carlis Thin Crust Stonebaked Pizza",
+  "brand": "Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5061064100032",
+  "name": "Formaggi Pizza",
+  "brand": "Costa Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724053064",
+  "name": "suprema",
+  "brand": "Dr. Oetker",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5054402747556",
+  "name": "Deep pan cheese pizza",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4001724819608",
+  "name": "Ristorante Pizza Hawaii",
+  "brand": "Dr. Oetker",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060198643842",
+  "name": "Fiorentina pizza",
+  "brand": "Crosta & Mollica",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5059697728563",
+  "name": "Tesco finest Italian four cheese pizza",
+  "brand": "Tesco Finest",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5051873005932",
+  "name": "bbq chicken pizza",
+  "brand": "PIZZA EXPRESS",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600522920",
+  "name": "Hawaiian Pizza",
+  "brand": "Carlos",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489915034",
+  "name": "Simply 10 Fish Fingers",
+  "brand": "Lidl (Simply)",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057753921934",
+  "name": "30 Omega 3 Fish Fingers",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489757580",
+  "name": "Boneless Wild Pink Salmon Fillets",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600556024",
+  "name": "Breaded Fish Fillets",
+  "brand": "Aldi, Everyday Essentials",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5060699971260",
+  "name": "6 Chunky Fish Fingers",
+  "brand": "LEON",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00175470",
+  "name": "Breaded Omega 3 Pollock Fillet Fish Fingers",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000205035086",
+  "name": "Youngs 4 Fish steaks in a creamy butter sauce",
+  "brand": "Young's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00337281",
+  "name": "Breaded Omega 3 Pollock Fillet Fish Fingers",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600099569",
+  "name": "Lemon and Herb Basa",
+  "brand": "Aldi, The Tasty Catch Co.",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619125988",
+  "name": "Deluxe Chunky breaded Haddock fishfingers",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000169537213",
+  "name": "2 breaded chunky cod fillets",
+  "brand": "Waitrose",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116102792",
+  "name": "battered fish fillets",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00337366",
+  "name": "Breaded Cod Fillets by Sainsbury's",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000205047546",
+  "name": "Young's Simply Breaded Omega 3 4 Fish Fillets",
+  "brand": "Young's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489238867",
+  "name": "Sea bass fillets",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "01772814",
+  "name": "Breaded haddock fillets",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600220529",
+  "name": "2 Extra Large Beer Battered Haddock Fillets",
+  "brand": "Aldi",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489899822",
+  "name": "2 KILN SMOKED BASA FILLETS",
+  "brand": "LIGHTHOUSE BAY",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116126040",
+  "name": "2 Fish Fillets Lightly Dusted with Sea salt and Rosemary",
+  "brand": "Birds Eye, Nomad Foods",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619005860",
+  "name": "Deluxe Extra Large Beer Battered Haddock Fillets By LIDL",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4052917809357",
+  "name": "Chunky Breaded Cod Fish Fingers",
+  "brand": "Deluxe",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20888909",
+  "name": "Breaded haddock fillets",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489595700",
+  "name": "Yellowfin Tuna Steak",
+  "brand": "Ocean Sea",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4335619111301",
+  "name": "White Fish Fillets",
+  "brand": "Ocean Sea",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489932277",
+  "name": "Garlic & Herb Yellowfin Sole Fillets",
+  "brand": "Gastro, Ocean Sea",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000205049458",
+  "name": "Fish Fingers",
+  "brand": "Young's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5059697394775",
+  "name": "Basa fillets",
+  "brand": "Tesco",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116031498",
+  "name": "Breaded Cod Fish Cakes",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5057545716045",
+  "name": "WHITE FISH FILLETS",
+  "brand": "BAY FISHMONGERS",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600524375",
+  "name": "Boneless Wild Pink Salmon Fillets",
+  "brand": "The Fishmonger",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "01848885",
+  "name": "Sea bass fillets",
+  "brand": "Sainsbury's",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00534338",
+  "name": "THAI STYLE FISHCAKES",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000116128648",
+  "name": "Crispy Hash Brown Fish Burger",
+  "brand": "Birds Eye",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "20888916",
+  "name": "Lidl Haddock Fillets",
+  "brand": "Lidl",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00381222",
+  "name": "White fish fillets",
+  "brand": "J. James & Family",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600133065",
+  "name": "Extra Large Battered Cod Fillets",
+  "brand": "Aldi, Specially Selected",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4088600121079",
+  "name": "Southern Fried Fish Burgers",
+  "brand": "Aldi, The Tasty Catch",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "29147465",
+  "name": "4 Battered Haddock Fillets",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "5000205048819",
+  "name": "Fish finger",
+  "brand": "Young’s",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "4056489932260",
+  "name": "Lemon & Parsley Yellowfin Sole Fillets",
+  "brand": "Ocean Sea, Gastro",
+  "category": "Frozen Food"
+ },
+ {
+  "code": "00808873",
+  "name": "Fish Pie Mix",
+  "brand": "Marks & Spencers",
+  "category": "Frozen Food"
+ }
+]
