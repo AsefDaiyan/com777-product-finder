@@ -1,0 +1,63 @@
+users 100000, training baskets 1242677, products modelled 26188, test baskets 5000
+
+Recall@5
+                              Popularity   Association rules       Item-based CF
+mean                              0.0484              0.0778              0.0851
+
+Recall@10
+                              Popularity   Association rules       Item-based CF
+mean                              0.0702              0.1166              0.1218
+
+Recall@20
+                              Popularity   Association rules       Item-based CF
+mean                              0.0984              0.1681              0.1723
+
+NDCG@5
+                              Popularity   Association rules       Item-based CF
+mean                              0.0486              0.0740              0.0819
+
+NDCG@10
+                              Popularity   Association rules       Item-based CF
+mean                              0.0567              0.0886              0.0958
+
+NDCG@20
+                              Popularity   Association rules       Item-based CF
+mean                              0.0670              0.1067              0.1134
+
+95% confidence intervals (bootstrap over test baskets), K = 10
+  recall@10  Popularity           0.0702  [0.0660, 0.0744]
+  recall@10  Association rules    0.1166  [0.1107, 0.1230]
+  recall@10  Item-based CF        0.1218  [0.1162, 0.1280]
+  ndcg@10    Popularity           0.0567  [0.0530, 0.0601]
+  ndcg@10    Association rules    0.0886  [0.0841, 0.0934]
+  ndcg@10    Item-based CF        0.0958  [0.0907, 0.1009]
+
+Difference from Popularity, NDCG@10 (paired bootstrap)
+  Association rules    +0.0319  [+0.0285, +0.0352]
+  Item-based CF        +0.0391  [+0.0347, +0.0436]
+
+Median time per recommendation (ms)
+  Popularity: 0.25   Association rules: 1.08   Item-based CF: 0.48
+
+Example recommendations from Item-based CF
+  Basket:    Banana; Organic Hass Avocado; Honey Nut Cheerios; Limes; Large Lemon; Vanilla Soy Creamer
+  Hidden:    Peppermint; Classic Whipped Cream; Organic French Roast Ground Coffee
+  Suggested: Organic Baby Spinach; Organic Strawberries; Organic Avocado; Organic Garlic; Cucumber Kirby
+
+  Basket:    Pure Baking Soda; Organic Whole Grain Wheat English Muffins; Macaroni Salad; Bread & Butter Pickle Chips; Premium Ice Cubes; Original Lemonade
+  Hidden:    Organic Hass Avocado Bag; Rosemary Ham
+  Suggested: Double Acting Baking Powder; Organic Strawberries; Bag of Organic Bananas; Banana; Organic Hass Avocado
+
+  Basket:    Organic Original Almond Milk; Shredded Parmesan; Yellow Bell Pepper; Organic Baby Carrots; Red Vine Tomato; Lemon Hummus
+  Hidden:    Organic Chicken & Apple Sausage; Basil Pesto; Organic Baby Spinach Salad
+  Suggested: Banana; Organic Baby Spinach; Organic Avocado; Cucumber Kirby; Orange Bell Pepper
+
+  Basket:    Cran-Grape Juice; Wasabi & Soy Sauce Almonds; Orange Calcium & Vitamin D Pulp Free; Fresh Mint Total Care Anticavity Mouthwash; Lemon Yogurt; Strawberries
+  Hidden:    Baby Carrots; Blueberries; Brownberry 100% 12 Grain Bread; Organic Creamy Tomato Soup; 1% Lowfat Milk; Banana; Honey Smacks Sweetened Puffed Wheat Cereal; Honey Maid Graham Crackers; Original Mountain Blueberry Low Fat Yogurt
+  Suggested: * Original Mountain Blueberry Low Fat Yogurt; Original Cherry Orchard Yogurt; Mixed Berry Yogurt; Original French Vanilla Yogurt; * Banana
+
+  Basket:    The Original Liquid Coffee Creamer; Plain Unsalted Rice Cakes; Microwaveable Whole Grain Brown Rice 2 ct; Classic Recipe Chicken & Stars Condensed Soup; French Triple Creme Cheese; Solid White Albacore Tuna in Water
+  Hidden:    Green Onions; French Vanilla Sugar Free Liquid Coffee Creamer; Classic Soda
+  Suggested: Greek 100 Calories Blueberry Fat Free Yogurt; Organic Vanilla Lowfat Milk; Raspberry Oikos Greek Yogurt; Classic Vegetables Crinkle Cut Carrots; Major Dickason's Blend Dark Roast K-Cups
+
+  (* = was one of the hidden items)

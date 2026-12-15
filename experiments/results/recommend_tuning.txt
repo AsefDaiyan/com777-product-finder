@@ -1,0 +1,19 @@
+Validation check: 314848 training baskets, 3000 validation baskets
+Minimum times a pair must be bought together (min_pair)
+
+Association rules
+  min_pair   2   NDCG@10 0.0841   Recall@10 0.1124
+  min_pair   3   NDCG@10 0.0841   Recall@10 0.1124
+  min_pair   5   NDCG@10 0.0840   Recall@10 0.1126
+  min_pair  10   NDCG@10 0.0851   Recall@10 0.1136
+  min_pair  20   NDCG@10 0.0845   Recall@10 0.1111
+  min_pair  50   NDCG@10 0.0817   Recall@10 0.1059
+
+Item-based CF
+  min_pair   1   NDCG@10 0.0874   Recall@10 0.1155
+  min_pair   2   NDCG@10 0.0873   Recall@10 0.1154
+  min_pair   3   NDCG@10 0.0874   Recall@10 0.1154
+  min_pair   5   NDCG@10 0.0877   Recall@10 0.1160
+  min_pair  10   NDCG@10 0.0880   Recall@10 0.1163
+  min_pair  20   NDCG@10 0.0888   Recall@10 0.1177
+

@@ -1,0 +1,63 @@
+users 30000, training baskets 370161, products modelled 15523, test baskets 5000
+
+Recall@5
+                              Popularity   Association rules       Item-based CF
+mean                              0.0480              0.0738              0.0780
+
+Recall@10
+                              Popularity   Association rules       Item-based CF
+mean                              0.0718              0.1135              0.1179
+
+Recall@20
+                              Popularity   Association rules       Item-based CF
+mean                              0.1008              0.1612              0.1694
+
+NDCG@5
+                              Popularity   Association rules       Item-based CF
+mean                              0.0459              0.0665              0.0747
+
+NDCG@10
+                              Popularity   Association rules       Item-based CF
+mean                              0.0550              0.0816              0.0897
+
+NDCG@20
+                              Popularity   Association rules       Item-based CF
+mean                              0.0654              0.0978              0.1076
+
+95% confidence intervals (bootstrap over test baskets), K = 10
+  recall@10  Popularity           0.0718  [0.0672, 0.0766]
+  recall@10  Association rules    0.1135  [0.1069, 0.1195]
+  recall@10  Item-based CF        0.1179  [0.1121, 0.1244]
+  ndcg@10    Popularity           0.0550  [0.0516, 0.0591]
+  ndcg@10    Association rules    0.0816  [0.0771, 0.0860]
+  ndcg@10    Item-based CF        0.0897  [0.0847, 0.0945]
+
+Difference from Popularity, NDCG@10 (paired bootstrap)
+  Association rules    +0.0265  [+0.0231, +0.0296]
+  Item-based CF        +0.0346  [+0.0304, +0.0387]
+
+Median time per recommendation (ms)
+  Popularity: 0.15   Association rules: 0.87   Item-based CF: 0.36
+
+Example recommendations from Item-based CF
+  Basket:    Lasagna, Vegetable, with Daiya Cheeze; Banana; Rice Mac & Cheese; Gluten Free Classic Hamburger Buns; Gluten Free White Sandwich Bread; Vanilla Blueberry Clusters With Flax Seeds Granola
+  Hidden:    Organic Red Potatoes; Raspberries; Coconut Yoghurt
+  Suggested: Organic Strawberries; Organic Avocado; Organic Baby Spinach; Cucumber Kirby; Strawberries
+
+  Basket:    Organic Whole Kernel Sweet Corn No Salt Added; Peanut Butter Protein Replenishment Macrobar; Organic Large Extra Fancy Fuji Apple
+  Hidden:    Synergy Organic Kombucha Gingerberry
+  Suggested: Thyme Hummos; Organic Sunflower Butter Chocolate Macrobar; Superfood Currant Cacao & Hemp Seedbar; Peanut Butter Chocolate Chip Macrobar; Organic Almond Butter With Carob Macrobar
+
+  Basket:    Half And Half Cream; Premium Sliced Bacon; Shredded Mexican Blend Cheese
+  Hidden:    Makeup Remover Cleansing Towelettes
+  Suggested: Grilled Chicken Taquitos; Clementines; Organic Low Fat Milk; Club Delight Sausage, Egg, & Cheese Sandwiches; Key Limes
+
+  Basket:    Organic Blueberries; 2% Lactose Free Milk; Smokehouse Almonds; Hass Avocados
+  Hidden:    Mozzarella String Cheese; Bag of Organic Bananas
+  Suggested: * Bag of Organic Bananas; Organic Strawberries; Raspberries; Clementines; Organic Baby Spinach
+
+  Basket:    Gluten Free Quinoa Linguine; Almond Nut & Rice Cracker Snacks; Gluten Free Quinoa Pasta Shells; Coconut Water Organic; Gluten Free French Baguettes; Grape Fruit Ice Bars
+  Hidden:    Organic Sticks Low Moisture Part Skim Mozzarella String Cheese; Hint Of Sea Salt Almond Nut Thins; Gluten Free Chocolate Chip Cookies
+  Suggested: Naturally Flavored Lemonade Sparkling Water; Outshine Lime Fruit Bars; Gluten-Free Supergrain Pasta Organic Corn & Quinoa Blend Penne; Outshine Simply Yogurt Bars Strawberry; Outshine Tangerine Fruit Bars
+
+  (* = was one of the hidden items)
