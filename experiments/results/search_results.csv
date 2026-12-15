@@ -1,0 +1,1401 @@
+method,id,split,group,query,rank,top1,top5,rr,ms
+BM25,1,tuning,exact,golden vegetable rice,1,1,1,1.0,0.77
+BM25,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,1.3
+BM25,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,1.26
+BM25,4,test,exact,low fat cottage cheese,1,1,1,1.0,0.87
+BM25,5,tuning,exact,85% cocoa - dark chocolate,1,1,1,1.0,0.86
+BM25,6,test,exact,semi skimmed british milk,3,0,1,0.3333,0.85
+BM25,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,1.01
+BM25,8,test,exact,breaded fish fillets,1,1,1,1.0,0.64
+BM25,9,tuning,exact,greek style yogurt,1,1,1,1.0,0.64
+BM25,10,test,exact,tesco sardines in tomato sauce,1,1,1,1.0,1.07
+BM25,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,0.82
+BM25,12,test,exact,smoked sockeye salmon,1,1,1,1.0,0.63
+BM25,13,tuning,exact,80% dark chocolate,1,1,1,1.0,0.64
+BM25,14,test,exact,succo di limone,1,1,1,1.0,0.63
+BM25,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,0.81
+BM25,16,test,exact,dark rye crispbread,1,1,1,1.0,0.63
+BM25,17,tuning,exact,omega 3 fish fingers,1,1,1,1.0,0.8
+BM25,18,test,exact,6 bakewell slices,1,1,1,1.0,0.62
+BM25,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,0.62
+BM25,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,0.8
+BM25,21,tuning,exact,tomato passata,1,1,1,1.0,0.45
+BM25,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,0.8
+BM25,23,tuning,exact,5 bean medley,1,1,1,1.0,0.62
+BM25,24,test,exact,spicy veg bao buns,1,1,1,1.0,0.78
+BM25,25,tuning,exact,heinz ketchup,1,1,1,1.0,0.44
+BM25,26,test,exact,madagascan vanilla,2,0,1,0.5,0.43
+BM25,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,1.34
+BM25,28,test,exact,kefir drink,1,1,1,1.0,0.42
+BM25,29,tuning,exact,big stack,1,1,1,1.0,0.43
+BM25,30,test,exact,soft cheese original,1,1,1,1.0,0.61
+BM25,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,0.59
+BM25,32,test,exact,simply delicious muesli,1,1,1,1.0,0.61
+BM25,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,1.3
+BM25,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,0.97
+BM25,35,tuning,exact,petits pois,1,1,1,1.0,0.42
+BM25,36,test,exact,8 hot dogs,1,1,1,1.0,0.59
+BM25,37,tuning,exact,plain sugar waffles,1,1,1,1.0,0.6
+BM25,38,test,exact,british semi-skimmed milk,12,0,0,0.0833,0.8
+BM25,39,tuning,exact,berry set go,1,1,1,1.0,0.59
+BM25,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,1.13
+BM25,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,0.78
+BM25,42,test,exact,dark milk chocolate,1,1,1,1.0,0.63
+BM25,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,0.96
+BM25,44,test,exact,kefir mango & passion fruit,1,1,1,1.0,0.77
+BM25,45,tuning,exact,pesto alla genovese,1,1,1,1.0,0.61
+BM25,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,1.31
+BM25,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,0.59
+BM25,48,test,exact,diet lemonade,1,1,1,1.0,0.41
+BM25,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,0.77
+BM25,50,test,exact,shortbread fingers,1,1,1,1.0,0.42
+BM25,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,1.28
+BM25,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,0.94
+BM25,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,0.94
+BM25,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,0.94
+BM25,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,0.75
+BM25,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,1.62
+BM25,57,tuning,typo,quorn piees,1,1,1,1.0,0.42
+BM25,58,test,typo,citrus pucnh,1,1,1,1.0,0.41
+BM25,59,tuning,typo,chicken & mushrom flavour,1,1,1,1.0,0.6
+BM25,60,test,typo,trropical fruits granola,1,1,1,1.0,0.58
+BM25,61,tuning,typo,8 meringue neests,1,1,1,1.0,0.58
+BM25,62,test,typo,highlad glen,2,0,1,0.5,0.42
+BM25,63,tuning,typo,chukny fish fingers,6,0,0,0.1667,0.6
+BM25,64,test,typo,honey glazeed parsnips,1,1,1,1.0,0.59
+BM25,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,0.76
+BM25,66,test,typo,sweet potatoe fires,1,1,1,1.0,0.59
+BM25,67,tuning,typo,6 large free rnge eggs,2,0,1,0.5,0.93
+BM25,68,test,typo,prrawn crackers,1,1,1,1.0,0.41
+BM25,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,0.58
+BM25,70,test,typo,strawbeerries & cream ice cream,2,0,1,0.5,0.75
+BM25,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,0.92
+BM25,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,0.76
+BM25,73,tuning,typo,sppiced lentil & tomato soup,1,1,1,1.0,0.77
+BM25,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,0.76
+BM25,75,tuning,typo,oragnic vanilla ice cream,2,0,1,0.5,0.75
+BM25,76,test,typo,30 omega 3 fish finers,1,1,1,1.0,0.92
+BM25,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,0.93
+BM25,78,test,typo,organic tomato ketcchup,1,1,1,1.0,0.61
+BM25,79,tuning,typo,original creeamy soft cheese,2,0,1,0.5,0.8
+BM25,80,test,typo,phhish food,4,0,1,0.25,0.42
+BM25,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,0.6
+BM25,82,test,typo,original seeded battch,1,1,1,1.0,0.6
+BM25,83,tuning,typo,vanilla cloted ice cream,8,0,0,0.125,0.76
+BM25,84,test,typo,chhopped pork and ham,1,1,1,1.0,0.77
+BM25,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,0.95
+BM25,86,test,typo,siimply 10 fish fingers,1,1,1,1.0,0.77
+BM25,87,tuning,typo,ginger kombuchha,6,0,0,0.1667,0.43
+BM25,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,0.95
+BM25,89,tuning,typo,gnger nuts,1,1,1,1.0,0.43
+BM25,90,test,typo,beelgian waffles,1,1,1,1.0,0.42
+BM25,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,1.3
+BM25,92,test,typo,light & crispy fish fillts,1,1,1,1.0,0.77
+BM25,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,0.59
+BM25,94,test,typo,lucozade enegy orange,1,1,1,1.0,0.6
+BM25,95,tuning,typo,wlsh milk whole,2,0,1,0.5,0.6
+BM25,96,test,typo,cheese & tomato piza,1,1,1,1.0,0.6
+BM25,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,0.96
+BM25,98,test,typo,veg crissp,2,0,1,0.5,0.43
+BM25,99,tuning,typo,sliced chicen,1,1,1,1.0,0.42
+BM25,100,test,typo,scttish smoked salmon,4,0,1,0.25,0.6
+BM25,101,tuning,synonym,yoghurt,1,1,1,1.0,0.25
+BM25,102,test,synonym,cookies,1,1,1,1.0,0.25
+BM25,103,tuning,synonym,soda,952,0,0,0.0011,0.26
+BM25,104,test,synonym,hummus,1,1,1,1.0,0.25
+BM25,105,tuning,synonym,breakfast cereal,4,0,1,0.25,0.43
+BM25,106,test,synonym,fizzy drink,4,0,1,0.25,0.42
+BM25,107,tuning,synonym,cured meat,466,0,0,0.0021,0.43
+BM25,108,test,synonym,sparkling water,1,1,1,1.0,0.43
+BM25,109,tuning,synonym,fish sticks,2,0,1,0.5,0.43
+BM25,110,test,synonym,tomato ketchup,1,1,1,1.0,0.44
+BM25,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,0.43
+BM25,112,test,synonym,pasta sauce,2,0,1,0.5,0.43
+BM25,113,tuning,synonym,sausage,1,1,1,1.0,0.26
+BM25,114,test,synonym,potato chips,13,0,0,0.0769,0.43
+BM25,115,tuning,synonym,fruit juice,1,1,1,1.0,0.42
+BM25,116,test,synonym,orange squash,1,1,1,1.0,0.42
+BM25,117,tuning,synonym,porridge oats,1,1,1,1.0,0.42
+BM25,118,test,synonym,tuna,1,1,1,1.0,0.25
+BM25,119,tuning,synonym,smoked fish,1,1,1,1.0,0.43
+BM25,120,test,synonym,basmati,1,1,1,1.0,0.26
+BM25,121,tuning,synonym,noodles,1,1,1,1.0,0.25
+BM25,122,test,synonym,baked beans,1,1,1,1.0,0.44
+BM25,123,tuning,synonym,dark chocolate,1,1,1,1.0,0.44
+BM25,124,test,synonym,cottage cheese,1,1,1,1.0,0.43
+BM25,125,tuning,synonym,greek yogurt,1,1,1,1.0,0.44
+BM25,126,test,synonym,sourdough bread,1,1,1,1.0,0.45
+BM25,127,tuning,synonym,tikka masala,1,1,1,1.0,0.43
+BM25,128,test,synonym,mayo,729,0,0,0.0014,0.25
+BM25,129,tuning,synonym,waffles,1,1,1,1.0,0.25
+BM25,130,test,synonym,scones,1,1,1,1.0,0.26
+BM25,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,0.62
+BM25,132,test,synonym,strawberries,1,1,1,1.0,0.26
+BM25,133,tuning,synonym,blueberries,1,1,1,1.0,0.25
+BM25,134,test,synonym,avocado,1,1,1,1.0,0.26
+BM25,135,tuning,synonym,cauliflower,1,1,1,1.0,0.26
+BM25,136,test,synonym,mushrooms,543,0,0,0.0018,0.25
+BM25,137,tuning,synonym,peas,1,1,1,1.0,0.26
+BM25,138,test,synonym,granola,1,1,1,1.0,0.25
+BM25,139,tuning,synonym,houmous,1,1,1,1.0,0.26
+BM25,140,test,synonym,crisps,1,1,1,1.0,0.26
+BM25,141,tuning,translation French,lait,200,0,0,0.005,0.25
+BM25,142,tuning,translation Spanish,leche,200,0,0,0.005,0.25
+BM25,143,test,translation French,pain,102,0,0,0.0098,0.26
+BM25,144,test,translation Spanish,pan,104,0,0,0.0096,0.25
+BM25,145,tuning,translation French,œufs,178,0,0,0.0056,0.26
+BM25,146,tuning,translation Spanish,huevos,178,0,0,0.0056,0.25
+BM25,147,test,translation French,riz,72,0,0,0.0139,0.25
+BM25,148,test,translation Spanish,arroz,72,0,0,0.0139,0.25
+BM25,149,tuning,translation French,beurre,68,0,0,0.0147,0.25
+BM25,150,tuning,translation Spanish,mantequilla,67,0,0,0.0149,0.26
+BM25,151,test,translation French,fromage,151,0,0,0.0066,0.25
+BM25,152,test,translation Spanish,queso,151,0,0,0.0066,0.25
+BM25,153,tuning,translation French,poulet,87,0,0,0.0115,0.25
+BM25,154,tuning,translation Spanish,pollo,87,0,0,0.0115,0.26
+BM25,155,test,translation French,café,1065,0,0,0.0009,0.25
+BM25,156,test,translation Spanish,café,1065,0,0,0.0009,0.25
+BM25,157,tuning,translation French,pomme,49,0,0,0.0204,0.26
+BM25,158,tuning,translation Spanish,manzana,49,0,0,0.0204,0.25
+BM25,159,test,translation French,poisson,208,0,0,0.0048,0.26
+BM25,160,test,translation Spanish,pescado,208,0,0,0.0048,0.25
+BM25,161,tuning,translation French,jus d'orange,8,0,0,0.125,0.6
+BM25,162,tuning,translation Spanish,zumo de naranja,1027,0,0,0.001,0.61
+BM25,163,test,translation French,eau,67,0,0,0.0149,0.26
+BM25,164,test,translation Spanish,agua,67,0,0,0.0149,0.26
+BM25,165,tuning,translation French,tomate,52,0,0,0.0192,0.25
+BM25,166,tuning,translation Spanish,tomate,52,0,0,0.0192,0.26
+BM25,167,test,translation French,pommes de terre,58,0,0,0.0172,0.61
+BM25,168,test,translation Spanish,patatas,56,0,0,0.0179,0.25
+BM25,169,tuning,translation French,saucisses,448,0,0,0.0022,0.26
+BM25,170,tuning,translation Spanish,salchichas,448,0,0,0.0022,0.26
+BM25,171,test,translation French,soupe,510,0,0,0.002,0.26
+BM25,172,test,translation Spanish,sopa,510,0,0,0.002,0.25
+BM25,173,tuning,translation French,chocolat,222,0,0,0.0045,0.25
+BM25,174,tuning,translation Spanish,chocolate,1,1,1,1.0,0.26
+BM25,175,test,translation French,biscuits,1,1,1,1.0,0.26
+BM25,176,test,translation Spanish,galletas,588,0,0,0.0017,0.25
+BM25,177,tuning,translation French,yaourt,265,0,0,0.0038,0.25
+BM25,178,tuning,translation Spanish,yogur,265,0,0,0.0038,0.25
+BM25,179,test,translation French,pâtes,632,0,0,0.0016,0.25
+BM25,180,test,translation Spanish,pasta,1,1,1,1.0,0.25
+BM25,181,tuning,translation French,sucre,116,0,0,0.0086,0.25
+BM25,182,tuning,translation Spanish,azúcar,116,0,0,0.0086,0.26
+BM25,183,test,translation French,miel,150,0,0,0.0067,0.25
+BM25,184,test,translation Spanish,miel,150,0,0,0.0067,0.25
+BM25,185,tuning,translation French,citron,192,0,0,0.0052,0.26
+BM25,186,tuning,translation Spanish,limón,192,0,0,0.0052,0.26
+BM25,187,test,translation French,fraises,18,0,0,0.0556,0.25
+BM25,188,test,translation Spanish,fresas,18,0,0,0.0556,0.25
+BM25,189,tuning,translation French,champignons,543,0,0,0.0018,0.25
+BM25,190,tuning,translation Spanish,champiñones,543,0,0,0.0018,0.25
+BM25,191,test,translation French,oignon,160,0,0,0.0063,0.25
+BM25,192,test,translation Spanish,cebolla,160,0,0,0.0063,0.25
+BM25,193,tuning,translation French,viande de boeuf,197,0,0,0.0051,0.61
+BM25,194,tuning,translation Spanish,carne de res,198,0,0,0.0051,0.61
+BM25,195,test,translation French,porc,449,0,0,0.0022,0.28
+BM25,196,test,translation Spanish,cerdo,449,0,0,0.0022,0.25
+BM25,197,tuning,translation French,glace,1152,0,0,0.0009,0.25
+BM25,198,tuning,translation Spanish,helado,1150,0,0,0.0009,0.25
+BM25,199,test,translation French,haricots,67,0,0,0.0149,0.26
+BM25,200,test,translation Spanish,frijoles,67,0,0,0.0149,0.25
+MiniLM,1,tuning,exact,golden vegetable rice,1,1,1,1.0,17.31
+MiniLM,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,19.73
+MiniLM,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,19.35
+MiniLM,4,test,exact,low fat cottage cheese,1,1,1,1.0,15.49
+MiniLM,5,tuning,exact,85% cocoa - dark chocolate,3,0,1,0.3333,18.24
+MiniLM,6,test,exact,semi skimmed british milk,1,1,1,1.0,18.31
+MiniLM,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,18.45
+MiniLM,8,test,exact,breaded fish fillets,13,0,0,0.0769,17.96
+MiniLM,9,tuning,exact,greek style yogurt,3,0,1,0.3333,16.28
+MiniLM,10,test,exact,tesco sardines in tomato sauce,3,0,1,0.3333,16.77
+MiniLM,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,17.39
+MiniLM,12,test,exact,smoked sockeye salmon,1,1,1,1.0,17.31
+MiniLM,13,tuning,exact,80% dark chocolate,1,1,1,1.0,15.79
+MiniLM,14,test,exact,succo di limone,3,0,1,0.3333,16.06
+MiniLM,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,16.37
+MiniLM,16,test,exact,dark rye crispbread,1,1,1,1.0,18.23
+MiniLM,17,tuning,exact,omega 3 fish fingers,3,0,1,0.3333,17.73
+MiniLM,18,test,exact,6 bakewell slices,1,1,1,1.0,18.21
+MiniLM,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,18.64
+MiniLM,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,18.66
+MiniLM,21,tuning,exact,tomato passata,19,0,0,0.0526,18.23
+MiniLM,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,18.26
+MiniLM,23,tuning,exact,5 bean medley,2,0,1,0.5,17.87
+MiniLM,24,test,exact,spicy veg bao buns,1,1,1,1.0,18.19
+MiniLM,25,tuning,exact,heinz ketchup,9,0,0,0.1111,17.7
+MiniLM,26,test,exact,madagascan vanilla,2,0,1,0.5,17.64
+MiniLM,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,18.99
+MiniLM,28,test,exact,kefir drink,2,0,1,0.5,16.88
+MiniLM,29,tuning,exact,big stack,1,1,1,1.0,14.35
+MiniLM,30,test,exact,soft cheese original,1,1,1,1.0,15.53
+MiniLM,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,18.42
+MiniLM,32,test,exact,simply delicious muesli,1,1,1,1.0,18.24
+MiniLM,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,20.1
+MiniLM,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,18.16
+MiniLM,35,tuning,exact,petits pois,11,0,0,0.0909,13.18
+MiniLM,36,test,exact,8 hot dogs,1,1,1,1.0,17.19
+MiniLM,37,tuning,exact,plain sugar waffles,1,1,1,1.0,17.88
+MiniLM,38,test,exact,british semi-skimmed milk,4,0,1,0.25,18.42
+MiniLM,39,tuning,exact,berry set go,1,1,1,1.0,17.39
+MiniLM,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,19.58
+MiniLM,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,18.31
+MiniLM,42,test,exact,dark milk chocolate,6,0,0,0.1667,17.07
+MiniLM,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,18.02
+MiniLM,44,test,exact,kefir mango & passion fruit,4,0,1,0.25,17.99
+MiniLM,45,tuning,exact,pesto alla genovese,1138,0,0,0.0009,18.66
+MiniLM,46,test,exact,chicken tikka masala with chickpea pilau rice,2,0,1,0.5,19.54
+MiniLM,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,17.98
+MiniLM,48,test,exact,diet lemonade,1,1,1,1.0,17.39
+MiniLM,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,16.43
+MiniLM,50,test,exact,shortbread fingers,1,1,1,1.0,17.87
+MiniLM,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,19.55
+MiniLM,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,17.96
+MiniLM,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,18.35
+MiniLM,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,19.16
+MiniLM,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,17.99
+MiniLM,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,20.03
+MiniLM,57,tuning,typo,quorn piees,1,1,1,1.0,17.98
+MiniLM,58,test,typo,citrus pucnh,2,0,1,0.5,16.32
+MiniLM,59,tuning,typo,chicken & mushrom flavour,25,0,0,0.04,16.09
+MiniLM,60,test,typo,trropical fruits granola,1,1,1,1.0,16.24
+MiniLM,61,tuning,typo,8 meringue neests,34,0,0,0.0294,17.75
+MiniLM,62,test,typo,highlad glen,1,1,1,1.0,17.46
+MiniLM,63,tuning,typo,chukny fish fingers,1,1,1,1.0,16.34
+MiniLM,64,test,typo,honey glazeed parsnips,2,0,1,0.5,16.86
+MiniLM,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,18.07
+MiniLM,66,test,typo,sweet potatoe fires,2,0,1,0.5,18.4
+MiniLM,67,tuning,typo,6 large free rnge eggs,1,1,1,1.0,18.66
+MiniLM,68,test,typo,prrawn crackers,2,0,1,0.5,17.68
+MiniLM,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,19.13
+MiniLM,70,test,typo,strawbeerries & cream ice cream,1,1,1,1.0,19.09
+MiniLM,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,18.27
+MiniLM,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,18.08
+MiniLM,73,tuning,typo,sppiced lentil & tomato soup,6,0,0,0.1667,16.32
+MiniLM,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,16.27
+MiniLM,75,tuning,typo,oragnic vanilla ice cream,1,1,1,1.0,16.54
+MiniLM,76,test,typo,30 omega 3 fish finers,5,0,1,0.2,16.2
+MiniLM,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,19.86
+MiniLM,78,test,typo,organic tomato ketcchup,1,1,1,1.0,18.91
+MiniLM,79,tuning,typo,original creeamy soft cheese,1,1,1,1.0,17.69
+MiniLM,80,test,typo,phhish food,28,0,0,0.0357,17.25
+MiniLM,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,18.51
+MiniLM,82,test,typo,original seeded battch,1,1,1,1.0,16.12
+MiniLM,83,tuning,typo,vanilla cloted ice cream,3,0,1,0.3333,16.36
+MiniLM,84,test,typo,chhopped pork and ham,1,1,1,1.0,16.75
+MiniLM,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,16.74
+MiniLM,86,test,typo,siimply 10 fish fingers,11,0,0,0.0909,17.14
+MiniLM,87,tuning,typo,ginger kombuchha,2,0,1,0.5,17.64
+MiniLM,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,16.2
+MiniLM,89,tuning,typo,gnger nuts,7,0,0,0.1429,15.56
+MiniLM,90,test,typo,beelgian waffles,2,0,1,0.5,18.33
+MiniLM,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,18.84
+MiniLM,92,test,typo,light & crispy fish fillts,1,1,1,1.0,16.9
+MiniLM,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,19.27
+MiniLM,94,test,typo,lucozade enegy orange,1,1,1,1.0,16.39
+MiniLM,95,tuning,typo,wlsh milk whole,1,1,1,1.0,15.59
+MiniLM,96,test,typo,cheese & tomato piza,1,1,1,1.0,15.73
+MiniLM,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,16.46
+MiniLM,98,test,typo,veg crissp,4,0,1,0.25,17.34
+MiniLM,99,tuning,typo,sliced chicen,7,0,0,0.1429,17.59
+MiniLM,100,test,typo,scttish smoked salmon,3,0,1,0.3333,18.3
+MiniLM,101,tuning,synonym,yoghurt,1,1,1,1.0,12.21
+MiniLM,102,test,synonym,cookies,1,1,1,1.0,12.84
+MiniLM,103,tuning,synonym,soda,1,1,1,1.0,13.02
+MiniLM,104,test,synonym,hummus,1,1,1,1.0,13.99
+MiniLM,105,tuning,synonym,breakfast cereal,2,0,1,0.5,13.27
+MiniLM,106,test,synonym,fizzy drink,1,1,1,1.0,17.2
+MiniLM,107,tuning,synonym,cured meat,1,1,1,1.0,17.34
+MiniLM,108,test,synonym,sparkling water,2,0,1,0.5,18.57
+MiniLM,109,tuning,synonym,fish sticks,2,0,1,0.5,15.54
+MiniLM,110,test,synonym,tomato ketchup,1,1,1,1.0,17.26
+MiniLM,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,17.39
+MiniLM,112,test,synonym,pasta sauce,7,0,0,0.1429,13.39
+MiniLM,113,tuning,synonym,sausage,1,1,1,1.0,13.13
+MiniLM,114,test,synonym,potato chips,20,0,0,0.05,45.63
+MiniLM,115,tuning,synonym,fruit juice,1,1,1,1.0,58.08
+MiniLM,116,test,synonym,orange squash,1,1,1,1.0,21.79
+MiniLM,117,tuning,synonym,porridge oats,1,1,1,1.0,21.07
+MiniLM,118,test,synonym,tuna,1,1,1,1.0,19.22
+MiniLM,119,tuning,synonym,smoked fish,1,1,1,1.0,15.73
+MiniLM,120,test,synonym,basmati,6,0,0,0.1667,14.03
+MiniLM,121,tuning,synonym,noodles,1,1,1,1.0,14.12
+MiniLM,122,test,synonym,baked beans,1,1,1,1.0,17.52
+MiniLM,123,tuning,synonym,dark chocolate,1,1,1,1.0,13.98
+MiniLM,124,test,synonym,cottage cheese,1,1,1,1.0,14.11
+MiniLM,125,tuning,synonym,greek yogurt,1,1,1,1.0,15.41
+MiniLM,126,test,synonym,sourdough bread,1,1,1,1.0,15.55
+MiniLM,127,tuning,synonym,tikka masala,6,0,0,0.1667,16.48
+MiniLM,128,test,synonym,mayo,498,0,0,0.002,12.95
+MiniLM,129,tuning,synonym,waffles,1,1,1,1.0,15.21
+MiniLM,130,test,synonym,scones,1,1,1,1.0,13.09
+MiniLM,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,18.55
+MiniLM,132,test,synonym,strawberries,1,1,1,1.0,17.63
+MiniLM,133,tuning,synonym,blueberries,1,1,1,1.0,16.7
+MiniLM,134,test,synonym,avocado,1,1,1,1.0,12.3
+MiniLM,135,tuning,synonym,cauliflower,1,1,1,1.0,16.73
+MiniLM,136,test,synonym,mushrooms,1,1,1,1.0,15.84
+MiniLM,137,tuning,synonym,peas,1,1,1,1.0,13.46
+MiniLM,138,test,synonym,granola,1,1,1,1.0,13.2
+MiniLM,139,tuning,synonym,houmous,32,0,0,0.0312,15.19
+MiniLM,140,test,synonym,crisps,14,0,0,0.0714,17.5
+MiniLM,141,tuning,translation French,lait,1,1,1,1.0,12.05
+MiniLM,142,tuning,translation Spanish,leche,55,0,0,0.0182,13.2
+MiniLM,143,test,translation French,pain,105,0,0,0.0095,12.51
+MiniLM,144,test,translation Spanish,pan,2,0,1,0.5,12.03
+MiniLM,145,tuning,translation French,œufs,1,1,1,1.0,17.12
+MiniLM,146,tuning,translation Spanish,huevos,1,1,1,1.0,13.09
+MiniLM,147,test,translation French,riz,1,1,1,1.0,12.34
+MiniLM,148,test,translation Spanish,arroz,1,1,1,1.0,12.0
+MiniLM,149,tuning,translation French,beurre,1,1,1,1.0,13.24
+MiniLM,150,tuning,translation Spanish,mantequilla,1,1,1,1.0,16.85
+MiniLM,151,test,translation French,fromage,1,1,1,1.0,14.21
+MiniLM,152,test,translation Spanish,queso,1,1,1,1.0,14.11
+MiniLM,153,tuning,translation French,poulet,5,0,1,0.2,14.2
+MiniLM,154,tuning,translation Spanish,pollo,1,1,1,1.0,14.15
+MiniLM,155,test,translation French,café,1,1,1,1.0,13.07
+MiniLM,156,test,translation Spanish,café,1,1,1,1.0,12.93
+MiniLM,157,tuning,translation French,pomme,1,1,1,1.0,14.21
+MiniLM,158,tuning,translation Spanish,manzana,1,1,1,1.0,13.05
+MiniLM,159,test,translation French,poisson,1,1,1,1.0,12.24
+MiniLM,160,test,translation Spanish,pescado,1,1,1,1.0,12.12
+MiniLM,161,tuning,translation French,jus d'orange,2,0,1,0.5,18.04
+MiniLM,162,tuning,translation Spanish,zumo de naranja,4,0,1,0.25,17.74
+MiniLM,163,test,translation French,eau,1,1,1,1.0,13.26
+MiniLM,164,test,translation Spanish,agua,1,1,1,1.0,12.3
+MiniLM,165,tuning,translation French,tomate,2,0,1,0.5,12.08
+MiniLM,166,tuning,translation Spanish,tomate,2,0,1,0.5,12.09
+MiniLM,167,test,translation French,pommes de terre,1,1,1,1.0,17.26
+MiniLM,168,test,translation Spanish,patatas,1,1,1,1.0,13.23
+MiniLM,169,tuning,translation French,saucisses,51,0,0,0.0196,17.19
+MiniLM,170,tuning,translation Spanish,salchichas,2,0,1,0.5,17.18
+MiniLM,171,test,translation French,soupe,1,1,1,1.0,13.13
+MiniLM,172,test,translation Spanish,sopa,1,1,1,1.0,13.2
+MiniLM,173,tuning,translation French,chocolat,2,0,1,0.5,12.66
+MiniLM,174,tuning,translation Spanish,chocolate,1,1,1,1.0,12.59
+MiniLM,175,test,translation French,biscuits,1,1,1,1.0,17.02
+MiniLM,176,test,translation Spanish,galletas,1,1,1,1.0,13.61
+MiniLM,177,tuning,translation French,yaourt,3,0,1,0.3333,17.15
+MiniLM,178,tuning,translation Spanish,yogur,1,1,1,1.0,14.0
+MiniLM,179,test,translation French,pâtes,1,1,1,1.0,14.11
+MiniLM,180,test,translation Spanish,pasta,6,0,0,0.1667,12.98
+MiniLM,181,tuning,translation French,sucre,1,1,1,1.0,13.07
+MiniLM,182,tuning,translation Spanish,azúcar,1,1,1,1.0,12.76
+MiniLM,183,test,translation French,miel,1,1,1,1.0,13.52
+MiniLM,184,test,translation Spanish,miel,1,1,1,1.0,13.55
+MiniLM,185,tuning,translation French,citron,1,1,1,1.0,12.88
+MiniLM,186,tuning,translation Spanish,limón,1,1,1,1.0,15.25
+MiniLM,187,test,translation French,fraises,1,1,1,1.0,14.16
+MiniLM,188,test,translation Spanish,fresas,1,1,1,1.0,14.2
+MiniLM,189,tuning,translation French,champignons,1,1,1,1.0,13.78
+MiniLM,190,tuning,translation Spanish,champiñones,451,0,0,0.0022,17.31
+MiniLM,191,test,translation French,oignon,15,0,0,0.0667,14.2
+MiniLM,192,test,translation Spanish,cebolla,11,0,0,0.0909,17.3
+MiniLM,193,tuning,translation French,viande de boeuf,12,0,0,0.0833,19.83
+MiniLM,194,tuning,translation Spanish,carne de res,11,0,0,0.0909,17.1
+MiniLM,195,test,translation French,porc,2,0,1,0.5,13.66
+MiniLM,196,test,translation Spanish,cerdo,3,0,1,0.3333,13.68
+MiniLM,197,tuning,translation French,glace,1,1,1,1.0,13.43
+MiniLM,198,tuning,translation Spanish,helado,1,1,1,1.0,13.35
+MiniLM,199,test,translation French,haricots,53,0,0,0.0189,16.05
+MiniLM,200,test,translation Spanish,frijoles,114,0,0,0.0088,17.01
+e5-small,1,tuning,exact,golden vegetable rice,1,1,1,1.0,17.82
+e5-small,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,18.35
+e5-small,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,17.77
+e5-small,4,test,exact,low fat cottage cheese,1,1,1,1.0,19.12
+e5-small,5,tuning,exact,85% cocoa - dark chocolate,1,1,1,1.0,18.89
+e5-small,6,test,exact,semi skimmed british milk,1,1,1,1.0,20.51
+e5-small,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,18.54
+e5-small,8,test,exact,breaded fish fillets,20,0,0,0.05,16.84
+e5-small,9,tuning,exact,greek style yogurt,2,0,1,0.5,18.26
+e5-small,10,test,exact,tesco sardines in tomato sauce,1,1,1,1.0,19.59
+e5-small,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,18.76
+e5-small,12,test,exact,smoked sockeye salmon,1,1,1,1.0,17.76
+e5-small,13,tuning,exact,80% dark chocolate,1,1,1,1.0,16.97
+e5-small,14,test,exact,succo di limone,1,1,1,1.0,16.32
+e5-small,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,16.92
+e5-small,16,test,exact,dark rye crispbread,1,1,1,1.0,17.05
+e5-small,17,tuning,exact,omega 3 fish fingers,2,0,1,0.5,16.55
+e5-small,18,test,exact,6 bakewell slices,1,1,1,1.0,16.75
+e5-small,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,19.37
+e5-small,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,17.93
+e5-small,21,tuning,exact,tomato passata,2,0,1,0.5,16.22
+e5-small,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,18.11
+e5-small,23,tuning,exact,5 bean medley,1,1,1,1.0,18.39
+e5-small,24,test,exact,spicy veg bao buns,1,1,1,1.0,18.83
+e5-small,25,tuning,exact,heinz ketchup,1,1,1,1.0,18.18
+e5-small,26,test,exact,madagascan vanilla,3,0,1,0.3333,18.25
+e5-small,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,19.56
+e5-small,28,test,exact,kefir drink,1,1,1,1.0,18.47
+e5-small,29,tuning,exact,big stack,1,1,1,1.0,17.72
+e5-small,30,test,exact,soft cheese original,1,1,1,1.0,18.46
+e5-small,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,17.78
+e5-small,32,test,exact,simply delicious muesli,1,1,1,1.0,19.33
+e5-small,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,20.44
+e5-small,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,19.48
+e5-small,35,tuning,exact,petits pois,1,1,1,1.0,18.41
+e5-small,36,test,exact,8 hot dogs,1,1,1,1.0,18.17
+e5-small,37,tuning,exact,plain sugar waffles,1,1,1,1.0,18.27
+e5-small,38,test,exact,british semi-skimmed milk,6,0,0,0.1667,19.05
+e5-small,39,tuning,exact,berry set go,1,1,1,1.0,18.1
+e5-small,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,20.0
+e5-small,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,18.84
+e5-small,42,test,exact,dark milk chocolate,2,0,1,0.5,18.23
+e5-small,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,20.55
+e5-small,44,test,exact,kefir mango & passion fruit,1,1,1,1.0,19.22
+e5-small,45,tuning,exact,pesto alla genovese,1,1,1,1.0,18.7
+e5-small,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,19.66
+e5-small,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,18.05
+e5-small,48,test,exact,diet lemonade,1,1,1,1.0,18.35
+e5-small,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,19.65
+e5-small,50,test,exact,shortbread fingers,1,1,1,1.0,17.62
+e5-small,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,18.21
+e5-small,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,18.54
+e5-small,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,18.84
+e5-small,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,17.7
+e5-small,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,19.18
+e5-small,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,20.39
+e5-small,57,tuning,typo,quorn piees,1,1,1,1.0,18.95
+e5-small,58,test,typo,citrus pucnh,1,1,1,1.0,18.58
+e5-small,59,tuning,typo,chicken & mushrom flavour,1,1,1,1.0,18.89
+e5-small,60,test,typo,trropical fruits granola,1,1,1,1.0,18.89
+e5-small,61,tuning,typo,8 meringue neests,1,1,1,1.0,19.81
+e5-small,62,test,typo,highlad glen,1,1,1,1.0,17.72
+e5-small,63,tuning,typo,chukny fish fingers,1,1,1,1.0,17.69
+e5-small,64,test,typo,honey glazeed parsnips,1,1,1,1.0,16.92
+e5-small,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,19.22
+e5-small,66,test,typo,sweet potatoe fires,5,0,1,0.2,19.14
+e5-small,67,tuning,typo,6 large free rnge eggs,1,1,1,1.0,19.05
+e5-small,68,test,typo,prrawn crackers,1,1,1,1.0,18.18
+e5-small,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,18.66
+e5-small,70,test,typo,strawbeerries & cream ice cream,2,0,1,0.5,19.72
+e5-small,71,tuning,typo,12 free range britiish eggs,2,0,1,0.5,19.27
+e5-small,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,19.1
+e5-small,73,tuning,typo,sppiced lentil & tomato soup,1,1,1,1.0,19.72
+e5-small,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,19.35
+e5-small,75,tuning,typo,oragnic vanilla ice cream,1,1,1,1.0,19.39
+e5-small,76,test,typo,30 omega 3 fish finers,1,1,1,1.0,18.7
+e5-small,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,20.04
+e5-small,78,test,typo,organic tomato ketcchup,1,1,1,1.0,18.17
+e5-small,79,tuning,typo,original creeamy soft cheese,1,1,1,1.0,16.53
+e5-small,80,test,typo,phhish food,1,1,1,1.0,16.42
+e5-small,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,18.24
+e5-small,82,test,typo,original seeded battch,1,1,1,1.0,18.65
+e5-small,83,tuning,typo,vanilla cloted ice cream,1,1,1,1.0,19.04
+e5-small,84,test,typo,chhopped pork and ham,1,1,1,1.0,19.03
+e5-small,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,19.36
+e5-small,86,test,typo,siimply 10 fish fingers,1,1,1,1.0,19.28
+e5-small,87,tuning,typo,ginger kombuchha,1,1,1,1.0,18.26
+e5-small,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,16.78
+e5-small,89,tuning,typo,gnger nuts,1,1,1,1.0,18.35
+e5-small,90,test,typo,beelgian waffles,1,1,1,1.0,17.1
+e5-small,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,18.06
+e5-small,92,test,typo,light & crispy fish fillts,1,1,1,1.0,17.42
+e5-small,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,17.57
+e5-small,94,test,typo,lucozade enegy orange,1,1,1,1.0,17.24
+e5-small,95,tuning,typo,wlsh milk whole,1,1,1,1.0,18.24
+e5-small,96,test,typo,cheese & tomato piza,3,0,1,0.3333,19.03
+e5-small,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,19.38
+e5-small,98,test,typo,veg crissp,1,1,1,1.0,17.28
+e5-small,99,tuning,typo,sliced chicen,2,0,1,0.5,18.86
+e5-small,100,test,typo,scttish smoked salmon,2,0,1,0.5,17.31
+e5-small,101,tuning,synonym,yoghurt,1,1,1,1.0,15.63
+e5-small,102,test,synonym,cookies,1,1,1,1.0,15.58
+e5-small,103,tuning,synonym,soda,1,1,1,1.0,15.71
+e5-small,104,test,synonym,hummus,1,1,1,1.0,17.76
+e5-small,105,tuning,synonym,breakfast cereal,7,0,0,0.1429,16.17
+e5-small,106,test,synonym,fizzy drink,3,0,1,0.3333,16.54
+e5-small,107,tuning,synonym,cured meat,10,0,0,0.1,16.86
+e5-small,108,test,synonym,sparkling water,1,1,1,1.0,16.34
+e5-small,109,tuning,synonym,fish sticks,4,0,1,0.25,16.44
+e5-small,110,test,synonym,tomato ketchup,1,1,1,1.0,16.33
+e5-small,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,16.24
+e5-small,112,test,synonym,pasta sauce,2,0,1,0.5,15.77
+e5-small,113,tuning,synonym,sausage,1,1,1,1.0,15.76
+e5-small,114,test,synonym,potato chips,6,0,0,0.1667,16.23
+e5-small,115,tuning,synonym,fruit juice,1,1,1,1.0,16.88
+e5-small,116,test,synonym,orange squash,1,1,1,1.0,19.14
+e5-small,117,tuning,synonym,porridge oats,1,1,1,1.0,16.71
+e5-small,118,test,synonym,tuna,1,1,1,1.0,15.63
+e5-small,119,tuning,synonym,smoked fish,1,1,1,1.0,16.21
+e5-small,120,test,synonym,basmati,1,1,1,1.0,15.76
+e5-small,121,tuning,synonym,noodles,1,1,1,1.0,16.81
+e5-small,122,test,synonym,baked beans,1,1,1,1.0,18.11
+e5-small,123,tuning,synonym,dark chocolate,3,0,1,0.3333,17.72
+e5-small,124,test,synonym,cottage cheese,1,1,1,1.0,17.74
+e5-small,125,tuning,synonym,greek yogurt,1,1,1,1.0,18.36
+e5-small,126,test,synonym,sourdough bread,1,1,1,1.0,18.06
+e5-small,127,tuning,synonym,tikka masala,1,1,1,1.0,18.26
+e5-small,128,test,synonym,mayo,1,1,1,1.0,17.02
+e5-small,129,tuning,synonym,waffles,1,1,1,1.0,18.2
+e5-small,130,test,synonym,scones,1,1,1,1.0,18.67
+e5-small,131,tuning,synonym,vanilla ice cream,2,0,1,0.5,18.3
+e5-small,132,test,synonym,strawberries,1,1,1,1.0,18.17
+e5-small,133,tuning,synonym,blueberries,1,1,1,1.0,18.37
+e5-small,134,test,synonym,avocado,1,1,1,1.0,15.65
+e5-small,135,tuning,synonym,cauliflower,1,1,1,1.0,20.08
+e5-small,136,test,synonym,mushrooms,1,1,1,1.0,19.16
+e5-small,137,tuning,synonym,peas,1,1,1,1.0,15.97
+e5-small,138,test,synonym,granola,1,1,1,1.0,16.0
+e5-small,139,tuning,synonym,houmous,1,1,1,1.0,16.12
+e5-small,140,test,synonym,crisps,1,1,1,1.0,17.25
+e5-small,141,tuning,translation French,lait,1,1,1,1.0,15.52
+e5-small,142,tuning,translation Spanish,leche,11,0,0,0.0909,18.01
+e5-small,143,test,translation French,pain,49,0,0,0.0204,17.32
+e5-small,144,test,translation Spanish,pan,38,0,0,0.0263,17.79
+e5-small,145,tuning,translation French,œufs,1,1,1,1.0,18.32
+e5-small,146,tuning,translation Spanish,huevos,3,0,1,0.3333,17.8
+e5-small,147,test,translation French,riz,1,1,1,1.0,16.98
+e5-small,148,test,translation Spanish,arroz,1,1,1,1.0,17.3
+e5-small,149,tuning,translation French,beurre,15,0,0,0.0667,16.15
+e5-small,150,tuning,translation Spanish,mantequilla,23,0,0,0.0435,17.86
+e5-small,151,test,translation French,fromage,2,0,1,0.5,18.72
+e5-small,152,test,translation Spanish,queso,5,0,1,0.2,17.74
+e5-small,153,tuning,translation French,poulet,1,1,1,1.0,18.93
+e5-small,154,tuning,translation Spanish,pollo,1,1,1,1.0,18.03
+e5-small,155,test,translation French,café,1,1,1,1.0,17.67
+e5-small,156,test,translation Spanish,café,1,1,1,1.0,17.88
+e5-small,157,tuning,translation French,pomme,90,0,0,0.0111,18.03
+e5-small,158,tuning,translation Spanish,manzana,1,1,1,1.0,18.05
+e5-small,159,test,translation French,poisson,3,0,1,0.3333,17.64
+e5-small,160,test,translation Spanish,pescado,3,0,1,0.3333,17.32
+e5-small,161,tuning,translation French,jus d'orange,1,1,1,1.0,17.36
+e5-small,162,tuning,translation Spanish,zumo de naranja,1,1,1,1.0,16.81
+e5-small,163,test,translation French,eau,1,1,1,1.0,15.79
+e5-small,164,test,translation Spanish,agua,1,1,1,1.0,15.7
+e5-small,165,tuning,translation French,tomate,1,1,1,1.0,16.22
+e5-small,166,tuning,translation Spanish,tomate,1,1,1,1.0,15.31
+e5-small,167,test,translation French,pommes de terre,1,1,1,1.0,17.98
+e5-small,168,test,translation Spanish,patatas,2,0,1,0.5,17.81
+e5-small,169,tuning,translation French,saucisses,3,0,1,0.3333,18.29
+e5-small,170,tuning,translation Spanish,salchichas,3,0,1,0.3333,18.3
+e5-small,171,test,translation French,soupe,1,1,1,1.0,17.93
+e5-small,172,test,translation Spanish,sopa,1,1,1,1.0,17.9
+e5-small,173,tuning,translation French,chocolat,1,1,1,1.0,19.98
+e5-small,174,tuning,translation Spanish,chocolate,1,1,1,1.0,17.22
+e5-small,175,test,translation French,biscuits,3,0,1,0.3333,18.22
+e5-small,176,test,translation Spanish,galletas,6,0,0,0.1667,17.71
+e5-small,177,tuning,translation French,yaourt,1,1,1,1.0,18.45
+e5-small,178,tuning,translation Spanish,yogur,1,1,1,1.0,16.91
+e5-small,179,test,translation French,pâtes,8,0,0,0.125,17.09
+e5-small,180,test,translation Spanish,pasta,2,0,1,0.5,17.44
+e5-small,181,tuning,translation French,sucre,1,1,1,1.0,17.76
+e5-small,182,tuning,translation Spanish,azúcar,1,1,1,1.0,17.08
+e5-small,183,test,translation French,miel,8,0,0,0.125,16.98
+e5-small,184,test,translation Spanish,miel,8,0,0,0.125,17.2
+e5-small,185,tuning,translation French,citron,2,0,1,0.5,17.09
+e5-small,186,tuning,translation Spanish,limón,1,1,1,1.0,15.87
+e5-small,187,test,translation French,fraises,3,0,1,0.3333,15.81
+e5-small,188,test,translation Spanish,fresas,6,0,0,0.1667,15.75
+e5-small,189,tuning,translation French,champignons,4,0,1,0.25,16.23
+e5-small,190,tuning,translation Spanish,champiñones,216,0,0,0.0046,18.41
+e5-small,191,test,translation French,oignon,2,0,1,0.5,17.94
+e5-small,192,test,translation Spanish,cebolla,26,0,0,0.0385,18.43
+e5-small,193,tuning,translation French,viande de boeuf,1,1,1,1.0,17.97
+e5-small,194,tuning,translation Spanish,carne de res,2,0,1,0.5,16.4
+e5-small,195,test,translation French,porc,1,1,1,1.0,17.9
+e5-small,196,test,translation Spanish,cerdo,40,0,0,0.025,17.75
+e5-small,197,tuning,translation French,glace,3,0,1,0.3333,17.81
+e5-small,198,tuning,translation Spanish,helado,3,0,1,0.3333,15.88
+e5-small,199,test,translation French,haricots,28,0,0,0.0357,18.19
+e5-small,200,test,translation Spanish,frijoles,12,0,0,0.0833,18.63
+MiniLM+BM25,1,tuning,exact,golden vegetable rice,1,1,1,1.0,18.02
+MiniLM+BM25,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,19.15
+MiniLM+BM25,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,18.37
+MiniLM+BM25,4,test,exact,low fat cottage cheese,1,1,1,1.0,16.91
+MiniLM+BM25,5,tuning,exact,85% cocoa - dark chocolate,2,0,1,0.5,17.3
+MiniLM+BM25,6,test,exact,semi skimmed british milk,1,1,1,1.0,18.03
+MiniLM+BM25,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,43.7
+MiniLM+BM25,8,test,exact,breaded fish fillets,4,0,1,0.25,31.91
+MiniLM+BM25,9,tuning,exact,greek style yogurt,1,1,1,1.0,34.72
+MiniLM+BM25,10,test,exact,tesco sardines in tomato sauce,2,0,1,0.5,35.96
+MiniLM+BM25,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,31.2
+MiniLM+BM25,12,test,exact,smoked sockeye salmon,1,1,1,1.0,24.96
+MiniLM+BM25,13,tuning,exact,80% dark chocolate,1,1,1,1.0,18.02
+MiniLM+BM25,14,test,exact,succo di limone,1,1,1,1.0,19.0
+MiniLM+BM25,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,19.46
+MiniLM+BM25,16,test,exact,dark rye crispbread,1,1,1,1.0,19.73
+MiniLM+BM25,17,tuning,exact,omega 3 fish fingers,2,0,1,0.5,19.45
+MiniLM+BM25,18,test,exact,6 bakewell slices,1,1,1,1.0,18.73
+MiniLM+BM25,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,19.3
+MiniLM+BM25,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,17.17
+MiniLM+BM25,21,tuning,exact,tomato passata,3,0,1,0.3333,16.9
+MiniLM+BM25,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,19.53
+MiniLM+BM25,23,tuning,exact,5 bean medley,1,1,1,1.0,18.6
+MiniLM+BM25,24,test,exact,spicy veg bao buns,1,1,1,1.0,19.38
+MiniLM+BM25,25,tuning,exact,heinz ketchup,1,1,1,1.0,16.32
+MiniLM+BM25,26,test,exact,madagascan vanilla,1,1,1,1.0,16.49
+MiniLM+BM25,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,18.58
+MiniLM+BM25,28,test,exact,kefir drink,1,1,1,1.0,16.7
+MiniLM+BM25,29,tuning,exact,big stack,1,1,1,1.0,15.06
+MiniLM+BM25,30,test,exact,soft cheese original,1,1,1,1.0,18.09
+MiniLM+BM25,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,17.43
+MiniLM+BM25,32,test,exact,simply delicious muesli,1,1,1,1.0,17.26
+MiniLM+BM25,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,20.72
+MiniLM+BM25,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,18.07
+MiniLM+BM25,35,tuning,exact,petits pois,1,1,1,1.0,15.21
+MiniLM+BM25,36,test,exact,8 hot dogs,1,1,1,1.0,19.5
+MiniLM+BM25,37,tuning,exact,plain sugar waffles,1,1,1,1.0,18.23
+MiniLM+BM25,38,test,exact,british semi-skimmed milk,6,0,0,0.1667,18.26
+MiniLM+BM25,39,tuning,exact,berry set go,1,1,1,1.0,16.36
+MiniLM+BM25,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,18.7
+MiniLM+BM25,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,16.93
+MiniLM+BM25,42,test,exact,dark milk chocolate,2,0,1,0.5,16.44
+MiniLM+BM25,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,17.61
+MiniLM+BM25,44,test,exact,kefir mango & passion fruit,2,0,1,0.5,17.38
+MiniLM+BM25,45,tuning,exact,pesto alla genovese,9,0,0,0.1111,17.74
+MiniLM+BM25,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,20.97
+MiniLM+BM25,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,16.23
+MiniLM+BM25,48,test,exact,diet lemonade,1,1,1,1.0,17.8
+MiniLM+BM25,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,17.51
+MiniLM+BM25,50,test,exact,shortbread fingers,1,1,1,1.0,18.5
+MiniLM+BM25,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,20.9
+MiniLM+BM25,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,19.34
+MiniLM+BM25,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,17.68
+MiniLM+BM25,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,18.38
+MiniLM+BM25,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,17.32
+MiniLM+BM25,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,19.47
+MiniLM+BM25,57,tuning,typo,quorn piees,1,1,1,1.0,19.36
+MiniLM+BM25,58,test,typo,citrus pucnh,1,1,1,1.0,16.47
+MiniLM+BM25,59,tuning,typo,chicken & mushrom flavour,1,1,1,1.0,16.91
+MiniLM+BM25,60,test,typo,trropical fruits granola,1,1,1,1.0,16.97
+MiniLM+BM25,61,tuning,typo,8 meringue neests,2,0,1,0.5,19.42
+MiniLM+BM25,62,test,typo,highlad glen,2,0,1,0.5,18.8
+MiniLM+BM25,63,tuning,typo,chukny fish fingers,3,0,1,0.3333,18.17
+MiniLM+BM25,64,test,typo,honey glazeed parsnips,1,1,1,1.0,19.39
+MiniLM+BM25,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,17.52
+MiniLM+BM25,66,test,typo,sweet potatoe fires,1,1,1,1.0,17.56
+MiniLM+BM25,67,tuning,typo,6 large free rnge eggs,2,0,1,0.5,17.68
+MiniLM+BM25,68,test,typo,prrawn crackers,1,1,1,1.0,16.41
+MiniLM+BM25,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,19.38
+MiniLM+BM25,70,test,typo,strawbeerries & cream ice cream,1,1,1,1.0,20.14
+MiniLM+BM25,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,17.98
+MiniLM+BM25,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,17.67
+MiniLM+BM25,73,tuning,typo,sppiced lentil & tomato soup,3,0,1,0.3333,17.34
+MiniLM+BM25,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,17.9
+MiniLM+BM25,75,tuning,typo,oragnic vanilla ice cream,2,0,1,0.5,17.35
+MiniLM+BM25,76,test,typo,30 omega 3 fish finers,3,0,1,0.3333,19.91
+MiniLM+BM25,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,20.69
+MiniLM+BM25,78,test,typo,organic tomato ketcchup,1,1,1,1.0,17.68
+MiniLM+BM25,79,tuning,typo,original creeamy soft cheese,2,0,1,0.5,18.86
+MiniLM+BM25,80,test,typo,phhish food,1,1,1,1.0,18.24
+MiniLM+BM25,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,19.28
+MiniLM+BM25,82,test,typo,original seeded battch,1,1,1,1.0,19.63
+MiniLM+BM25,83,tuning,typo,vanilla cloted ice cream,6,0,0,0.1667,18.83
+MiniLM+BM25,84,test,typo,chhopped pork and ham,1,1,1,1.0,17.29
+MiniLM+BM25,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,20.03
+MiniLM+BM25,86,test,typo,siimply 10 fish fingers,6,0,0,0.1667,18.26
+MiniLM+BM25,87,tuning,typo,ginger kombuchha,3,0,1,0.3333,16.4
+MiniLM+BM25,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,19.54
+MiniLM+BM25,89,tuning,typo,gnger nuts,1,1,1,1.0,18.04
+MiniLM+BM25,90,test,typo,beelgian waffles,1,1,1,1.0,17.4
+MiniLM+BM25,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,19.26
+MiniLM+BM25,92,test,typo,light & crispy fish fillts,1,1,1,1.0,19.06
+MiniLM+BM25,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,19.44
+MiniLM+BM25,94,test,typo,lucozade enegy orange,1,1,1,1.0,17.01
+MiniLM+BM25,95,tuning,typo,wlsh milk whole,1,1,1,1.0,18.73
+MiniLM+BM25,96,test,typo,cheese & tomato piza,1,1,1,1.0,18.67
+MiniLM+BM25,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,18.13
+MiniLM+BM25,98,test,typo,veg crissp,3,0,1,0.3333,16.2
+MiniLM+BM25,99,tuning,typo,sliced chicen,1,1,1,1.0,16.24
+MiniLM+BM25,100,test,typo,scttish smoked salmon,4,0,1,0.25,16.81
+MiniLM+BM25,101,tuning,synonym,yoghurt,1,1,1,1.0,12.86
+MiniLM+BM25,102,test,synonym,cookies,1,1,1,1.0,12.7
+MiniLM+BM25,103,tuning,synonym,soda,4,0,1,0.25,12.54
+MiniLM+BM25,104,test,synonym,hummus,1,1,1,1.0,13.84
+MiniLM+BM25,105,tuning,synonym,breakfast cereal,6,0,0,0.1667,14.22
+MiniLM+BM25,106,test,synonym,fizzy drink,1,1,1,1.0,17.88
+MiniLM+BM25,107,tuning,synonym,cured meat,4,0,1,0.25,17.88
+MiniLM+BM25,108,test,synonym,sparkling water,1,1,1,1.0,17.6
+MiniLM+BM25,109,tuning,synonym,fish sticks,2,0,1,0.5,17.68
+MiniLM+BM25,110,test,synonym,tomato ketchup,1,1,1,1.0,18.16
+MiniLM+BM25,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,17.62
+MiniLM+BM25,112,test,synonym,pasta sauce,2,0,1,0.5,14.97
+MiniLM+BM25,113,tuning,synonym,sausage,1,1,1,1.0,14.81
+MiniLM+BM25,114,test,synonym,potato chips,14,0,0,0.0714,17.83
+MiniLM+BM25,115,tuning,synonym,fruit juice,1,1,1,1.0,14.78
+MiniLM+BM25,116,test,synonym,orange squash,1,1,1,1.0,17.91
+MiniLM+BM25,117,tuning,synonym,porridge oats,1,1,1,1.0,18.45
+MiniLM+BM25,118,test,synonym,tuna,1,1,1,1.0,13.48
+MiniLM+BM25,119,tuning,synonym,smoked fish,1,1,1,1.0,16.14
+MiniLM+BM25,120,test,synonym,basmati,1,1,1,1.0,14.62
+MiniLM+BM25,121,tuning,synonym,noodles,1,1,1,1.0,14.89
+MiniLM+BM25,122,test,synonym,baked beans,1,1,1,1.0,16.78
+MiniLM+BM25,123,tuning,synonym,dark chocolate,1,1,1,1.0,14.28
+MiniLM+BM25,124,test,synonym,cottage cheese,1,1,1,1.0,13.72
+MiniLM+BM25,125,tuning,synonym,greek yogurt,1,1,1,1.0,17.87
+MiniLM+BM25,126,test,synonym,sourdough bread,1,1,1,1.0,18.06
+MiniLM+BM25,127,tuning,synonym,tikka masala,1,1,1,1.0,17.58
+MiniLM+BM25,128,test,synonym,mayo,764,0,0,0.0013,12.7
+MiniLM+BM25,129,tuning,synonym,waffles,1,1,1,1.0,17.48
+MiniLM+BM25,130,test,synonym,scones,1,1,1,1.0,13.83
+MiniLM+BM25,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,17.74
+MiniLM+BM25,132,test,synonym,strawberries,1,1,1,1.0,15.99
+MiniLM+BM25,133,tuning,synonym,blueberries,1,1,1,1.0,15.93
+MiniLM+BM25,134,test,synonym,avocado,1,1,1,1.0,13.88
+MiniLM+BM25,135,tuning,synonym,cauliflower,1,1,1,1.0,15.99
+MiniLM+BM25,136,test,synonym,mushrooms,18,0,0,0.0556,15.96
+MiniLM+BM25,137,tuning,synonym,peas,1,1,1,1.0,14.74
+MiniLM+BM25,138,test,synonym,granola,1,1,1,1.0,15.53
+MiniLM+BM25,139,tuning,synonym,houmous,1,1,1,1.0,17.88
+MiniLM+BM25,140,test,synonym,crisps,1,1,1,1.0,17.89
+MiniLM+BM25,141,tuning,translation French,lait,1,1,1,1.0,13.55
+MiniLM+BM25,142,tuning,translation Spanish,leche,125,0,0,0.008,15.34
+MiniLM+BM25,143,test,translation French,pain,74,0,0,0.0135,14.98
+MiniLM+BM25,144,test,translation Spanish,pan,1,1,1,1.0,13.2
+MiniLM+BM25,145,tuning,translation French,œufs,1,1,1,1.0,17.29
+MiniLM+BM25,146,tuning,translation Spanish,huevos,1,1,1,1.0,13.68
+MiniLM+BM25,147,test,translation French,riz,2,0,1,0.5,12.54
+MiniLM+BM25,148,test,translation Spanish,arroz,2,0,1,0.5,12.55
+MiniLM+BM25,149,tuning,translation French,beurre,2,0,1,0.5,13.82
+MiniLM+BM25,150,tuning,translation Spanish,mantequilla,2,0,1,0.5,15.96
+MiniLM+BM25,151,test,translation French,fromage,1,1,1,1.0,14.65
+MiniLM+BM25,152,test,translation Spanish,queso,1,1,1,1.0,13.65
+MiniLM+BM25,153,tuning,translation French,poulet,1,1,1,1.0,13.65
+MiniLM+BM25,154,tuning,translation Spanish,pollo,2,0,1,0.5,13.62
+MiniLM+BM25,155,test,translation French,café,3,0,1,0.3333,12.56
+MiniLM+BM25,156,test,translation Spanish,café,3,0,1,0.3333,13.36
+MiniLM+BM25,157,tuning,translation French,pomme,2,0,1,0.5,15.02
+MiniLM+BM25,158,tuning,translation Spanish,manzana,4,0,1,0.25,14.56
+MiniLM+BM25,159,test,translation French,poisson,1,1,1,1.0,13.33
+MiniLM+BM25,160,test,translation Spanish,pescado,1,1,1,1.0,13.06
+MiniLM+BM25,161,tuning,translation French,jus d'orange,1,1,1,1.0,19.16
+MiniLM+BM25,162,tuning,translation Spanish,zumo de naranja,17,0,0,0.0588,19.01
+MiniLM+BM25,163,test,translation French,eau,2,0,1,0.5,14.79
+MiniLM+BM25,164,test,translation Spanish,agua,2,0,1,0.5,13.65
+MiniLM+BM25,165,tuning,translation French,tomate,4,0,1,0.25,13.03
+MiniLM+BM25,166,tuning,translation Spanish,tomate,4,0,1,0.25,13.01
+MiniLM+BM25,167,test,translation French,pommes de terre,1,1,1,1.0,18.58
+MiniLM+BM25,168,test,translation Spanish,patatas,1,1,1,1.0,14.26
+MiniLM+BM25,169,tuning,translation French,saucisses,97,0,0,0.0103,18.06
+MiniLM+BM25,170,tuning,translation Spanish,salchichas,1,1,1,1.0,17.03
+MiniLM+BM25,171,test,translation French,soupe,1,1,1,1.0,15.81
+MiniLM+BM25,172,test,translation Spanish,sopa,1,1,1,1.0,15.41
+MiniLM+BM25,173,tuning,translation French,chocolat,5,0,1,0.2,13.89
+MiniLM+BM25,174,tuning,translation Spanish,chocolate,1,1,1,1.0,13.3
+MiniLM+BM25,175,test,translation French,biscuits,1,1,1,1.0,17.72
+MiniLM+BM25,176,test,translation Spanish,galletas,7,0,0,0.1429,16.27
+MiniLM+BM25,177,tuning,translation French,yaourt,1,1,1,1.0,17.63
+MiniLM+BM25,178,tuning,translation Spanish,yogur,1,1,1,1.0,14.83
+MiniLM+BM25,179,test,translation French,pâtes,1,1,1,1.0,15.07
+MiniLM+BM25,180,test,translation Spanish,pasta,1,1,1,1.0,13.79
+MiniLM+BM25,181,tuning,translation French,sucre,1,1,1,1.0,13.31
+MiniLM+BM25,182,tuning,translation Spanish,azúcar,1,1,1,1.0,13.96
+MiniLM+BM25,183,test,translation French,miel,1,1,1,1.0,14.15
+MiniLM+BM25,184,test,translation Spanish,miel,1,1,1,1.0,13.31
+MiniLM+BM25,185,tuning,translation French,citron,21,0,0,0.0476,14.18
+MiniLM+BM25,186,tuning,translation Spanish,limón,9,0,0,0.1111,15.02
+MiniLM+BM25,187,test,translation French,fraises,1,1,1,1.0,14.36
+MiniLM+BM25,188,test,translation Spanish,fresas,1,1,1,1.0,15.03
+MiniLM+BM25,189,tuning,translation French,champignons,19,0,0,0.0526,14.33
+MiniLM+BM25,190,tuning,translation Spanish,champiñones,690,0,0,0.0014,17.05
+MiniLM+BM25,191,test,translation French,oignon,37,0,0,0.027,15.82
+MiniLM+BM25,192,test,translation Spanish,cebolla,57,0,0,0.0175,18.69
+MiniLM+BM25,193,tuning,translation French,viande de boeuf,28,0,0,0.0357,18.83
+MiniLM+BM25,194,tuning,translation Spanish,carne de res,27,0,0,0.037,18.78
+MiniLM+BM25,195,test,translation French,porc,2,0,1,0.5,15.5
+MiniLM+BM25,196,test,translation Spanish,cerdo,3,0,1,0.3333,15.74
+MiniLM+BM25,197,tuning,translation French,glace,3,0,1,0.3333,16.01
+MiniLM+BM25,198,tuning,translation Spanish,helado,1,1,1,1.0,14.85
+MiniLM+BM25,199,test,translation French,haricots,102,0,0,0.0098,18.49
+MiniLM+BM25,200,test,translation Spanish,frijoles,100,0,0,0.01,16.6
+e5+MiniLM,1,tuning,exact,golden vegetable rice,1,1,1,1.0,35.85
+e5+MiniLM,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,35.26
+e5+MiniLM,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,37.28
+e5+MiniLM,4,test,exact,low fat cottage cheese,1,1,1,1.0,34.78
+e5+MiniLM,5,tuning,exact,85% cocoa - dark chocolate,2,0,1,0.5,36.41
+e5+MiniLM,6,test,exact,semi skimmed british milk,1,1,1,1.0,37.52
+e5+MiniLM,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,37.46
+e5+MiniLM,8,test,exact,breaded fish fillets,12,0,0,0.0833,37.66
+e5+MiniLM,9,tuning,exact,greek style yogurt,2,0,1,0.5,34.64
+e5+MiniLM,10,test,exact,tesco sardines in tomato sauce,1,1,1,1.0,37.06
+e5+MiniLM,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,34.91
+e5+MiniLM,12,test,exact,smoked sockeye salmon,1,1,1,1.0,37.19
+e5+MiniLM,13,tuning,exact,80% dark chocolate,1,1,1,1.0,35.81
+e5+MiniLM,14,test,exact,succo di limone,2,0,1,0.5,32.96
+e5+MiniLM,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,35.07
+e5+MiniLM,16,test,exact,dark rye crispbread,1,1,1,1.0,33.31
+e5+MiniLM,17,tuning,exact,omega 3 fish fingers,3,0,1,0.3333,35.41
+e5+MiniLM,18,test,exact,6 bakewell slices,1,1,1,1.0,34.26
+e5+MiniLM,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,33.96
+e5+MiniLM,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,32.95
+e5+MiniLM,21,tuning,exact,tomato passata,6,0,0,0.1667,35.51
+e5+MiniLM,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,33.83
+e5+MiniLM,23,tuning,exact,5 bean medley,1,1,1,1.0,34.9
+e5+MiniLM,24,test,exact,spicy veg bao buns,1,1,1,1.0,37.08
+e5+MiniLM,25,tuning,exact,heinz ketchup,1,1,1,1.0,37.16
+e5+MiniLM,26,test,exact,madagascan vanilla,1,1,1,1.0,33.51
+e5+MiniLM,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,38.37
+e5+MiniLM,28,test,exact,kefir drink,1,1,1,1.0,36.3
+e5+MiniLM,29,tuning,exact,big stack,1,1,1,1.0,29.07
+e5+MiniLM,30,test,exact,soft cheese original,1,1,1,1.0,35.04
+e5+MiniLM,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,37.49
+e5+MiniLM,32,test,exact,simply delicious muesli,1,1,1,1.0,37.56
+e5+MiniLM,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,38.04
+e5+MiniLM,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,35.99
+e5+MiniLM,35,tuning,exact,petits pois,3,0,1,0.3333,29.66
+e5+MiniLM,36,test,exact,8 hot dogs,1,1,1,1.0,35.78
+e5+MiniLM,37,tuning,exact,plain sugar waffles,1,1,1,1.0,36.04
+e5+MiniLM,38,test,exact,british semi-skimmed milk,5,0,1,0.2,37.41
+e5+MiniLM,39,tuning,exact,berry set go,1,1,1,1.0,36.07
+e5+MiniLM,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,39.92
+e5+MiniLM,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,33.8
+e5+MiniLM,42,test,exact,dark milk chocolate,2,0,1,0.5,33.53
+e5+MiniLM,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,37.47
+e5+MiniLM,44,test,exact,kefir mango & passion fruit,2,0,1,0.5,35.2
+e5+MiniLM,45,tuning,exact,pesto alla genovese,8,0,0,0.125,36.11
+e5+MiniLM,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,36.8
+e5+MiniLM,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,31.82
+e5+MiniLM,48,test,exact,diet lemonade,1,1,1,1.0,33.08
+e5+MiniLM,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,34.15
+e5+MiniLM,50,test,exact,shortbread fingers,1,1,1,1.0,81.19
+e5+MiniLM,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,73.2
+e5+MiniLM,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,45.91
+e5+MiniLM,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,32.99
+e5+MiniLM,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,36.26
+e5+MiniLM,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,34.54
+e5+MiniLM,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,37.73
+e5+MiniLM,57,tuning,typo,quorn piees,1,1,1,1.0,36.46
+e5+MiniLM,58,test,typo,citrus pucnh,1,1,1,1.0,31.78
+e5+MiniLM,59,tuning,typo,chicken & mushrom flavour,5,0,1,0.2,33.12
+e5+MiniLM,60,test,typo,trropical fruits granola,1,1,1,1.0,36.69
+e5+MiniLM,61,tuning,typo,8 meringue neests,2,0,1,0.5,36.48
+e5+MiniLM,62,test,typo,highlad glen,1,1,1,1.0,32.13
+e5+MiniLM,63,tuning,typo,chukny fish fingers,1,1,1,1.0,33.23
+e5+MiniLM,64,test,typo,honey glazeed parsnips,2,0,1,0.5,37.73
+e5+MiniLM,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,35.83
+e5+MiniLM,66,test,typo,sweet potatoe fires,3,0,1,0.3333,32.8
+e5+MiniLM,67,tuning,typo,6 large free rnge eggs,1,1,1,1.0,38.02
+e5+MiniLM,68,test,typo,prrawn crackers,1,1,1,1.0,36.05
+e5+MiniLM,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,35.31
+e5+MiniLM,70,test,typo,strawbeerries & cream ice cream,1,1,1,1.0,35.15
+e5+MiniLM,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,35.39
+e5+MiniLM,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,33.93
+e5+MiniLM,73,tuning,typo,sppiced lentil & tomato soup,2,0,1,0.5,35.42
+e5+MiniLM,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,37.67
+e5+MiniLM,75,tuning,typo,oragnic vanilla ice cream,1,1,1,1.0,37.84
+e5+MiniLM,76,test,typo,30 omega 3 fish finers,3,0,1,0.3333,35.45
+e5+MiniLM,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,36.82
+e5+MiniLM,78,test,typo,organic tomato ketcchup,1,1,1,1.0,35.39
+e5+MiniLM,79,tuning,typo,original creeamy soft cheese,1,1,1,1.0,33.02
+e5+MiniLM,80,test,typo,phhish food,2,0,1,0.5,33.22
+e5+MiniLM,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,39.08
+e5+MiniLM,82,test,typo,original seeded battch,1,1,1,1.0,36.37
+e5+MiniLM,83,tuning,typo,vanilla cloted ice cream,1,1,1,1.0,36.13
+e5+MiniLM,84,test,typo,chhopped pork and ham,1,1,1,1.0,35.43
+e5+MiniLM,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,38.16
+e5+MiniLM,86,test,typo,siimply 10 fish fingers,3,0,1,0.3333,33.44
+e5+MiniLM,87,tuning,typo,ginger kombuchha,1,1,1,1.0,36.05
+e5+MiniLM,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,37.59
+e5+MiniLM,89,tuning,typo,gnger nuts,1,1,1,1.0,35.71
+e5+MiniLM,90,test,typo,beelgian waffles,2,0,1,0.5,37.37
+e5+MiniLM,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,37.93
+e5+MiniLM,92,test,typo,light & crispy fish fillts,1,1,1,1.0,35.51
+e5+MiniLM,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,34.18
+e5+MiniLM,94,test,typo,lucozade enegy orange,1,1,1,1.0,33.48
+e5+MiniLM,95,tuning,typo,wlsh milk whole,1,1,1,1.0,32.3
+e5+MiniLM,96,test,typo,cheese & tomato piza,2,0,1,0.5,33.64
+e5+MiniLM,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,35.23
+e5+MiniLM,98,test,typo,veg crissp,1,1,1,1.0,36.58
+e5+MiniLM,99,tuning,typo,sliced chicen,1,1,1,1.0,32.98
+e5+MiniLM,100,test,typo,scttish smoked salmon,2,0,1,0.5,35.0
+e5+MiniLM,101,tuning,synonym,yoghurt,1,1,1,1.0,29.72
+e5+MiniLM,102,test,synonym,cookies,1,1,1,1.0,29.03
+e5+MiniLM,103,tuning,synonym,soda,2,0,1,0.5,28.66
+e5+MiniLM,104,test,synonym,hummus,1,1,1,1.0,30.99
+e5+MiniLM,105,tuning,synonym,breakfast cereal,2,0,1,0.5,31.61
+e5+MiniLM,106,test,synonym,fizzy drink,2,0,1,0.5,32.38
+e5+MiniLM,107,tuning,synonym,cured meat,3,0,1,0.3333,32.02
+e5+MiniLM,108,test,synonym,sparkling water,2,0,1,0.5,33.9
+e5+MiniLM,109,tuning,synonym,fish sticks,2,0,1,0.5,35.61
+e5+MiniLM,110,test,synonym,tomato ketchup,1,1,1,1.0,35.91
+e5+MiniLM,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,35.67
+e5+MiniLM,112,test,synonym,pasta sauce,3,0,1,0.3333,33.53
+e5+MiniLM,113,tuning,synonym,sausage,1,1,1,1.0,30.04
+e5+MiniLM,114,test,synonym,potato chips,8,0,0,0.125,36.02
+e5+MiniLM,115,tuning,synonym,fruit juice,1,1,1,1.0,30.0
+e5+MiniLM,116,test,synonym,orange squash,1,1,1,1.0,31.67
+e5+MiniLM,117,tuning,synonym,porridge oats,1,1,1,1.0,32.9
+e5+MiniLM,118,test,synonym,tuna,1,1,1,1.0,27.8
+e5+MiniLM,119,tuning,synonym,smoked fish,1,1,1,1.0,32.21
+e5+MiniLM,120,test,synonym,basmati,1,1,1,1.0,30.01
+e5+MiniLM,121,tuning,synonym,noodles,1,1,1,1.0,32.05
+e5+MiniLM,122,test,synonym,baked beans,1,1,1,1.0,35.27
+e5+MiniLM,123,tuning,synonym,dark chocolate,2,0,1,0.5,29.33
+e5+MiniLM,124,test,synonym,cottage cheese,1,1,1,1.0,30.99
+e5+MiniLM,125,tuning,synonym,greek yogurt,1,1,1,1.0,33.87
+e5+MiniLM,126,test,synonym,sourdough bread,1,1,1,1.0,32.64
+e5+MiniLM,127,tuning,synonym,tikka masala,1,1,1,1.0,33.92
+e5+MiniLM,128,test,synonym,mayo,24,0,0,0.0417,31.09
+e5+MiniLM,129,tuning,synonym,waffles,1,1,1,1.0,37.35
+e5+MiniLM,130,test,synonym,scones,1,1,1,1.0,31.28
+e5+MiniLM,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,34.47
+e5+MiniLM,132,test,synonym,strawberries,1,1,1,1.0,32.33
+e5+MiniLM,133,tuning,synonym,blueberries,1,1,1,1.0,32.37
+e5+MiniLM,134,test,synonym,avocado,1,1,1,1.0,29.1
+e5+MiniLM,135,tuning,synonym,cauliflower,1,1,1,1.0,33.46
+e5+MiniLM,136,test,synonym,mushrooms,1,1,1,1.0,35.45
+e5+MiniLM,137,tuning,synonym,peas,1,1,1,1.0,32.22
+e5+MiniLM,138,test,synonym,granola,1,1,1,1.0,32.02
+e5+MiniLM,139,tuning,synonym,houmous,3,0,1,0.3333,35.96
+e5+MiniLM,140,test,synonym,crisps,2,0,1,0.5,35.41
+e5+MiniLM,141,tuning,translation French,lait,1,1,1,1.0,30.45
+e5+MiniLM,142,tuning,translation Spanish,leche,34,0,0,0.0294,30.67
+e5+MiniLM,143,test,translation French,pain,120,0,0,0.0083,31.09
+e5+MiniLM,144,test,translation Spanish,pan,16,0,0,0.0625,29.73
+e5+MiniLM,145,tuning,translation French,œufs,1,1,1,1.0,36.51
+e5+MiniLM,146,tuning,translation Spanish,huevos,1,1,1,1.0,30.43
+e5+MiniLM,147,test,translation French,riz,1,1,1,1.0,29.32
+e5+MiniLM,148,test,translation Spanish,arroz,1,1,1,1.0,34.86
+e5+MiniLM,149,tuning,translation French,beurre,1,1,1,1.0,32.01
+e5+MiniLM,150,tuning,translation Spanish,mantequilla,2,0,1,0.5,36.06
+e5+MiniLM,151,test,translation French,fromage,1,1,1,1.0,32.56
+e5+MiniLM,152,test,translation Spanish,queso,1,1,1,1.0,32.17
+e5+MiniLM,153,tuning,translation French,poulet,1,1,1,1.0,32.27
+e5+MiniLM,154,tuning,translation Spanish,pollo,1,1,1,1.0,30.96
+e5+MiniLM,155,test,translation French,café,1,1,1,1.0,30.01
+e5+MiniLM,156,test,translation Spanish,café,1,1,1,1.0,28.87
+e5+MiniLM,157,tuning,translation French,pomme,2,0,1,0.5,30.26
+e5+MiniLM,158,tuning,translation Spanish,manzana,1,1,1,1.0,31.96
+e5+MiniLM,159,test,translation French,poisson,2,0,1,0.5,27.92
+e5+MiniLM,160,test,translation Spanish,pescado,3,0,1,0.3333,28.01
+e5+MiniLM,161,tuning,translation French,jus d'orange,1,1,1,1.0,34.79
+e5+MiniLM,162,tuning,translation Spanish,zumo de naranja,1,1,1,1.0,36.19
+e5+MiniLM,163,test,translation French,eau,1,1,1,1.0,31.06
+e5+MiniLM,164,test,translation Spanish,agua,1,1,1,1.0,29.62
+e5+MiniLM,165,tuning,translation French,tomate,2,0,1,0.5,29.76
+e5+MiniLM,166,tuning,translation Spanish,tomate,2,0,1,0.5,29.78
+e5+MiniLM,167,test,translation French,pommes de terre,1,1,1,1.0,32.67
+e5+MiniLM,168,test,translation Spanish,patatas,1,1,1,1.0,31.84
+e5+MiniLM,169,tuning,translation French,saucisses,11,0,0,0.0909,34.06
+e5+MiniLM,170,tuning,translation Spanish,salchichas,1,1,1,1.0,33.75
+e5+MiniLM,171,test,translation French,soupe,1,1,1,1.0,31.05
+e5+MiniLM,172,test,translation Spanish,sopa,1,1,1,1.0,32.25
+e5+MiniLM,173,tuning,translation French,chocolat,1,1,1,1.0,30.72
+e5+MiniLM,174,tuning,translation Spanish,chocolate,1,1,1,1.0,30.47
+e5+MiniLM,175,test,translation French,biscuits,1,1,1,1.0,35.81
+e5+MiniLM,176,test,translation Spanish,galletas,23,0,0,0.0435,33.05
+e5+MiniLM,177,tuning,translation French,yaourt,1,1,1,1.0,34.02
+e5+MiniLM,178,tuning,translation Spanish,yogur,1,1,1,1.0,33.34
+e5+MiniLM,179,test,translation French,pâtes,1,1,1,1.0,32.25
+e5+MiniLM,180,test,translation Spanish,pasta,3,0,1,0.3333,27.87
+e5+MiniLM,181,tuning,translation French,sucre,1,1,1,1.0,30.52
+e5+MiniLM,182,tuning,translation Spanish,azúcar,1,1,1,1.0,29.22
+e5+MiniLM,183,test,translation French,miel,2,0,1,0.5,28.86
+e5+MiniLM,184,test,translation Spanish,miel,2,0,1,0.5,28.74
+e5+MiniLM,185,tuning,translation French,citron,1,1,1,1.0,29.67
+e5+MiniLM,186,tuning,translation Spanish,limón,1,1,1,1.0,32.42
+e5+MiniLM,187,test,translation French,fraises,1,1,1,1.0,32.0
+e5+MiniLM,188,test,translation Spanish,fresas,2,0,1,0.5,29.39
+e5+MiniLM,189,tuning,translation French,champignons,1,1,1,1.0,30.74
+e5+MiniLM,190,tuning,translation Spanish,champiñones,377,0,0,0.0027,35.27
+e5+MiniLM,191,test,translation French,oignon,1,1,1,1.0,31.93
+e5+MiniLM,192,test,translation Spanish,cebolla,40,0,0,0.025,31.35
+e5+MiniLM,193,tuning,translation French,viande de boeuf,1,1,1,1.0,32.28
+e5+MiniLM,194,tuning,translation Spanish,carne de res,3,0,1,0.3333,32.38
+e5+MiniLM,195,test,translation French,porc,1,1,1,1.0,29.37
+e5+MiniLM,196,test,translation Spanish,cerdo,3,0,1,0.3333,29.11
+e5+MiniLM,197,tuning,translation French,glace,5,0,1,0.2,29.64
+e5+MiniLM,198,tuning,translation Spanish,helado,1,1,1,1.0,30.21
+e5+MiniLM,199,test,translation French,haricots,4,0,1,0.25,31.51
+e5+MiniLM,200,test,translation Spanish,frijoles,35,0,0,0.0286,33.46
+e5+ML+BM25 .25,1,tuning,exact,golden vegetable rice,1,1,1,1.0,118.24
+e5+ML+BM25 .25,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,59.01
+e5+ML+BM25 .25,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,40.62
+e5+ML+BM25 .25,4,test,exact,low fat cottage cheese,1,1,1,1.0,37.48
+e5+ML+BM25 .25,5,tuning,exact,85% cocoa - dark chocolate,2,0,1,0.5,39.13
+e5+ML+BM25 .25,6,test,exact,semi skimmed british milk,1,1,1,1.0,35.09
+e5+ML+BM25 .25,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,36.94
+e5+ML+BM25 .25,8,test,exact,breaded fish fillets,11,0,0,0.0909,37.48
+e5+ML+BM25 .25,9,tuning,exact,greek style yogurt,2,0,1,0.5,36.73
+e5+ML+BM25 .25,10,test,exact,tesco sardines in tomato sauce,1,1,1,1.0,39.0
+e5+ML+BM25 .25,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,38.99
+e5+ML+BM25 .25,12,test,exact,smoked sockeye salmon,1,1,1,1.0,38.26
+e5+ML+BM25 .25,13,tuning,exact,80% dark chocolate,1,1,1,1.0,36.39
+e5+ML+BM25 .25,14,test,exact,succo di limone,1,1,1,1.0,37.53
+e5+ML+BM25 .25,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,38.79
+e5+ML+BM25 .25,16,test,exact,dark rye crispbread,1,1,1,1.0,36.23
+e5+ML+BM25 .25,17,tuning,exact,omega 3 fish fingers,2,0,1,0.5,37.63
+e5+ML+BM25 .25,18,test,exact,6 bakewell slices,1,1,1,1.0,39.02
+e5+ML+BM25 .25,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,35.32
+e5+ML+BM25 .25,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,39.53
+e5+ML+BM25 .25,21,tuning,exact,tomato passata,3,0,1,0.3333,32.22
+e5+ML+BM25 .25,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,38.67
+e5+ML+BM25 .25,23,tuning,exact,5 bean medley,1,1,1,1.0,36.94
+e5+ML+BM25 .25,24,test,exact,spicy veg bao buns,1,1,1,1.0,38.86
+e5+ML+BM25 .25,25,tuning,exact,heinz ketchup,1,1,1,1.0,43.63
+e5+ML+BM25 .25,26,test,exact,madagascan vanilla,1,1,1,1.0,44.87
+e5+ML+BM25 .25,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,36.06
+e5+ML+BM25 .25,28,test,exact,kefir drink,1,1,1,1.0,34.89
+e5+ML+BM25 .25,29,tuning,exact,big stack,1,1,1,1.0,31.57
+e5+ML+BM25 .25,30,test,exact,soft cheese original,1,1,1,1.0,36.7
+e5+ML+BM25 .25,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,36.64
+e5+ML+BM25 .25,32,test,exact,simply delicious muesli,1,1,1,1.0,38.23
+e5+ML+BM25 .25,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,41.96
+e5+ML+BM25 .25,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,36.13
+e5+ML+BM25 .25,35,tuning,exact,petits pois,1,1,1,1.0,31.34
+e5+ML+BM25 .25,36,test,exact,8 hot dogs,1,1,1,1.0,34.58
+e5+ML+BM25 .25,37,tuning,exact,plain sugar waffles,1,1,1,1.0,35.33
+e5+ML+BM25 .25,38,test,exact,british semi-skimmed milk,4,0,1,0.25,39.18
+e5+ML+BM25 .25,39,tuning,exact,berry set go,1,1,1,1.0,36.34
+e5+ML+BM25 .25,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,38.47
+e5+ML+BM25 .25,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,34.2
+e5+ML+BM25 .25,42,test,exact,dark milk chocolate,2,0,1,0.5,32.49
+e5+ML+BM25 .25,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,39.82
+e5+ML+BM25 .25,44,test,exact,kefir mango & passion fruit,2,0,1,0.5,34.71
+e5+ML+BM25 .25,45,tuning,exact,pesto alla genovese,1,1,1,1.0,36.7
+e5+ML+BM25 .25,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,36.95
+e5+ML+BM25 .25,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,33.09
+e5+ML+BM25 .25,48,test,exact,diet lemonade,1,1,1,1.0,32.92
+e5+ML+BM25 .25,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,38.99
+e5+ML+BM25 .25,50,test,exact,shortbread fingers,1,1,1,1.0,33.97
+e5+ML+BM25 .25,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,41.57
+e5+ML+BM25 .25,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,40.17
+e5+ML+BM25 .25,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,39.89
+e5+ML+BM25 .25,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,41.66
+e5+ML+BM25 .25,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,38.59
+e5+ML+BM25 .25,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,42.3
+e5+ML+BM25 .25,57,tuning,typo,quorn piees,1,1,1,1.0,37.43
+e5+ML+BM25 .25,58,test,typo,citrus pucnh,1,1,1,1.0,36.75
+e5+ML+BM25 .25,59,tuning,typo,chicken & mushrom flavour,1,1,1,1.0,35.97
+e5+ML+BM25 .25,60,test,typo,trropical fruits granola,1,1,1,1.0,36.87
+e5+ML+BM25 .25,61,tuning,typo,8 meringue neests,2,0,1,0.5,38.42
+e5+ML+BM25 .25,62,test,typo,highlad glen,1,1,1,1.0,37.7
+e5+ML+BM25 .25,63,tuning,typo,chukny fish fingers,1,1,1,1.0,47.31
+e5+ML+BM25 .25,64,test,typo,honey glazeed parsnips,1,1,1,1.0,38.44
+e5+ML+BM25 .25,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,38.52
+e5+ML+BM25 .25,66,test,typo,sweet potatoe fires,2,0,1,0.5,36.58
+e5+ML+BM25 .25,67,tuning,typo,6 large free rnge eggs,1,1,1,1.0,38.39
+e5+ML+BM25 .25,68,test,typo,prrawn crackers,1,1,1,1.0,37.17
+e5+ML+BM25 .25,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,37.94
+e5+ML+BM25 .25,70,test,typo,strawbeerries & cream ice cream,1,1,1,1.0,40.55
+e5+ML+BM25 .25,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,38.99
+e5+ML+BM25 .25,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,39.01
+e5+ML+BM25 .25,73,tuning,typo,sppiced lentil & tomato soup,2,0,1,0.5,39.5
+e5+ML+BM25 .25,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,38.67
+e5+ML+BM25 .25,75,tuning,typo,oragnic vanilla ice cream,1,1,1,1.0,39.26
+e5+ML+BM25 .25,76,test,typo,30 omega 3 fish finers,3,0,1,0.3333,38.78
+e5+ML+BM25 .25,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,44.89
+e5+ML+BM25 .25,78,test,typo,organic tomato ketcchup,1,1,1,1.0,45.55
+e5+ML+BM25 .25,79,tuning,typo,original creeamy soft cheese,1,1,1,1.0,43.41
+e5+ML+BM25 .25,80,test,typo,phhish food,2,0,1,0.5,40.45
+e5+ML+BM25 .25,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,44.26
+e5+ML+BM25 .25,82,test,typo,original seeded battch,1,1,1,1.0,41.9
+e5+ML+BM25 .25,83,tuning,typo,vanilla cloted ice cream,2,0,1,0.5,42.4
+e5+ML+BM25 .25,84,test,typo,chhopped pork and ham,1,1,1,1.0,43.99
+e5+ML+BM25 .25,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,48.48
+e5+ML+BM25 .25,86,test,typo,siimply 10 fish fingers,3,0,1,0.3333,43.1
+e5+ML+BM25 .25,87,tuning,typo,ginger kombuchha,1,1,1,1.0,38.84
+e5+ML+BM25 .25,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,46.62
+e5+ML+BM25 .25,89,tuning,typo,gnger nuts,1,1,1,1.0,41.42
+e5+ML+BM25 .25,90,test,typo,beelgian waffles,1,1,1,1.0,45.46
+e5+ML+BM25 .25,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,48.17
+e5+ML+BM25 .25,92,test,typo,light & crispy fish fillts,1,1,1,1.0,44.17
+e5+ML+BM25 .25,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,39.21
+e5+ML+BM25 .25,94,test,typo,lucozade enegy orange,1,1,1,1.0,38.53
+e5+ML+BM25 .25,95,tuning,typo,wlsh milk whole,1,1,1,1.0,38.07
+e5+ML+BM25 .25,96,test,typo,cheese & tomato piza,2,0,1,0.5,37.54
+e5+ML+BM25 .25,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,39.1
+e5+ML+BM25 .25,98,test,typo,veg crissp,1,1,1,1.0,36.21
+e5+ML+BM25 .25,99,tuning,typo,sliced chicen,1,1,1,1.0,36.02
+e5+ML+BM25 .25,100,test,typo,scttish smoked salmon,2,0,1,0.5,34.27
+e5+ML+BM25 .25,101,tuning,synonym,yoghurt,1,1,1,1.0,32.27
+e5+ML+BM25 .25,102,test,synonym,cookies,1,1,1,1.0,29.42
+e5+ML+BM25 .25,103,tuning,synonym,soda,2,0,1,0.5,30.89
+e5+ML+BM25 .25,104,test,synonym,hummus,1,1,1,1.0,32.27
+e5+ML+BM25 .25,105,tuning,synonym,breakfast cereal,2,0,1,0.5,31.84
+e5+ML+BM25 .25,106,test,synonym,fizzy drink,1,1,1,1.0,34.34
+e5+ML+BM25 .25,107,tuning,synonym,cured meat,4,0,1,0.25,32.76
+e5+ML+BM25 .25,108,test,synonym,sparkling water,1,1,1,1.0,34.49
+e5+ML+BM25 .25,109,tuning,synonym,fish sticks,2,0,1,0.5,36.36
+e5+ML+BM25 .25,110,test,synonym,tomato ketchup,1,1,1,1.0,35.09
+e5+ML+BM25 .25,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,32.42
+e5+ML+BM25 .25,112,test,synonym,pasta sauce,2,0,1,0.5,32.1
+e5+ML+BM25 .25,113,tuning,synonym,sausage,1,1,1,1.0,32.15
+e5+ML+BM25 .25,114,test,synonym,potato chips,8,0,0,0.125,35.83
+e5+ML+BM25 .25,115,tuning,synonym,fruit juice,1,1,1,1.0,32.07
+e5+ML+BM25 .25,116,test,synonym,orange squash,1,1,1,1.0,34.68
+e5+ML+BM25 .25,117,tuning,synonym,porridge oats,1,1,1,1.0,35.7
+e5+ML+BM25 .25,118,test,synonym,tuna,1,1,1,1.0,30.05
+e5+ML+BM25 .25,119,tuning,synonym,smoked fish,1,1,1,1.0,36.43
+e5+ML+BM25 .25,120,test,synonym,basmati,1,1,1,1.0,31.6
+e5+ML+BM25 .25,121,tuning,synonym,noodles,1,1,1,1.0,31.06
+e5+ML+BM25 .25,122,test,synonym,baked beans,1,1,1,1.0,36.48
+e5+ML+BM25 .25,123,tuning,synonym,dark chocolate,1,1,1,1.0,33.15
+e5+ML+BM25 .25,124,test,synonym,cottage cheese,1,1,1,1.0,32.11
+e5+ML+BM25 .25,125,tuning,synonym,greek yogurt,1,1,1,1.0,36.44
+e5+ML+BM25 .25,126,test,synonym,sourdough bread,1,1,1,1.0,36.84
+e5+ML+BM25 .25,127,tuning,synonym,tikka masala,1,1,1,1.0,36.89
+e5+ML+BM25 .25,128,test,synonym,mayo,27,0,0,0.037,31.09
+e5+ML+BM25 .25,129,tuning,synonym,waffles,1,1,1,1.0,32.38
+e5+ML+BM25 .25,130,test,synonym,scones,1,1,1,1.0,32.12
+e5+ML+BM25 .25,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,33.7
+e5+ML+BM25 .25,132,test,synonym,strawberries,1,1,1,1.0,39.33
+e5+ML+BM25 .25,133,tuning,synonym,blueberries,1,1,1,1.0,36.67
+e5+ML+BM25 .25,134,test,synonym,avocado,1,1,1,1.0,33.63
+e5+ML+BM25 .25,135,tuning,synonym,cauliflower,1,1,1,1.0,73.53
+e5+ML+BM25 .25,136,test,synonym,mushrooms,1,1,1,1.0,76.13
+e5+ML+BM25 .25,137,tuning,synonym,peas,1,1,1,1.0,43.15
+e5+ML+BM25 .25,138,test,synonym,granola,1,1,1,1.0,32.9
+e5+ML+BM25 .25,139,tuning,synonym,houmous,2,0,1,0.5,37.14
+e5+ML+BM25 .25,140,test,synonym,crisps,1,1,1,1.0,38.22
+e5+ML+BM25 .25,141,tuning,translation French,lait,1,1,1,1.0,29.64
+e5+ML+BM25 .25,142,tuning,translation Spanish,leche,34,0,0,0.0294,31.46
+e5+ML+BM25 .25,143,test,translation French,pain,109,0,0,0.0092,31.9
+e5+ML+BM25 .25,144,test,translation Spanish,pan,14,0,0,0.0714,31.47
+e5+ML+BM25 .25,145,tuning,translation French,œufs,1,1,1,1.0,36.62
+e5+ML+BM25 .25,146,tuning,translation Spanish,huevos,1,1,1,1.0,34.64
+e5+ML+BM25 .25,147,test,translation French,riz,1,1,1,1.0,33.34
+e5+ML+BM25 .25,148,test,translation Spanish,arroz,1,1,1,1.0,31.91
+e5+ML+BM25 .25,149,tuning,translation French,beurre,3,0,1,0.3333,34.33
+e5+ML+BM25 .25,150,tuning,translation Spanish,mantequilla,2,0,1,0.5,33.38
+e5+ML+BM25 .25,151,test,translation French,fromage,1,1,1,1.0,31.08
+e5+ML+BM25 .25,152,test,translation Spanish,queso,1,1,1,1.0,31.29
+e5+ML+BM25 .25,153,tuning,translation French,poulet,1,1,1,1.0,32.8
+e5+ML+BM25 .25,154,tuning,translation Spanish,pollo,1,1,1,1.0,32.42
+e5+ML+BM25 .25,155,test,translation French,café,1,1,1,1.0,29.6
+e5+ML+BM25 .25,156,test,translation Spanish,café,1,1,1,1.0,28.95
+e5+ML+BM25 .25,157,tuning,translation French,pomme,3,0,1,0.3333,30.88
+e5+ML+BM25 .25,158,tuning,translation Spanish,manzana,1,1,1,1.0,33.2
+e5+ML+BM25 .25,159,test,translation French,poisson,2,0,1,0.5,28.88
+e5+ML+BM25 .25,160,test,translation Spanish,pescado,3,0,1,0.3333,28.62
+e5+ML+BM25 .25,161,tuning,translation French,jus d'orange,1,1,1,1.0,36.05
+e5+ML+BM25 .25,162,tuning,translation Spanish,zumo de naranja,1,1,1,1.0,35.48
+e5+ML+BM25 .25,163,test,translation French,eau,1,1,1,1.0,31.42
+e5+ML+BM25 .25,164,test,translation Spanish,agua,1,1,1,1.0,28.99
+e5+ML+BM25 .25,165,tuning,translation French,tomate,2,0,1,0.5,28.37
+e5+ML+BM25 .25,166,tuning,translation Spanish,tomate,2,0,1,0.5,31.22
+e5+ML+BM25 .25,167,test,translation French,pommes de terre,1,1,1,1.0,35.48
+e5+ML+BM25 .25,168,test,translation Spanish,patatas,1,1,1,1.0,31.84
+e5+ML+BM25 .25,169,tuning,translation French,saucisses,11,0,0,0.0909,32.13
+e5+ML+BM25 .25,170,tuning,translation Spanish,salchichas,1,1,1,1.0,32.31
+e5+ML+BM25 .25,171,test,translation French,soupe,1,1,1,1.0,31.23
+e5+ML+BM25 .25,172,test,translation Spanish,sopa,1,1,1,1.0,30.63
+e5+ML+BM25 .25,173,tuning,translation French,chocolat,1,1,1,1.0,29.61
+e5+ML+BM25 .25,174,tuning,translation Spanish,chocolate,1,1,1,1.0,30.14
+e5+ML+BM25 .25,175,test,translation French,biscuits,1,1,1,1.0,36.04
+e5+ML+BM25 .25,176,test,translation Spanish,galletas,29,0,0,0.0345,31.87
+e5+ML+BM25 .25,177,tuning,translation French,yaourt,1,1,1,1.0,38.43
+e5+ML+BM25 .25,178,tuning,translation Spanish,yogur,1,1,1,1.0,32.16
+e5+ML+BM25 .25,179,test,translation French,pâtes,1,1,1,1.0,31.65
+e5+ML+BM25 .25,180,test,translation Spanish,pasta,1,1,1,1.0,29.17
+e5+ML+BM25 .25,181,tuning,translation French,sucre,1,1,1,1.0,29.19
+e5+ML+BM25 .25,182,tuning,translation Spanish,azúcar,1,1,1,1.0,28.93
+e5+ML+BM25 .25,183,test,translation French,miel,2,0,1,0.5,30.94
+e5+ML+BM25 .25,184,test,translation Spanish,miel,2,0,1,0.5,29.54
+e5+ML+BM25 .25,185,tuning,translation French,citron,1,1,1,1.0,29.48
+e5+ML+BM25 .25,186,tuning,translation Spanish,limón,1,1,1,1.0,30.84
+e5+ML+BM25 .25,187,test,translation French,fraises,1,1,1,1.0,31.52
+e5+ML+BM25 .25,188,test,translation Spanish,fresas,2,0,1,0.5,32.09
+e5+ML+BM25 .25,189,tuning,translation French,champignons,1,1,1,1.0,31.88
+e5+ML+BM25 .25,190,tuning,translation Spanish,champiñones,422,0,0,0.0024,33.62
+e5+ML+BM25 .25,191,test,translation French,oignon,1,1,1,1.0,29.73
+e5+ML+BM25 .25,192,test,translation Spanish,cebolla,46,0,0,0.0217,33.46
+e5+ML+BM25 .25,193,tuning,translation French,viande de boeuf,1,1,1,1.0,37.12
+e5+ML+BM25 .25,194,tuning,translation Spanish,carne de res,3,0,1,0.3333,37.47
+e5+ML+BM25 .25,195,test,translation French,porc,1,1,1,1.0,31.89
+e5+ML+BM25 .25,196,test,translation Spanish,cerdo,3,0,1,0.3333,31.87
+e5+ML+BM25 .25,197,tuning,translation French,glace,5,0,1,0.2,30.65
+e5+ML+BM25 .25,198,tuning,translation Spanish,helado,1,1,1,1.0,32.59
+e5+ML+BM25 .25,199,test,translation French,haricots,5,0,1,0.2,34.13
+e5+ML+BM25 .25,200,test,translation Spanish,frijoles,34,0,0,0.0294,36.55
+e5+ML+BM25 .5,1,tuning,exact,golden vegetable rice,1,1,1,1.0,33.38
+e5+ML+BM25 .5,2,test,exact,swedish glace dairy-free smooth vanilla,1,1,1,1.0,37.89
+e5+ML+BM25 .5,3,tuning,exact,sweet chilli & sour cream potato chips,1,1,1,1.0,39.41
+e5+ML+BM25 .5,4,test,exact,low fat cottage cheese,1,1,1,1.0,37.1
+e5+ML+BM25 .5,5,tuning,exact,85% cocoa - dark chocolate,2,0,1,0.5,38.68
+e5+ML+BM25 .5,6,test,exact,semi skimmed british milk,1,1,1,1.0,38.64
+e5+ML+BM25 .5,7,tuning,exact,tuna chunks in spring water,1,1,1,1.0,36.46
+e5+ML+BM25 .5,8,test,exact,breaded fish fillets,9,0,0,0.1111,36.48
+e5+ML+BM25 .5,9,tuning,exact,greek style yogurt,2,0,1,0.5,34.93
+e5+ML+BM25 .5,10,test,exact,tesco sardines in tomato sauce,1,1,1,1.0,35.36
+e5+ML+BM25 .5,11,tuning,exact,raspberry flavor shortcake cookies,1,1,1,1.0,36.73
+e5+ML+BM25 .5,12,test,exact,smoked sockeye salmon,1,1,1,1.0,39.1
+e5+ML+BM25 .5,13,tuning,exact,80% dark chocolate,1,1,1,1.0,35.16
+e5+ML+BM25 .5,14,test,exact,succo di limone,1,1,1,1.0,33.45
+e5+ML+BM25 .5,15,tuning,exact,kefir live yogurt vanilla,1,1,1,1.0,34.24
+e5+ML+BM25 .5,16,test,exact,dark rye crispbread,1,1,1,1.0,35.45
+e5+ML+BM25 .5,17,tuning,exact,omega 3 fish fingers,2,0,1,0.5,35.98
+e5+ML+BM25 .5,18,test,exact,6 bakewell slices,1,1,1,1.0,38.87
+e5+ML+BM25 .5,19,tuning,exact,classic torinesi breadsticks,1,1,1,1.0,41.8
+e5+ML+BM25 .5,20,test,exact,three cheese cauliflower pie,1,1,1,1.0,44.11
+e5+ML+BM25 .5,21,tuning,exact,tomato passata,3,0,1,0.3333,36.64
+e5+ML+BM25 .5,22,test,exact,volvic nature 150cl pet,1,1,1,1.0,39.63
+e5+ML+BM25 .5,23,tuning,exact,5 bean medley,1,1,1,1.0,37.29
+e5+ML+BM25 .5,24,test,exact,spicy veg bao buns,1,1,1,1.0,36.79
+e5+ML+BM25 .5,25,tuning,exact,heinz ketchup,1,1,1,1.0,33.32
+e5+ML+BM25 .5,26,test,exact,madagascan vanilla,1,1,1,1.0,34.49
+e5+ML+BM25 .5,27,tuning,exact,no chicken tikka masala with pilau rice,1,1,1,1.0,37.77
+e5+ML+BM25 .5,28,test,exact,kefir drink,1,1,1,1.0,35.87
+e5+ML+BM25 .5,29,tuning,exact,big stack,1,1,1,1.0,32.85
+e5+ML+BM25 .5,30,test,exact,soft cheese original,1,1,1,1.0,35.75
+e5+ML+BM25 .5,31,tuning,exact,smoked pork frankfurters,1,1,1,1.0,38.59
+e5+ML+BM25 .5,32,test,exact,simply delicious muesli,1,1,1,1.0,36.71
+e5+ML+BM25 .5,33,tuning,exact,nescafe gold blend. smooth vanilla flavoured insta,1,1,1,1.0,42.18
+e5+ML+BM25 .5,34,test,exact,tomato ketchup zero sugar & salt,1,1,1,1.0,39.19
+e5+ML+BM25 .5,35,tuning,exact,petits pois,1,1,1,1.0,33.25
+e5+ML+BM25 .5,36,test,exact,8 hot dogs,1,1,1,1.0,37.04
+e5+ML+BM25 .5,37,tuning,exact,plain sugar waffles,1,1,1,1.0,38.76
+e5+ML+BM25 .5,38,test,exact,british semi-skimmed milk,5,0,1,0.2,39.07
+e5+ML+BM25 .5,39,tuning,exact,berry set go,1,1,1,1.0,36.13
+e5+ML+BM25 .5,40,test,exact,"aubergine, mozzarella & pesto wood fired pizza",1,1,1,1.0,39.95
+e5+ML+BM25 .5,41,tuning,exact,sriracha hot chilli sauce,1,1,1,1.0,34.87
+e5+ML+BM25 .5,42,test,exact,dark milk chocolate,2,0,1,0.5,32.72
+e5+ML+BM25 .5,43,tuning,exact,oven baked sweet potato fries,1,1,1,1.0,35.5
+e5+ML+BM25 .5,44,test,exact,kefir mango & passion fruit,1,1,1,1.0,39.05
+e5+ML+BM25 .5,45,tuning,exact,pesto alla genovese,1,1,1,1.0,39.0
+e5+ML+BM25 .5,46,test,exact,chicken tikka masala with chickpea pilau rice,1,1,1,1.0,43.82
+e5+ML+BM25 .5,47,tuning,exact,cajun chicken pasta,1,1,1,1.0,38.07
+e5+ML+BM25 .5,48,test,exact,diet lemonade,1,1,1,1.0,32.92
+e5+ML+BM25 .5,49,tuning,exact,4 apple & cinnamon croissants,1,1,1,1.0,34.83
+e5+ML+BM25 .5,50,test,exact,shortbread fingers,1,1,1,1.0,33.31
+e5+ML+BM25 .5,51,tuning,typo,british beef lean steak micne - 5% fat,1,1,1,1.0,40.54
+e5+ML+BM25 .5,52,test,typo,10 breadded cod fish fingers,1,1,1,1.0,38.89
+e5+ML+BM25 .5,53,tuning,typo,pure fruit juice smooth oraange,1,1,1,1.0,36.56
+e5+ML+BM25 .5,54,test,typo,lemon & parssley yellowfin sole fillets,1,1,1,1.0,40.8
+e5+ML+BM25 .5,55,tuning,typo,peepsi max can 330ml,1,1,1,1.0,38.32
+e5+ML+BM25 .5,56,test,typo,young's simply breaded omegga 3 4 fish fillets,1,1,1,1.0,40.23
+e5+ML+BM25 .5,57,tuning,typo,quorn piees,1,1,1,1.0,33.63
+e5+ML+BM25 .5,58,test,typo,citrus pucnh,1,1,1,1.0,34.33
+e5+ML+BM25 .5,59,tuning,typo,chicken & mushrom flavour,1,1,1,1.0,35.26
+e5+ML+BM25 .5,60,test,typo,trropical fruits granola,1,1,1,1.0,33.68
+e5+ML+BM25 .5,61,tuning,typo,8 meringue neests,2,0,1,0.5,36.54
+e5+ML+BM25 .5,62,test,typo,highlad glen,1,1,1,1.0,36.49
+e5+ML+BM25 .5,63,tuning,typo,chukny fish fingers,1,1,1,1.0,36.11
+e5+ML+BM25 .5,64,test,typo,honey glazeed parsnips,1,1,1,1.0,34.68
+e5+ML+BM25 .5,65,tuning,typo,mediterranena style roasting vegetables,1,1,1,1.0,35.33
+e5+ML+BM25 .5,66,test,typo,sweet potatoe fires,2,0,1,0.5,34.4
+e5+ML+BM25 .5,67,tuning,typo,6 large free rnge eggs,1,1,1,1.0,36.86
+e5+ML+BM25 .5,68,test,typo,prrawn crackers,1,1,1,1.0,32.93
+e5+ML+BM25 .5,69,tuning,typo,sipcy mashed avocado,1,1,1,1.0,38.73
+e5+ML+BM25 .5,70,test,typo,strawbeerries & cream ice cream,1,1,1,1.0,41.75
+e5+ML+BM25 .5,71,tuning,typo,12 free range britiish eggs,1,1,1,1.0,38.5
+e5+ML+BM25 .5,72,test,typo,2 boneelss salmon fillets,1,1,1,1.0,39.09
+e5+ML+BM25 .5,73,tuning,typo,sppiced lentil & tomato soup,2,0,1,0.5,35.54
+e5+ML+BM25 .5,74,test,typo,raspbery infused sparkling water,1,1,1,1.0,37.99
+e5+ML+BM25 .5,75,tuning,typo,oragnic vanilla ice cream,1,1,1,1.0,35.59
+e5+ML+BM25 .5,76,test,typo,30 omega 3 fish finers,3,0,1,0.3333,38.61
+e5+ML+BM25 .5,77,tuning,typo,remeo gelto stracciatella di bergamo,1,1,1,1.0,37.99
+e5+ML+BM25 .5,78,test,typo,organic tomato ketcchup,1,1,1,1.0,35.45
+e5+ML+BM25 .5,79,tuning,typo,original creeamy soft cheese,1,1,1,1.0,107.95
+e5+ML+BM25 .5,80,test,typo,phhish food,1,1,1,1.0,56.28
+e5+ML+BM25 .5,81,tuning,typo,pumpkiin spice soup,1,1,1,1.0,38.69
+e5+ML+BM25 .5,82,test,typo,original seeded battch,1,1,1,1.0,35.71
+e5+ML+BM25 .5,83,tuning,typo,vanilla cloted ice cream,3,0,1,0.3333,36.87
+e5+ML+BM25 .5,84,test,typo,chhopped pork and ham,1,1,1,1.0,37.33
+e5+ML+BM25 .5,85,tuning,typo,finely sliced hony roast ham,1,1,1,1.0,35.91
+e5+ML+BM25 .5,86,test,typo,siimply 10 fish fingers,3,0,1,0.3333,36.66
+e5+ML+BM25 .5,87,tuning,typo,ginger kombuchha,1,1,1,1.0,34.2
+e5+ML+BM25 .5,88,test,typo,instant coffee espresso gold belnd,1,1,1,1.0,34.7
+e5+ML+BM25 .5,89,tuning,typo,gnger nuts,1,1,1,1.0,38.37
+e5+ML+BM25 .5,90,test,typo,beelgian waffles,1,1,1,1.0,43.25
+e5+ML+BM25 .5,91,tuning,typo,double concentrate oraange squash no added sugar,1,1,1,1.0,44.68
+e5+ML+BM25 .5,92,test,typo,light & crispy fish fillts,1,1,1,1.0,41.56
+e5+ML+BM25 .5,93,tuning,typo,pomodorini cherry tomtaoes,1,1,1,1.0,43.18
+e5+ML+BM25 .5,94,test,typo,lucozade enegy orange,1,1,1,1.0,43.75
+e5+ML+BM25 .5,95,tuning,typo,wlsh milk whole,1,1,1,1.0,40.04
+e5+ML+BM25 .5,96,test,typo,cheese & tomato piza,2,0,1,0.5,40.75
+e5+ML+BM25 .5,97,tuning,typo,2 cheese and tomato piizzas,1,1,1,1.0,44.27
+e5+ML+BM25 .5,98,test,typo,veg crissp,1,1,1,1.0,39.68
+e5+ML+BM25 .5,99,tuning,typo,sliced chicen,1,1,1,1.0,38.5
+e5+ML+BM25 .5,100,test,typo,scttish smoked salmon,3,0,1,0.3333,40.95
+e5+ML+BM25 .5,101,tuning,synonym,yoghurt,1,1,1,1.0,32.76
+e5+ML+BM25 .5,102,test,synonym,cookies,1,1,1,1.0,34.32
+e5+ML+BM25 .5,103,tuning,synonym,soda,2,0,1,0.5,36.42
+e5+ML+BM25 .5,104,test,synonym,hummus,1,1,1,1.0,36.16
+e5+ML+BM25 .5,105,tuning,synonym,breakfast cereal,3,0,1,0.3333,39.05
+e5+ML+BM25 .5,106,test,synonym,fizzy drink,1,1,1,1.0,44.8
+e5+ML+BM25 .5,107,tuning,synonym,cured meat,4,0,1,0.25,39.34
+e5+ML+BM25 .5,108,test,synonym,sparkling water,1,1,1,1.0,40.38
+e5+ML+BM25 .5,109,tuning,synonym,fish sticks,2,0,1,0.5,42.95
+e5+ML+BM25 .5,110,test,synonym,tomato ketchup,1,1,1,1.0,38.29
+e5+ML+BM25 .5,111,tuning,synonym,chopped tomatoes,1,1,1,1.0,35.99
+e5+ML+BM25 .5,112,test,synonym,pasta sauce,2,0,1,0.5,33.03
+e5+ML+BM25 .5,113,tuning,synonym,sausage,1,1,1,1.0,31.59
+e5+ML+BM25 .5,114,test,synonym,potato chips,8,0,0,0.125,32.79
+e5+ML+BM25 .5,115,tuning,synonym,fruit juice,1,1,1,1.0,32.38
+e5+ML+BM25 .5,116,test,synonym,orange squash,1,1,1,1.0,36.36
+e5+ML+BM25 .5,117,tuning,synonym,porridge oats,1,1,1,1.0,36.66
+e5+ML+BM25 .5,118,test,synonym,tuna,1,1,1,1.0,30.5
+e5+ML+BM25 .5,119,tuning,synonym,smoked fish,1,1,1,1.0,35.7
+e5+ML+BM25 .5,120,test,synonym,basmati,1,1,1,1.0,31.44
+e5+ML+BM25 .5,121,tuning,synonym,noodles,1,1,1,1.0,31.14
+e5+ML+BM25 .5,122,test,synonym,baked beans,1,1,1,1.0,36.14
+e5+ML+BM25 .5,123,tuning,synonym,dark chocolate,1,1,1,1.0,32.86
+e5+ML+BM25 .5,124,test,synonym,cottage cheese,1,1,1,1.0,32.03
+e5+ML+BM25 .5,125,tuning,synonym,greek yogurt,1,1,1,1.0,40.33
+e5+ML+BM25 .5,126,test,synonym,sourdough bread,1,1,1,1.0,33.0
+e5+ML+BM25 .5,127,tuning,synonym,tikka masala,1,1,1,1.0,35.15
+e5+ML+BM25 .5,128,test,synonym,mayo,29,0,0,0.0345,28.32
+e5+ML+BM25 .5,129,tuning,synonym,waffles,1,1,1,1.0,36.11
+e5+ML+BM25 .5,130,test,synonym,scones,1,1,1,1.0,31.98
+e5+ML+BM25 .5,131,tuning,synonym,vanilla ice cream,1,1,1,1.0,35.03
+e5+ML+BM25 .5,132,test,synonym,strawberries,1,1,1,1.0,32.6
+e5+ML+BM25 .5,133,tuning,synonym,blueberries,1,1,1,1.0,36.58
+e5+ML+BM25 .5,134,test,synonym,avocado,1,1,1,1.0,28.59
+e5+ML+BM25 .5,135,tuning,synonym,cauliflower,1,1,1,1.0,32.73
+e5+ML+BM25 .5,136,test,synonym,mushrooms,1,1,1,1.0,32.15
+e5+ML+BM25 .5,137,tuning,synonym,peas,1,1,1,1.0,31.17
+e5+ML+BM25 .5,138,test,synonym,granola,1,1,1,1.0,32.13
+e5+ML+BM25 .5,139,tuning,synonym,houmous,1,1,1,1.0,36.89
+e5+ML+BM25 .5,140,test,synonym,crisps,1,1,1,1.0,32.84
+e5+ML+BM25 .5,141,tuning,translation French,lait,1,1,1,1.0,28.7
+e5+ML+BM25 .5,142,tuning,translation Spanish,leche,35,0,0,0.0286,29.83
+e5+ML+BM25 .5,143,test,translation French,pain,85,0,0,0.0118,30.84
+e5+ML+BM25 .5,144,test,translation Spanish,pan,12,0,0,0.0833,29.5
+e5+ML+BM25 .5,145,tuning,translation French,œufs,1,1,1,1.0,35.05
+e5+ML+BM25 .5,146,tuning,translation Spanish,huevos,1,1,1,1.0,30.57
+e5+ML+BM25 .5,147,test,translation French,riz,1,1,1,1.0,29.93
+e5+ML+BM25 .5,148,test,translation Spanish,arroz,1,1,1,1.0,31.46
+e5+ML+BM25 .5,149,tuning,translation French,beurre,3,0,1,0.3333,30.8
+e5+ML+BM25 .5,150,tuning,translation Spanish,mantequilla,2,0,1,0.5,32.11
+e5+ML+BM25 .5,151,test,translation French,fromage,1,1,1,1.0,33.07
+e5+ML+BM25 .5,152,test,translation Spanish,queso,1,1,1,1.0,31.24
+e5+ML+BM25 .5,153,tuning,translation French,poulet,1,1,1,1.0,29.78
+e5+ML+BM25 .5,154,tuning,translation Spanish,pollo,1,1,1,1.0,33.92
+e5+ML+BM25 .5,155,test,translation French,café,3,0,1,0.3333,33.22
+e5+ML+BM25 .5,156,test,translation Spanish,café,3,0,1,0.3333,34.01
+e5+ML+BM25 .5,157,tuning,translation French,pomme,6,0,0,0.1667,30.6
+e5+ML+BM25 .5,158,tuning,translation Spanish,manzana,1,1,1,1.0,30.1
+e5+ML+BM25 .5,159,test,translation French,poisson,2,0,1,0.5,28.5
+e5+ML+BM25 .5,160,test,translation Spanish,pescado,3,0,1,0.3333,29.98
+e5+ML+BM25 .5,161,tuning,translation French,jus d'orange,1,1,1,1.0,35.87
+e5+ML+BM25 .5,162,tuning,translation Spanish,zumo de naranja,1,1,1,1.0,35.8
+e5+ML+BM25 .5,163,test,translation French,eau,1,1,1,1.0,32.41
+e5+ML+BM25 .5,164,test,translation Spanish,agua,1,1,1,1.0,30.95
+e5+ML+BM25 .5,165,tuning,translation French,tomate,2,0,1,0.5,29.29
+e5+ML+BM25 .5,166,tuning,translation Spanish,tomate,2,0,1,0.5,32.14
+e5+ML+BM25 .5,167,test,translation French,pommes de terre,1,1,1,1.0,35.8
+e5+ML+BM25 .5,168,test,translation Spanish,patatas,1,1,1,1.0,34.28
+e5+ML+BM25 .5,169,tuning,translation French,saucisses,13,0,0,0.0769,35.53
+e5+ML+BM25 .5,170,tuning,translation Spanish,salchichas,1,1,1,1.0,35.04
+e5+ML+BM25 .5,171,test,translation French,soupe,1,1,1,1.0,34.49
+e5+ML+BM25 .5,172,test,translation Spanish,sopa,1,1,1,1.0,32.8
+e5+ML+BM25 .5,173,tuning,translation French,chocolat,2,0,1,0.5,30.22
+e5+ML+BM25 .5,174,tuning,translation Spanish,chocolate,1,1,1,1.0,30.75
+e5+ML+BM25 .5,175,test,translation French,biscuits,1,1,1,1.0,36.16
+e5+ML+BM25 .5,176,test,translation Spanish,galletas,28,0,0,0.0357,31.52
+e5+ML+BM25 .5,177,tuning,translation French,yaourt,1,1,1,1.0,35.12
+e5+ML+BM25 .5,178,tuning,translation Spanish,yogur,1,1,1,1.0,31.79
+e5+ML+BM25 .5,179,test,translation French,pâtes,1,1,1,1.0,30.86
+e5+ML+BM25 .5,180,test,translation Spanish,pasta,1,1,1,1.0,30.16
+e5+ML+BM25 .5,181,tuning,translation French,sucre,1,1,1,1.0,30.19
+e5+ML+BM25 .5,182,tuning,translation Spanish,azúcar,1,1,1,1.0,34.22
+e5+ML+BM25 .5,183,test,translation French,miel,2,0,1,0.5,58.18
+e5+ML+BM25 .5,184,test,translation Spanish,miel,2,0,1,0.5,35.73
+e5+ML+BM25 .5,185,tuning,translation French,citron,1,1,1,1.0,42.19
+e5+ML+BM25 .5,186,tuning,translation Spanish,limón,1,1,1,1.0,34.53
+e5+ML+BM25 .5,187,test,translation French,fraises,1,1,1,1.0,32.92
+e5+ML+BM25 .5,188,test,translation Spanish,fresas,2,0,1,0.5,35.25
+e5+ML+BM25 .5,189,tuning,translation French,champignons,1,1,1,1.0,33.35
+e5+ML+BM25 .5,190,tuning,translation Spanish,champiñones,473,0,0,0.0021,36.33
+e5+ML+BM25 .5,191,test,translation French,oignon,1,1,1,1.0,33.16
+e5+ML+BM25 .5,192,test,translation Spanish,cebolla,57,0,0,0.0175,37.3
+e5+ML+BM25 .5,193,tuning,translation French,viande de boeuf,1,1,1,1.0,38.62
+e5+ML+BM25 .5,194,tuning,translation Spanish,carne de res,3,0,1,0.3333,37.64
+e5+ML+BM25 .5,195,test,translation French,porc,1,1,1,1.0,35.83
+e5+ML+BM25 .5,196,test,translation Spanish,cerdo,3,0,1,0.3333,35.17
+e5+ML+BM25 .5,197,tuning,translation French,glace,5,0,1,0.2,35.85
+e5+ML+BM25 .5,198,tuning,translation Spanish,helado,1,1,1,1.0,35.92
+e5+ML+BM25 .5,199,test,translation French,haricots,7,0,0,0.1429,46.78
+e5+ML+BM25 .5,200,test,translation Spanish,frijoles,37,0,0,0.027,42.62

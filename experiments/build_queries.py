@@ -12,7 +12,8 @@ Query types (200 in all):
 
 A product counts as correct for a query when:
   exact / typo   its name is the same as the queried name (ignoring case)
-  synonym / translation   its name contains one of the words listed for that concept
+  synonym / translation   its name has one of the words listed for that concept at the
+                          start of a word
 The word lists are in concepts.json so they can be read and corrected by hand.
 """
 import csv
@@ -55,10 +56,16 @@ def add_typo(name, rng):
 
 
 def matching(products, words):
+    """Codes of products whose name has a listed word at the start of a word.
+
+    Matching from the start of a word stops "cola" matching "chocolate" and
+    "apple" matching "pineapple".
+    """
+    patterns = [re.compile(r"(?<![a-z])" + re.escape(w)) for w in words]
     found = []
     for p in products:
         padded = " " + p["name"].lower() + " "
-        if any(w in padded for w in words):
+        if any(pattern.search(padded) for pattern in patterns):
             found.append(p["code"])
     return found
 
